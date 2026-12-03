@@ -1,0 +1,3612 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fce4ef">
+<title>PonyoShop | Social Media Services</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.456.0/dist/umd/lucide.min.js"></script>
+
+<style>
+:root{
+  --pink:#df7da9;
+  --pink-dark:#b94c80;
+  --pink-light:#fce5f0;
+  --purple:#b394d9;
+  --text:#493b49;
+  --muted:#957e8e;
+  --line:#efd9e5;
+  --surface:#ffffff;
+  --shadow:0 8px 30px #ae739514;
+  --bg:url('https://i.postimg.cc/pXTbHwBC/D2DC3F32-5303-4C13-AFA0-6C8EAD901A0E.webp');
+}
+
+*{box-sizing:border-box}
+
+html{scroll-behavior:smooth}
+
+body{
+  margin:0;
+  min-height:100vh;
+  font-family:'Noto Sans Thai',sans-serif;
+  font-size:14px;
+  color:var(--text);
+  background-color:#fff2f8;
+  background-image:
+    linear-gradient(#fff7fbcc,#fff7fbd9),
+    var(--bg);
+  background-size:cover;
+  background-position:center;
+  background-attachment:fixed;
+}
+
+h1,h2,h3,h4{
+  font-family:Kanit,sans-serif;
+  font-weight:500;
+}
+
+button,input,textarea,select{font:inherit}
+
+button{
+  cursor:pointer;
+  transition:.18s ease;
+}
+
+button:disabled{
+  opacity:.45;
+  cursor:not-allowed;
+}
+
+button:active:not(:disabled){transform:scale(.98)}
+
+button:focus-visible,a:focus-visible{
+  outline:3px solid #e8a0c4;
+  outline-offset:3px;
+}
+
+a{color:var(--pink-dark);text-decoration:none}
+
+svg{
+  width:20px;
+  height:20px;
+  flex-shrink:0;
+}
+
+.hidden{display:none!important}
+.muted{color:var(--muted)}
+.small{font-size:12px}
+.break-any{overflow-wrap:anywhere}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  font:500 23px Kanit,sans-serif;
+  color:var(--pink-dark);
+}
+
+.brand img{
+  width:46px;
+  height:46px;
+  object-fit:cover;
+  border-radius:16px;
+  border:3px solid white;
+  box-shadow:var(--shadow);
+}
+
+.card{
+  border:1px solid var(--line);
+  border-radius:25px;
+  background:#ffffffed;
+  padding:24px;
+  box-shadow:var(--shadow);
+}
+
+.soft{
+  border:1px solid var(--line);
+  border-radius:17px;
+  background:#fff6fb;
+  padding:16px;
+}
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  border:0;
+  min-height:44px;
+  padding:11px 19px;
+  border-radius:14px;
+  font-weight:600;
+}
+
+.primary{
+  background:linear-gradient(135deg,#efa3c5,#d675a4);
+  color:white;
+  box-shadow:0 5px 15px #df94b744;
+}
+
+.primary:hover{
+  background:linear-gradient(135deg,#e893ba,#cd6597);
+}
+
+.secondary{
+  color:var(--pink-dark);
+  background:#fff0f7;
+  border:1px solid #f2cddd;
+}
+
+.white{
+  color:var(--text);
+  background:white;
+  border:1px solid var(--line);
+}
+
+.danger{
+  color:#b85264;
+  background:#fff0f2;
+  border:1px solid #f3d1d8;
+}
+
+.btn-sm{
+  min-height:34px;
+  padding:7px 11px;
+  border-radius:10px;
+  font-size:12px;
+}
+
+.iconbox{
+  display:grid;
+  place-items:center;
+  width:48px;
+  height:48px;
+  border-radius:16px;
+  background:var(--pink-light);
+  color:var(--pink-dark);
+}
+
+.iconbtn{
+  position:relative;
+  display:grid;
+  place-items:center;
+  width:44px;
+  height:44px;
+  border-radius:14px;
+  background:#fff3f9;
+  border:1px solid var(--line);
+  color:var(--pink-dark);
+}
+
+.field{
+  display:block;
+  width:100%;
+  min-height:48px;
+  padding:13px 15px;
+  border:1.5px solid #ecd9e4;
+  border-radius:14px;
+  background:white;
+  color:var(--text);
+  outline:none;
+}
+
+.field:focus{
+  border-color:#df94b7;
+  box-shadow:0 0 0 4px #fce7f1;
+}
+
+.field::placeholder{color:#bba5b3}
+
+select.field{background:#fff8fc}
+
+textarea.field{
+  min-height:110px;
+  resize:vertical;
+}
+
+.label{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  font-weight:600;
+  color:#76576b;
+  margin-bottom:9px;
+}
+
+.group{margin-bottom:20px}
+
+.formgrid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:14px;
+}
+
+.tag{
+  display:inline-flex;
+  align-items:center;
+  border-radius:30px;
+  padding:5px 10px;
+  background:#f8e8f1;
+  color:#a35b80;
+  font-size:11px;
+  font-weight:600;
+  white-space:nowrap;
+}
+
+.tag.green{background:#e6f6ed;color:#398967}
+.tag.red{background:#fce9ed;color:#bc596c}
+.tag.yellow{background:#fff2dc;color:#a97a30}
+
+.notice{
+  display:flex;
+  align-items:flex-start;
+  gap:10px;
+  border:1px solid #efd0e1;
+  border-radius:15px;
+  background:#fff4fa;
+  padding:15px;
+  line-height:1.8;
+}
+
+.notice svg{color:var(--pink-dark)}
+
+.warning{
+  background:#fff9eb;
+  border-color:#efdfb9;
+}
+
+.warning svg{color:#bf8a35}
+
+.pricebox{
+  border:1px solid #edc9df;
+  background:linear-gradient(130deg,#fff0f6,#f5e7fc);
+  padding:23px;
+  text-align:center;
+  border-radius:20px;
+}
+
+.pricebox strong{
+  font:500 38px Kanit,sans-serif;
+  color:var(--pink-dark);
+}
+
+.tablewrap{overflow-x:auto;width:100%}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+  text-align:left;
+  white-space:nowrap;
+  font-size:13px;
+}
+
+th{
+  background:#fff1f8;
+  color:#95627f;
+  padding:13px;
+}
+
+td{
+  padding:13px;
+  border-bottom:1px solid #f5e6ef;
+}
+
+.empty{
+  padding:40px 15px;
+  text-align:center;
+  color:var(--muted);
+}
+
+.empty svg{
+  width:38px;
+  height:38px;
+  margin:0 auto 12px;
+  color:#d7a2bc;
+}
+
+/* ==================== LANDING PAGE ==================== */
+
+.landing-nav{
+  position:sticky;
+  z-index:10;
+  top:0;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  padding:15px 5%;
+  background:#fffbfdf5;
+  border-bottom:1px solid var(--line);
+  backdrop-filter:blur(12px);
+}
+
+.landing-links{
+  display:flex;
+  align-items:center;
+  gap:22px;
+}
+
+.landing{
+  max-width:1220px;
+  margin:auto;
+  padding:25px;
+}
+
+.hero{
+  display:grid;
+  grid-template-columns:1.15fr .85fr;
+  align-items:center;
+  gap:35px;
+  min-height:570px;
+}
+
+.hero h1{
+  font-size:clamp(38px,5.5vw,67px);
+  line-height:1.25;
+  margin:17px 0;
+}
+
+.gradient{
+  background:linear-gradient(120deg,#dc78a6,#a27fd0);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+  line-height:2;
+  color:var(--muted);
+  font-size:16px;
+}
+
+.hero-preview{
+  background:white;
+  border:1px solid var(--line);
+  border-radius:30px;
+  padding:26px;
+  transform:rotate(-2deg);
+  box-shadow:0 24px 65px #ce8fb22b;
+}
+
+.section-title{
+  text-align:center;
+  margin:65px 0 25px;
+}
+
+.section-title h2{
+  font-size:31px;
+  margin:9px 0;
+}
+
+.cards3{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:17px;
+}
+
+details{
+  padding:14px 0;
+  border-bottom:1px solid var(--line);
+}
+
+summary{cursor:pointer;font-weight:600}
+
+details p{
+  color:var(--muted);
+  margin-top:12px;
+  line-height:1.9;
+}
+
+/* ==================== AUTH ==================== */
+
+.auth{
+  min-height:100vh;
+  display:grid;
+  place-items:center;
+  padding:20px;
+}
+
+.auth-card{
+  background:#fffffffa;
+  border:1px solid var(--line);
+  border-radius:30px;
+  width:min(100%,440px);
+  padding:32px;
+  box-shadow:0 20px 65px #bd85a524;
+}
+
+.auth-logo{
+  width:85px;
+  height:85px;
+  object-fit:cover;
+  border-radius:27px;
+  border:5px solid #fff0f7;
+  margin:0 auto 20px;
+}
+
+/* ==================== APP SHELL ==================== */
+
+.sidebar{
+  position:fixed;
+  top:0;
+  left:0;
+  bottom:0;
+  z-index:30;
+  width:245px;
+  padding:22px 15px;
+  background:#fffbfef7;
+  border-right:1px solid var(--line);
+  display:flex;
+  flex-direction:column;
+  overflow-y:auto;
+  transition:transform .22s ease;
+}
+
+.sidebar .brand{padding:0 8px 22px}
+
+.navlabel{
+  margin:18px 12px 9px;
+  font-size:11px;
+  color:#b99bad;
+}
+
+.navitem{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  width:100%;
+  padding:13px 14px;
+  margin-bottom:5px;
+  border-radius:14px;
+  background:transparent;
+  border:0;
+  color:#896b80;
+  text-align:left;
+}
+
+.navitem:hover,.navitem.active{
+  background:linear-gradient(120deg,#fbe0ed,#f4e9fc);
+  color:var(--pink-dark);
+}
+
+.navitem.active{font-weight:600}
+
+.main{
+  margin-left:245px;
+  min-height:100vh;
+}
+
+.topbar{
+  position:sticky;
+  top:0;
+  z-index:15;
+  min-height:76px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  background:#fffcfef5;
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+  padding:13px 25px;
+}
+
+.balance{
+  display:flex;
+  gap:8px;
+  align-items:center;
+  background:#fff3f9;
+  border:1px solid #edcbdc;
+  border-radius:14px;
+  padding:11px 14px;
+  color:var(--pink-dark);
+  font-weight:700;
+}
+
+.avatar{
+  display:grid;
+  place-items:center;
+  width:43px;
+  height:43px;
+  border-radius:15px;
+  background:linear-gradient(135deg,#eaa0c1,#ab8bd8);
+  color:white;
+  font-size:19px;
+}
+
+.dot{
+  position:absolute;
+  top:-6px;
+  right:-5px;
+  padding:3px 6px;
+  border-radius:20px;
+  background:#e478a2;
+  color:white;
+  border:2px solid white;
+  font-size:10px;
+}
+
+.content{
+  max-width:1450px;
+  margin:auto;
+  padding:27px;
+}
+
+.heading{margin-bottom:24px}
+
+.heading h1{
+  font-size:29px;
+  margin-bottom:6px;
+}
+
+.heading p{color:var(--muted)}
+
+.stats{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:17px;
+  margin:20px 0;
+}
+
+.stat{
+  min-height:155px;
+}
+
+.stat .iconbox{margin-bottom:15px}
+
+.statvalue{
+  font:500 30px Kanit,sans-serif;
+  margin-top:7px;
+  overflow-wrap:anywhere;
+}
+
+.tabs{
+  display:flex;
+  padding:5px;
+  gap:5px;
+  border:1px solid var(--line);
+  border-radius:16px;
+  background:white;
+  overflow-x:auto;
+}
+
+.tab{
+  flex:1;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:7px;
+  padding:11px 15px;
+  border-radius:12px;
+  color:var(--muted);
+  background:transparent;
+  white-space:nowrap;
+}
+
+.tab.active{
+  background:linear-gradient(120deg,#e99ec2,#c194d5);
+  color:white;
+}
+
+.columns{
+  display:grid;
+  grid-template-columns:minmax(0,1.65fr) minmax(250px,1fr);
+  align-items:start;
+  gap:19px;
+}
+
+.platforms{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+}
+
+.platform{
+  width:47px;
+  height:47px;
+  display:grid;
+  place-items:center;
+  color:#94788c;
+  background:white;
+  border:1px solid var(--line);
+  border-radius:14px;
+}
+
+.platform.active{
+  background:#fce3f0;
+  color:var(--pink-dark);
+  border-color:#e5a5c3;
+  box-shadow:0 4px 12px #e6aac444;
+}
+
+.details-box{
+  border:1px solid #ebd2e7;
+  border-left:4px solid #d7a0c4;
+  background:linear-gradient(135deg,#fef0f8,#f6effc);
+  border-radius:18px;
+  padding:17px;
+  margin:18px 0 24px;
+}
+
+.detailgrid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:9px;
+}
+
+.detailitem{
+  padding:12px;
+  border-radius:12px;
+  background:#ffffffb8;
+}
+
+.upload{
+  padding:25px 15px;
+  border-radius:18px;
+  border:2px dashed #e8b9d1;
+  background:#fff6fb;
+  text-align:center;
+}
+
+.upload svg{
+  width:35px;
+  height:35px;
+  margin:0 auto 12px;
+  color:#cc81a7;
+}
+
+#slipPreview{
+  max-width:100%;
+  max-height:230px;
+  margin:15px auto 0;
+  border-radius:14px;
+}
+
+.message{
+  border-radius:14px;
+  background:#f8e9f2;
+  padding:13px;
+  margin:10px 0;
+  white-space:pre-wrap;
+  overflow-wrap:anywhere;
+}
+
+.message.admin{background:#f1eafb}
+
+.floating{
+  position:fixed;
+  z-index:18;
+  bottom:24px;
+  right:24px;
+  width:55px;
+  height:55px;
+  display:grid;
+  place-items:center;
+  border-radius:19px;
+  border:3px solid white;
+  background:linear-gradient(135deg,#f2accb,#d77fab);
+  color:white;
+  box-shadow:0 8px 25px #d28aaa65;
+}
+
+.overlay{display:none}
+
+.track{
+  height:10px;
+  border-radius:20px;
+  background:#fae8f2;
+  overflow:hidden;
+  margin:9px 0 20px;
+}
+
+.fill{
+  height:100%;
+  border-radius:20px;
+  background:linear-gradient(90deg,#e8a0c2,#c297d6);
+}
+
+/* ==================== POPUP ==================== */
+
+dialog{
+  width:min(460px,calc(100% - 30px));
+  max-height:88vh;
+  margin:auto;
+  padding:25px;
+  background:#fffdfd;
+  color:var(--text);
+  border:1px solid #edcddd;
+  border-radius:25px;
+  box-shadow:0 25px 70px #9c687a44;
+}
+
+dialog::backdrop{
+  background:#50304440;
+  backdrop-filter:blur(4px);
+}
+
+.modalicon{
+  display:grid;
+  place-items:center;
+  margin:0 auto 13px;
+  width:60px;
+  height:60px;
+  border-radius:21px;
+  background:#fce5f0;
+  color:#ca75a1;
+}
+
+.modalicon svg{
+  width:29px;
+  height:29px;
+}
+
+#toasts{
+  position:fixed;
+  z-index:100;
+  top:90px;
+  right:16px;
+  width:min(340px,calc(100% - 32px));
+  pointer-events:none;
+}
+
+.toast{
+  padding:15px;
+  background:white;
+  border:1px solid var(--line);
+  border-left:5px solid #dc8cb5;
+  border-radius:15px;
+  margin-bottom:10px;
+  display:flex;
+  align-items:flex-start;
+  gap:10px;
+  box-shadow:var(--shadow);
+  animation:appear .2s ease;
+}
+
+.toast.error{border-left-color:#d96c80}
+
+@keyframes appear{
+  from{opacity:0;transform:translateY(-7px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+#loader{
+  position:fixed;
+  inset:0;
+  z-index:80;
+  display:grid;
+  place-items:center;
+  background:#fff3f9cc;
+  backdrop-filter:blur(3px);
+}
+
+.spinner{
+  width:40px;
+  height:40px;
+  border:4px solid #f9e1ee;
+  border-top-color:#d88bb3;
+  border-radius:50%;
+  animation:spin .75s linear infinite;
+  margin:0 auto 16px;
+}
+
+@keyframes spin{
+  to{transform:rotate(360deg)}
+}
+
+/* ==================== RESPONSIVE ==================== */
+
+@media(max-width:1100px){
+  .columns{grid-template-columns:1fr}
+}
+
+@media(max-width:850px){
+  .sidebar{transform:translateX(-105%)}
+
+  body.menu-open .sidebar{transform:translateX(0)}
+
+  body.menu-open .overlay{
+    display:block;
+    position:fixed;
+    inset:0;
+    z-index:25;
+    background:#59394d40;
+  }
+
+  .main{margin-left:0}
+
+  .landing-links{display:none}
+
+  .hero{
+    grid-template-columns:1fr;
+    gap:25px;
+    padding-top:25px;
+  }
+
+  .hero-preview{
+    width:100%;
+    max-width:520px;
+    margin:0 auto;
+  }
+
+  .cards3{grid-template-columns:repeat(2,1fr)}
+}
+
+@media(min-width:851px){
+  body.menu-collapsed .sidebar{
+    transform:translateX(-105%);
+  }
+
+  body.menu-collapsed .main{margin-left:0}
+}
+
+@media(max-width:520px){
+  body{font-size:13px;background-attachment:scroll}
+  .content{padding:16px 12px 80px}
+  .card{padding:17px;border-radius:20px}
+  .topbar{padding:10px 12px;min-height:67px}
+  .topbar-name{display:none}
+  .topbar .iconbtn,.avatar{width:39px;height:39px}
+  .balance{padding:10px;font-size:12px}
+  .stats{gap:10px}
+  .stat{min-height:135px}
+  .statvalue{font-size:23px}
+  .stat .iconbox{width:39px;height:39px}
+  .formgrid{grid-template-columns:1fr;gap:0}
+  .hero h1{font-size:41px}
+  .landing{padding:15px}
+  .landing-nav{padding:11px}
+  .landing-nav .brand{font-size:19px}
+  .landing-nav .brand img{width:34px;height:34px}
+  .landing-nav .btn{font-size:12px;padding:9px 12px}
+  .cards3{gap:10px}
+  .auth-card{padding:25px}
+  .heading h1{font-size:25px}
+  .floating{right:14px;bottom:15px}
+}
+
+@media(prefers-reduced-motion:reduce){
+  *{
+    animation-duration:.01ms!important;
+    transition-duration:.01ms!important;
+    scroll-behavior:auto!important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div id="app"></div>
+
+<div id="toasts"
+     role="status"
+     aria-live="polite"></div>
+
+<div id="loader" class="hidden">
+  <div class="card text-center">
+    <div class="spinner"></div>
+    <p>กำลังดำเนินการ...</p>
+  </div>
+</div>
+
+<dialog id="popup">
+  <div class="modalicon">
+    <i data-lucide="sparkles"></i>
+  </div>
+
+  <h2 id="popupTitle"
+      class="text-xl text-center mb-5"></h2>
+
+  <form id="popupForm">
+    <div id="popupBody"></div>
+
+    <div class="flex gap-3 mt-5">
+      <button type="button"
+              id="popupCancel"
+              class="btn white flex-1">
+        ปิด
+      </button>
+
+      <button type="submit"
+              id="popupConfirm"
+              class="btn primary flex-1">
+        ยืนยัน
+      </button>
+    </div>
+  </form>
+</dialog>
+
+<script>
+'use strict';
+
+/* ==================== CONFIGURATION ==================== */
+
+const GAS_URL =
+  'https://script.google.com/macros/s/AKfycbxtWreGdOzlOPDjdjpedYjMvi4Y-Gn0hn6FhKL4ku1N1xbfDnTGIiTOWbHNI0Oday7F/exec';
+
+const INITIAL = {
+  name:'PonyoShop',
+  logo:'https://i.postimg.cc/rpTf8WkC/IMG-8366.jpg',
+  background:'https://i.postimg.cc/pXTbHwBC/D2DC3F32-5303-4C13-AFA0-6C8EAD901A0E.webp',
+  bank:'K PLUS',
+  account:'1471793465',
+  accountName:'',
+  announcement:'ยินดีต้อนรับสู่ PonyoShop',
+  rateUnit:1000,
+  minTopup:10,
+  maxTopup:5000,
+  trustMode:false,
+  maintenance:false
+};
+
+const S = {
+  config:{...INITIAL},
+  token:sessionStorage.getItem('ponyo_token') || '',
+  user:null,
+  data:null,
+  admin:null,
+  services:[],
+  servicesLoaded:0,
+  notifications:[],
+  busy:false,
+  page:'dashboard',
+  adminTab:'topups',
+  dashTab:'overview',
+  platform:'all',
+  category:'',
+  service:'',
+  query:'',
+  listPage:1
+};
+
+const NAV = [
+  ['dashboard','house','ภาพรวม'],
+  ['order','shopping-cart','สั่งซื้อบริการ'],
+  ['services','layout-list','รายการบริการ'],
+  ['history','receipt-text','ประวัติการสั่งซื้อ'],
+  ['topup','wallet','เติมเงิน'],
+  ['support','headset','ติดต่อแอดมิน']
+];
+
+const PLATFORMS = [
+  ['all','layout-grid','ทั้งหมด'],
+  ['instagram','instagram','Instagram'],
+  ['tiktok','music-2','TikTok'],
+  ['facebook','facebook','Facebook'],
+  ['youtube','youtube','YouTube'],
+  ['twitter','at-sign','X / Twitter'],
+  ['telegram','send','Telegram'],
+  ['discord','messages-square','Discord'],
+  ['spotify','headphones','Spotify'],
+  ['threads','at-sign','Threads'],
+  ['line','message-circle','LINE'],
+  ['shopee','shopping-bag','Shopee'],
+  ['other','ellipsis','อื่น ๆ']
+];
+
+/* ==================== HELPERS ==================== */
+
+const $ = id => document.getElementById(id);
+
+function esc(value){
+  return String(value ?? '').replace(
+    /[&<>"']/g,
+    c => ({
+      '&':'&amp;',
+      '<':'&lt;',
+      '>':'&gt;',
+      '"':'&quot;',
+      "'":'&#39;'
+    })[c]
+  );
+}
+
+function ico(name){
+  return `<i data-lucide="${esc(name)}"></i>`;
+}
+
+function icons(){
+  if(window.lucide) lucide.createIcons();
+}
+
+function safeUrl(value,fallback=''){
+  try{
+    const u = new URL(value);
+    return u.protocol === 'https:'
+      ? u.href : fallback;
+  }catch{
+    return fallback;
+  }
+}
+
+function baht(satang){
+  return '฿'+(
+    Number(satang||0)/100
+  ).toLocaleString('en-US',{
+    minimumFractionDigits:2,
+    maximumFractionDigits:2
+  });
+}
+
+function num(value){
+  return Number(value||0).toLocaleString('en-US');
+}
+
+function date(value){
+  if(!value) return '-';
+
+  const d = new Date(value);
+
+  return Number.isNaN(d.getTime())
+    ? '-'
+    : d.toLocaleString('th-TH',{
+        timeZone:'Asia/Bangkok'
+      });
+}
+
+function brand(){
+  return `
+    <div class="brand">
+      <img alt="Logo"
+           src="${esc(safeUrl(S.config.logo,INITIAL.logo))}">
+      <span>${esc(S.config.name)}</span>
+    </div>`;
+}
+
+function heading(title,description){
+  return `
+    <div class="heading">
+      <h1>${esc(title)}</h1>
+      <p>${esc(description)}</p>
+    </div>`;
+}
+
+function empty(message){
+  return `
+    <div class="empty">
+      ${ico('inbox')}
+      <p>${esc(message)}</p>
+    </div>`;
+}
+
+function button(label,act,id='',cls='secondary'){
+  return `
+    <button type="button"
+            class="btn btn-sm ${esc(cls)}"
+            data-act="${esc(act)}"
+            data-id="${esc(id)}">
+      ${esc(label)}
+    </button>`;
+}
+
+function field(label,name,value='',type='text',attrs=''){
+  return `
+    <div class="group">
+      <label class="label">${esc(label)}</label>
+      <input class="field"
+             name="${esc(name)}"
+             type="${esc(type)}"
+             value="${esc(value)}"
+             ${attrs}>
+    </div>`;
+}
+
+function notice(message,icon='info',warning=false){
+  return `
+    <div class="notice ${warning?'warning':''} mb-3">
+      ${ico(icon)}
+      <span>${esc(message)}</span>
+    </div>`;
+}
+
+function table(headers,rows){
+  return `
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr>
+            ${headers.map(h=>`<th>${esc(h)}</th>`).join('')}
+          </tr>
+        </thead>
+        <tbody>${rows.join('')}</tbody>
+      </table>
+    </div>`;
+}
+
+function applyConfig(c){
+  S.config = {...S.config,...c};
+
+  document.title = S.config.name +
+    ' | Social Media Services';
+
+  const bg = safeUrl(
+    S.config.background,
+    INITIAL.background
+  );
+
+  document.documentElement.style.setProperty(
+    '--bg',
+    `url(${JSON.stringify(bg)})`
+  );
+}
+
+function toast(message,error=false){
+  const el = document.createElement('div');
+
+  el.className = 'toast'+(error?' error':'');
+
+  el.innerHTML = `
+    ${ico(error?'circle-alert':'circle-check')}
+    <span>${esc(message)}</span>`;
+
+  $('toasts').appendChild(el);
+  icons();
+
+  setTimeout(()=>el.remove(),5000);
+}
+
+function badge(status){
+  const k = String(status).toLowerCase();
+
+  const labels = {
+    active:'เปิดใช้งาน',
+    blocked:'ถูกระงับ',
+    pending:'รอดำเนินการ',
+    submitting:'กำลังส่งออเดอร์',
+    processing:'กำลังดำเนินการ',
+    'in progress':'กำลังดำเนินการ',
+    completed:'เสร็จสมบูรณ์',
+    partial:'สำเร็จบางส่วน',
+    canceled:'ยกเลิก',
+    cancelled:'ยกเลิก',
+    review:'รอตรวจสอบ',
+    rejected:'ไม่อนุมัติ',
+    approved:'อนุมัติแล้ว',
+    trusted:'เติมแล้ว / รอตรวจสลิป',
+    waiting_admin:'รอแอดมินตอบ',
+    answered:'ตอบกลับแล้ว',
+    closed:'ปิดรายการ'
+  };
+
+  let cls = '';
+
+  if(['completed','approved','active','answered'].includes(k)){
+    cls='green';
+  }
+
+  if(['rejected','blocked','canceled','cancelled'].includes(k)){
+    cls='red';
+  }
+
+  if(['pending','review','submitting','trusted'].includes(k)){
+    cls='yellow';
+  }
+
+  return `<span class="tag ${cls}">
+    ${esc(labels[k]||status)}
+  </span>`;
+}
+
+function popup(title,body,label='ยืนยัน',readonly=false){
+  return new Promise(resolve=>{
+    const dialog = $('popup');
+    let result = null;
+
+    $('popupTitle').textContent=title;
+    $('popupBody').innerHTML=body;
+    $('popupConfirm').textContent=label;
+
+    $('popupConfirm').classList.toggle(
+      'hidden',readonly
+    );
+
+    $('popupForm').onsubmit=e=>{
+      e.preventDefault();
+
+      result=Object.fromEntries(
+        new FormData(e.target)
+      );
+
+      dialog.close();
+    };
+
+    $('popupCancel').onclick=()=>dialog.close();
+    dialog.onclose=()=>resolve(result);
+
+    dialog.showModal();
+    icons();
+  });
+}
+
+async function confirmBox(title,message){
+  return (
+    await popup(title,`
+      <p class="text-center leading-8">
+        ${esc(message)}
+      </p>
+    `)
+  )!==null;
+}
+
+async function task(fn){
+  if(S.busy)return;
+
+  S.busy=true;
+  $('loader').classList.remove('hidden');
+
+  try{
+    return await fn();
+  }catch(e){
+    toast(e.message||'เกิดข้อผิดพลาด',true);
+  }finally{
+    S.busy=false;
+    $('loader').classList.add('hidden');
+  }
+}
+
+function reqId(kind,payload){
+  const key='ponyo_req_'+kind;
+  const signature=JSON.stringify(payload);
+
+  try{
+    const old=JSON.parse(
+      sessionStorage.getItem(key)||'null'
+    );
+
+    if(old&&old.signature===signature){
+      return old.id;
+    }
+  }catch{}
+
+  const id=crypto.randomUUID();
+
+  sessionStorage.setItem(
+    key,JSON.stringify({id,signature})
+  );
+
+  return id;
+}
+
+function clearReq(kind){
+  sessionStorage.removeItem('ponyo_req_'+kind);
+}
+
+/* ==================== FETCH API ==================== */
+
+async function api(action,data={}){
+  if(!GAS_URL.startsWith('https://script.google.com/')){
+    throw new Error(
+      'กรุณาตั้งค่า GAS_URL ใน index.html'
+    );
+  }
+
+  let response;
+
+  try{
+    response=await fetch(GAS_URL,{
+      method:'POST',
+      headers:{
+        'Content-Type':'text/plain;charset=UTF-8'
+      },
+      redirect:'follow',
+      credentials:'omit',
+      body:JSON.stringify({
+        ...data,
+        action,
+        token:S.token
+      })
+    });
+  }catch{
+    throw new Error(
+      'เชื่อมต่อ Backend ไม่สำเร็จ กรุณาตรวจสอบประวัติก่อนทำรายการซ้ำ'
+    );
+  }
+
+  if(!response.ok){
+    throw new Error('เซิร์ฟเวอร์ไม่พร้อมใช้งาน');
+  }
+
+  let result;
+
+  try{
+    result=await response.json();
+  }catch{
+    throw new Error(
+      'กรุณาตรวจสอบ Web App URL และสิทธิ์การ Deploy'
+    );
+  }
+
+  if(!result.ok){
+    if(result.error==='กรุณาเข้าสู่ระบบใหม่'){
+      clearSession();
+      auth('login');
+    }
+
+    throw new Error(result.error||'ทำรายการไม่สำเร็จ');
+  }
+
+  return result.data;
+}
+
+/* ==================== AUTH SECURITY ==================== */
+
+async function verifier(email,password){
+  const enc=new TextEncoder();
+
+  const key=await crypto.subtle.importKey(
+    'raw',enc.encode(password),
+    'PBKDF2',false,['deriveBits']
+  );
+
+  const bits=await crypto.subtle.deriveBits({
+    name:'PBKDF2',
+    salt:enc.encode(
+      'PonyoShop-v1:'+email.trim().toLowerCase()
+    ),
+    iterations:600000,
+    hash:'SHA-256'
+  },key,256);
+
+  return [...new Uint8Array(bits)]
+    .map(b=>b.toString(16).padStart(2,'0'))
+    .join('');
+}
+
+function clearSession(){
+  S.token='';
+  S.user=null;
+  S.data=null;
+  S.admin=null;
+  S.services=[];
+  S.servicesLoaded=0;
+  S.notifications=[];
+
+  sessionStorage.removeItem('ponyo_token');
+
+  ['order','refill','topup','adjust'].forEach(clearReq);
+
+  document.body.classList.remove('menu-open');
+}
+
+async function refresh(){
+  S.data=await api('dashboard');
+  S.user=S.data.user;
+  applyConfig(S.data.settings);
+}
+
+async function refreshAdmin(){
+  if(S.user?.role==='admin'){
+    S.admin=await api('adminDashboard');
+  }
+}
+
+async function loadServices(force=false){
+  if(
+    force ||
+    !S.services.length ||
+    Date.now()-S.servicesLoaded>300000
+  ){
+    S.services=await api('services');
+    S.servicesLoaded=Date.now();
+  }
+}
+
+async function refreshNotifications(){
+  const token=S.token;
+  const list=await api('notifications');
+
+  if(token!==S.token)return;
+
+  S.notifications=list;
+
+  const el=$('notificationCount');
+
+  if(el){
+    el.textContent=list.length;
+    el.classList.toggle('hidden',!list.length);
+  }
+}
+
+/* ==================== LANDING PAGE ==================== */
+
+function landing(){
+  $('app').innerHTML=`
+    <header class="landing-nav">
+      ${brand()}
+
+      <nav class="landing-links">
+        <a href="#platforms">บริการทั้งหมด</a>
+        <a href="#steps">วิธีใช้งาน</a>
+        <a href="#faq">คำถามที่พบบ่อย</a>
+      </nav>
+
+      <div class="flex gap-2">
+        <button class="btn white" data-act="login">
+          เข้าสู่ระบบ
+        </button>
+        <button class="btn primary" data-act="register">
+          สมัครฟรี
+        </button>
+      </div>
+    </header>
+
+    <main class="landing">
+      <section class="hero">
+        <div>
+          <span class="tag">SOCIAL MEDIA PANEL</span>
+
+          <h1>
+            เพิ่มยอดไลค์<br>
+            <span class="gradient">
+              เพิ่มวิว เพิ่มผู้ติดตาม
+            </span>
+          </h1>
+
+          <p>
+            จัดการบริการโซเชียลมีเดียในที่เดียว
+            เลือกบริการที่ต้องการ ตรวจสอบราคา
+            และติดตามคำสั่งซื้อผ่านบัญชีของคุณ
+          </p>
+
+          <div class="flex flex-wrap gap-3 mt-7">
+            <button class="btn primary" data-act="register">
+              ${ico('sparkles')} เริ่มต้นใช้งาน
+            </button>
+            <button class="btn white" data-act="login">
+              ${ico('log-in')} เข้าสู่ระบบ
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-preview">
+          ${brand()}
+
+          <div class="grid grid-cols-2 gap-3 mt-6">
+            ${[
+              ['heart','เพิ่มไลค์'],
+              ['eye','เพิ่มวิว'],
+              ['users','เพิ่มผู้ติดตาม'],
+              ['chart-no-axes-combined','ติดตามออเดอร์']
+            ].map(x=>`
+              <div class="soft">
+                <div class="iconbox mb-3">
+                  ${ico(x[0])}
+                </div>
+                <strong>${x[1]}</strong>
+              </div>
+            `).join('')}
+          </div>
+
+          <div class="pricebox mt-5">
+            <p class="muted">ระบบจัดการเครดิต</p>
+            <strong>฿0.00</strong>
+          </div>
+        </div>
+      </section>
+
+      <section id="platforms">
+        <div class="section-title">
+          <span class="tag">OUR SERVICES</span>
+          <h2>บริการหลากหลายแพลตฟอร์ม</h2>
+          <p class="muted">
+            รายการจริงขึ้นอยู่กับบริการของ Provider
+          </p>
+        </div>
+
+        <div class="cards3">
+          ${PLATFORMS.slice(1,7).map(p=>`
+            <div class="card text-center">
+              <div class="iconbox mx-auto mb-4">
+                ${ico(p[1])}
+              </div>
+              <h3 class="text-lg">${p[2]}</h3>
+              <p class="muted mt-2">ดูบริการและราคา</p>
+              <button class="btn secondary w-full mt-4"
+                      data-act="login">
+                ดูรายละเอียด
+              </button>
+            </div>
+          `).join('')}
+        </div>
+      </section>
+
+      <section id="steps">
+        <div class="section-title">
+          <h2>เริ่มต้นง่าย ๆ ใน 3 ขั้นตอน</h2>
+        </div>
+
+        <div class="cards3">
+          ${[
+            ['user-round-plus','สมัครสมาชิก','สร้างบัญชีของคุณ'],
+            ['wallet','เติมเครดิต','โอนเงินและแนบสลิป'],
+            ['shopping-cart','เลือกบริการ','ตรวจสอบและสั่งซื้อ']
+          ].map((x,i)=>`
+            <div class="card">
+              <div class="flex justify-between mb-4">
+                <div class="iconbox">${ico(x[0])}</div>
+                <span class="tag">STEP ${i+1}</span>
+              </div>
+              <h3 class="text-lg">${x[1]}</h3>
+              <p class="muted mt-2">${x[2]}</p>
+            </div>
+          `).join('')}
+        </div>
+      </section>
+
+      <section id="faq">
+        <div class="section-title">
+          <h2>คำถามที่พบบ่อย</h2>
+        </div>
+
+        <div class="card">
+          <details>
+            <summary>ต้องใช้รหัสผ่านโซเชียลหรือไม่?</summary>
+            <p>
+              ไม่ต้องใช้รหัสผ่านโซเชียลมีเดีย
+              ใช้เฉพาะลิงก์หรือ Username ที่บริการกำหนด
+            </p>
+          </details>
+
+          <details>
+            <summary>เติมเงินอย่างไร?</summary>
+            <p>
+              เข้าสู่ระบบ เลือกเมนูเติมเงิน
+              โอนเงินและส่งหลักฐานการชำระเงิน
+            </p>
+          </details>
+
+          <details>
+            <summary>หากยอดลดลงต้องทำอย่างไร?</summary>
+            <p>
+              สามารถส่งคำขอเคลมให้แอดมิน
+              หรือขอเติมยอดแบบมีค่าบริการได้
+            </p>
+          </details>
+
+          <details>
+            <summary>บริการมีความเสี่ยงหรือไม่?</summary>
+            <p>
+              การเพิ่มยอดอาจขัดกับข้อกำหนดของบางแพลตฟอร์ม
+              และยอดอาจลดลงหรือถูกนำออกได้
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="text-center muted p-10">
+      ${esc(S.config.name)} · Social Media Services
+    </footer>`;
+
+  icons();
+}
+
+/* ==================== LOGIN / REGISTER ==================== */
+
+function auth(mode){
+  const reg=mode==='register';
+
+  $('app').innerHTML=`
+    <main class="auth">
+      <div class="auth-card">
+        <button class="btn white btn-sm mb-5"
+                data-act="landing">
+          ${ico('arrow-left')} หน้าแรก
+        </button>
+
+        <img class="auth-logo"
+             src="${esc(safeUrl(S.config.logo))}"
+             alt="Logo">
+
+        <h1 class="text-3xl text-center mb-2">
+          ${reg?'สมัครสมาชิก':'เข้าสู่ระบบ'}
+        </h1>
+
+        <p class="muted text-center mb-7">
+          ยินดีต้อนรับสู่ ${esc(S.config.name)}
+        </p>
+
+        <form id="authForm">
+          ${reg?field(
+            'ชื่อผู้ใช้งาน','name','','text',
+            'required minlength="2" maxlength="60"'
+          ):''}
+
+          ${field(
+            'อีเมล','email','','email',
+            'required autocomplete="email"'
+          )}
+
+          <div class="group">
+            <label class="label">รหัสผ่าน</label>
+            <div class="relative">
+              <input class="field pr-12"
+                     id="password" name="password"
+                     type="password" required
+                     minlength="12" maxlength="128"
+                     autocomplete="${reg?'new-password':'current-password'}"
+                     placeholder="อย่างน้อย 12 ตัวอักษร">
+
+              <button type="button"
+                      class="absolute right-4 top-4 muted"
+                      data-act="toggle-password">
+                ${ico('eye')}
+              </button>
+            </div>
+          </div>
+
+          ${reg?`
+            ${field(
+              'ยืนยันรหัสผ่าน','confirmPassword',
+              '','password','required minlength="12"'
+            )}
+
+            <details class="small muted mb-5">
+              <summary>รหัสสำหรับผู้ดูแลระบบ (ถ้ามี)</summary>
+              <input class="field mt-3"
+                     name="invite" type="password"
+                     autocomplete="off">
+            </details>
+
+            <label class="flex gap-3 mb-6">
+              <input type="checkbox" required
+                     class="accent-pink-400 mt-1">
+              <span class="small muted">
+                ฉันเข้าใจเงื่อนไขและความเสี่ยง
+                ของบริการโซเชียลมีเดีย
+              </span>
+            </label>
+          `:''}
+
+          <button class="btn primary w-full">
+            ${ico(reg?'user-round-plus':'log-in')}
+            ${reg?'สร้างบัญชี':'เข้าสู่ระบบ'}
+          </button>
+        </form>
+
+        <p class="text-center mt-6 muted">
+          ${reg?'มีบัญชีอยู่แล้ว?':'ยังไม่มีบัญชี?'}
+          <button class="text-pink-600 font-medium"
+                  data-act="${reg?'login':'register'}">
+            ${reg?'เข้าสู่ระบบ':'สมัครสมาชิก'}
+          </button>
+        </p>
+      </div>
+    </main>`;
+
+  $('authForm').onsubmit=async e=>{
+    e.preventDefault();
+
+    const d=Object.fromEntries(new FormData(e.target));
+
+    if(reg&&d.password!==d.confirmPassword){
+      return toast('รหัสผ่านไม่ตรงกัน',true);
+    }
+
+    await task(async()=>{
+      const r=await api(mode,{
+        name:d.name,
+        email:d.email,
+        invite:d.invite,
+        verifier:await verifier(d.email,d.password)
+      });
+
+      S.token=r.token;
+      S.user=r.user;
+
+      sessionStorage.setItem('ponyo_token',S.token);
+
+      await refresh();
+
+      S.page='dashboard';
+
+      renderApp();
+      refreshNotifications().catch(()=>{});
+      toast('เข้าสู่ระบบสำเร็จ');
+    });
+  };
+
+  icons();
+}
+
+/* ==================== APP SHELL ==================== */
+
+function renderApp(){
+  if(!S.user||!S.data)return auth('login');
+
+  const nav=n=>`
+    <button class="navitem ${S.page===n[0]?'active':''}"
+            data-page="${n[0]}">
+      ${ico(n[1])} ${n[2]}
+    </button>`;
+
+  $('app').innerHTML=`
+    <div class="overlay" data-act="menu"></div>
+
+    <aside class="sidebar">
+      ${brand()}
+
+      <p class="navlabel">เมนูหลัก</p>
+
+      ${NAV.map(nav).join('')}
+
+      ${S.user.role==='admin'?`
+        <p class="navlabel">ผู้ดูแลระบบ</p>
+        ${nav(['admin','shield-check','ระบบหลังบ้าน'])}
+      `:''}
+
+      <div class="mt-auto pt-6">
+        <div class="soft mb-4">
+          <p class="small muted">บัญชีของคุณ</p>
+          <strong>${esc(S.user.name)}</strong>
+          <p class="small muted break-any">
+            ${esc(S.user.email)}
+          </p>
+        </div>
+
+        <button class="navitem" data-act="logout">
+          ${ico('log-out')} ออกจากระบบ
+        </button>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="flex gap-3 items-center">
+          <button class="iconbtn" data-act="menu"
+                  aria-label="เปิดเมนู">
+            ${ico('menu')}
+          </button>
+
+          <span class="topbar-name font-medium">
+            ${esc(S.config.name)}
+          </span>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <button class="balance" data-page="topup">
+            ${ico('wallet')}
+            ${baht(S.data.wallet.balance)}
+          </button>
+
+          <button class="iconbtn"
+                  data-act="notifications"
+                  aria-label="แจ้งเตือน">
+            ${ico('bell')}
+            <span id="notificationCount"
+                  class="dot ${S.notifications.length?'':'hidden'}">
+              ${S.notifications.length}
+            </span>
+          </button>
+
+          <button class="avatar" data-act="profile"
+                  aria-label="บัญชีของฉัน">
+            ${esc(S.user.name.charAt(0).toUpperCase())}
+          </button>
+        </div>
+      </header>
+
+      <main id="content" class="content"></main>
+    </div>
+
+    <button class="floating" data-page="support"
+            aria-label="ติดต่อแอดมิน">
+      ${ico('message-circle')}
+    </button>`;
+
+  renderPage();
+}
+
+function renderPage(){
+  const pages={
+    dashboard:dashboard,
+    order:orderPage,
+    services:servicesPage,
+    history:historyPage,
+    topup:topupPage,
+    support:supportPage,
+    admin:adminPage
+  };
+
+  (pages[S.page]||dashboard)();
+  icons();
+}
+
+async function navigate(page){
+  if(!S.user)return auth('login');
+
+  if(page==='admin'&&S.user.role!=='admin')return;
+
+  document.body.classList.remove('menu-open');
+
+  await task(async()=>{
+    if(['order','services'].includes(page)){
+      await loadServices();
+    }
+
+    if(page==='admin'){
+      await refreshAdmin();
+    }
+
+    if(['dashboard','history','topup','support'].includes(page)){
+      await refresh();
+    }
+
+    S.page=page;
+    renderApp();
+
+    window.scrollTo({top:0,behavior:'auto'});
+  });
+}
+
+/* ==================== DASHBOARD ==================== */
+
+function stat(label,value,icon,bg,color){
+  return `
+    <div class="card stat">
+      <div class="iconbox"
+           style="background:${bg};color:${color}">
+        ${ico(icon)}
+      </div>
+      <p class="muted">${esc(label)}</p>
+      <div class="statvalue">${esc(value)}</div>
+    </div>`;
+}
+
+function dashboard(){
+  const d=S.data;
+  const orders=d.orders;
+
+  const completed=orders.filter(
+    o=>String(o.status).toLowerCase()==='completed'
+  ).length;
+
+  const pending=orders.filter(o=>
+    !/^(completed|partial|rejected|canceled|cancelled)$/i
+      .test(o.status)
+  ).length;
+
+  $('content').innerHTML=`
+    ${heading(
+      'สวัสดี, '+S.user.name,
+      'ยินดีต้อนรับกลับมา นี่คือภาพรวมบัญชีของคุณ'
+    )}
+
+    ${notice(S.config.announcement,'megaphone')}
+
+    <div class="tabs mt-5">
+      <button class="tab ${S.dashTab==='overview'?'active':''}"
+              data-act="dash-tab" data-id="overview">
+        ${ico('house')} ภาพรวม
+      </button>
+
+      <button class="tab ${S.dashTab==='stats'?'active':''}"
+              data-act="dash-tab" data-id="stats">
+        ${ico('chart-column')} สถิติเชิงลึก
+      </button>
+    </div>
+
+    ${S.dashTab==='overview'?`
+      <div class="stats">
+        ${stat(
+          'ยอดเงินคงเหลือ',baht(d.wallet.balance),
+          'wallet','#e4f7ed','#46a37e'
+        )}
+
+        ${stat(
+          'ยอดใช้จ่ายสะสม',baht(d.wallet.spent),
+          'chart-no-axes-combined','#eee7fb','#a286d2'
+        )}
+
+        ${stat(
+          'คำสั่งซื้อทั้งหมด',num(orders.length),
+          'shopping-bag','#fff1e0','#ce995a'
+        )}
+
+        ${stat(
+          'ระดับสมาชิก',
+          S.user.role==='admin'?'แอดมิน':'สมาชิกทั่วไป',
+          'crown','#fbe5f0','#cb76a0'
+        )}
+      </div>
+
+      <div class="grid grid-cols-2 gap-3 mb-6">
+        <button class="btn primary" data-page="order">
+          ${ico('shopping-cart')} สั่งซื้อบริการ
+        </button>
+
+        <button class="btn white" data-page="topup">
+          ${ico('wallet')} เติมเงิน
+        </button>
+      </div>
+    `:`
+      <div class="card my-5">
+        <h2 class="text-xl mb-5">สถิติคำสั่งซื้อ</h2>
+
+        ${[
+          ['เสร็จสมบูรณ์',completed],
+          ['กำลังดำเนินการ',pending],
+          ['สถานะอื่น ๆ',orders.length-completed-pending]
+        ].map(x=>`
+          <div class="flex justify-between">
+            <span>${x[0]}</span>
+            <strong>${x[1]}</strong>
+          </div>
+          <div class="track">
+            <div class="fill"
+                 style="width:${orders.length?
+                   x[1]/orders.length*100:0}%"></div>
+          </div>
+        `).join('')}
+      </div>
+    `}
+
+    <section class="card">
+      <div class="flex justify-between items-center mb-5">
+        <h2 class="text-lg">ออเดอร์ล่าสุด</h2>
+        ${button('ดูทั้งหมด','go','history')}
+      </div>
+
+      ${orders.length
+        ?orderTable(orders.slice(0,5),false)
+        :empty('ยังไม่มีคำสั่งซื้อ')}
+    </section>`;
+}
+
+/* ==================== ORDER PAGE ==================== */
+
+function platformOf(s){
+  const t=(s.name+' '+s.category).toLowerCase();
+
+  const rules=[
+    ['instagram',/instagram|อินสตาแกรม|ไอจี/],
+    ['tiktok',/tiktok|tik tok|ติ๊กต๊อก|ติ๊กต็อก/],
+    ['facebook',/facebook|เฟซบุ๊ก|เฟสบุ๊ค|เฟสบุ๊ก/],
+    ['youtube',/youtube|ยูทูบ|ยูทูป/],
+    ['twitter',/twitter|\bx\b/],
+    ['telegram',/telegram/],
+    ['discord',/discord/],
+    ['spotify',/spotify/],
+    ['threads',/threads/],
+    ['line',/\bline\b|ไลน์/],
+    ['shopee',/shopee/]
+  ];
+
+  return rules.find(x=>x[1].test(t))?.[0]||'other';
+}
+
+function filteredPlatform(){
+  return S.services.filter(s=>
+    S.platform==='all'||platformOf(s)===S.platform
+  );
+}
+
+function selected(){
+  return S.services.find(s=>s.id===S.service);
+}
+
+function charge(s,q){
+  q=Number(q);
+
+  if(!s||!Number.isSafeInteger(q)||q<=0)return 0;
+
+  return Math.ceil(
+    q*Number(s.rate)/Number(S.config.rateUnit)*100
+  );
+}
+
+function orderPage(){
+  $('content').innerHTML=`
+    ${heading(
+      'สั่งซื้อบริการ',
+      'เลือกแพลตฟอร์มและบริการที่ต้องการ'
+    )}
+
+    <div class="columns">
+      <section class="card">
+
+        <div class="soft flex items-center gap-3 mb-5">
+          ${ico('layers')}
+          <strong>SERVICE PANEL</strong>
+          <span class="muted small">
+            ${num(S.services.length)} บริการ
+          </span>
+        </div>
+
+        ${S.config.maintenance
+          ?notice('ระบบปิดปรับปรุงชั่วคราว','alert-triangle',true)
+          :''}
+
+        <div class="flex justify-between items-center mb-4">
+          <label class="label !mb-0">
+            ${ico('list-filter')} กรองตามแพลตฟอร์ม
+          </label>
+          ${button('โหลดใหม่','reload-services')}
+        </div>
+
+        <div class="platforms mb-6">
+          ${PLATFORMS.map(p=>`
+            <button class="platform ${S.platform===p[0]?'active':''}"
+                    data-act="platform"
+                    data-id="${p[0]}"
+                    title="${p[2]}"
+                    aria-label="${p[2]}">
+              ${ico(p[1])}
+            </button>
+          `).join('')}
+        </div>
+
+        <div class="group">
+          <input class="field" id="orderSearch"
+                 placeholder="ค้นหาบริการ เช่น TikTok, R30">
+        </div>
+
+        <form id="orderForm">
+          <div class="group">
+            <label class="label">
+              ${ico('folder')} หมวดหมู่
+            </label>
+
+            <select class="field" id="category"></select>
+          </div>
+
+          <div class="group">
+            <label class="label">
+              ${ico('heart-handshake')} บริการ
+            </label>
+
+            <select class="field" id="service"
+                    required></select>
+
+            <p id="serviceHint"
+               class="small muted mt-2"></p>
+          </div>
+
+          <div id="serviceDetails"
+               class="details-box"></div>
+
+          ${field(
+            'ลิงก์ / Username','link','','text',
+            'required maxlength="1500" placeholder="https://... หรือ @username"'
+          )}
+
+          <div class="group">
+            <label class="label">
+              ${ico('hash')} ปริมาณ
+            </label>
+
+            <input class="field" id="quantity"
+                   name="quantity" type="number"
+                   min="1" step="1" required
+                   placeholder="กรอกจำนวน">
+
+            <p id="quantityHint"
+               class="small muted mt-3"></p>
+          </div>
+
+          <div class="pricebox mb-5">
+            <p class="muted">ยอดที่ต้องชำระ</p>
+            <strong id="orderTotal">฿0.00</strong>
+          </div>
+
+          <label class="flex gap-3 mb-5">
+            <input type="checkbox" required
+                   class="accent-pink-400 mt-1">
+            <span class="small muted">
+              ตรวจสอบลิงก์ จำนวน และรายละเอียดเรียบร้อยแล้ว
+            </span>
+          </label>
+
+          <button class="btn primary w-full"
+                  id="orderSubmit">
+            ${ico('shopping-cart')} สั่งซื้อบริการ
+          </button>
+        </form>
+      </section>
+
+      <aside class="card">
+        <div class="flex items-center gap-3 mb-5">
+          <div class="iconbox">${ico('shield-alert')}</div>
+          <h2 class="text-lg">คำเตือนสำคัญ</h2>
+        </div>
+
+        ${[
+          ['lock-open','ตั้งค่าบัญชีเป็นสาธารณะ'],
+          ['user-round','ไม่เปลี่ยน Username ระหว่างดำเนินการ'],
+          ['clock','เวลาจัดส่งขึ้นอยู่กับ Provider'],
+          ['copy-x','ไม่สั่งซ้ำขณะออเดอร์เดิมยังไม่เสร็จ'],
+          ['refresh-cw','ยอดที่ได้รับอาจลดลงภายหลัง'],
+          ['ban','ห้ามใช้บริการกับเนื้อหาผิดกฎหมาย']
+        ].map(x=>notice(x[1],x[0])).join('')}
+
+        <button class="btn secondary w-full mt-4"
+                data-page="support">
+          ${ico('headset')} ติดต่อแอดมิน
+        </button>
+      </aside>
+    </div>`;
+
+  categories();
+
+  $('category').onchange=()=>{
+    S.category=$('category').value;
+    S.service='';
+    serviceOptions();
+  };
+
+  $('orderSearch').oninput=serviceOptions;
+
+  $('service').onchange=()=>{
+    S.service=$('service').value;
+    serviceDetails();
+  };
+
+  $('quantity').oninput=updateTotal;
+  $('orderForm').onsubmit=submitOrder;
+}
+
+function categories(){
+  const categories=[...new Set(
+    filteredPlatform().map(s=>s.category)
+  )].sort();
+
+  if(!categories.includes(S.category))S.category='';
+
+  $('category').innerHTML=`
+    <option value="">ทุกหมวดหมู่</option>
+    ${categories.map(c=>`
+      <option value="${esc(c)}"
+              ${c===S.category?'selected':''}>
+        ${esc(c)}
+      </option>
+    `).join('')}`;
+
+  serviceOptions();
+}
+
+function serviceOptions(){
+  const query=$('orderSearch').value.trim().toLowerCase();
+
+  const items=filteredPlatform().filter(s=>
+    (!S.category||s.category===S.category)&&
+    (s.id+' '+s.name+' '+s.category)
+      .toLowerCase().includes(query)
+  );
+
+  const visible=items.slice(0,300);
+  const current=items.find(s=>s.id===S.service);
+
+  if(current&&!visible.includes(current))visible.push(current);
+
+  $('service').innerHTML=`
+    <option value="">เลือกบริการ</option>
+
+    ${visible.map(s=>`
+      <option value="${esc(s.id)}"
+              ${s.id===S.service?'selected':''}>
+        ${esc(s.id)} - ${esc(s.name)}
+        - ฿${esc(s.rate)}
+        ${s.supported?'':' [ติดต่อแอดมิน]'}
+      </option>
+    `).join('')}`;
+
+  S.service=$('service').value;
+
+  $('serviceHint').textContent=
+    'พบ '+num(items.length)+' รายการ'+
+    (items.length>300?' กรุณาค้นหาเพิ่มเติม':'');
+
+  serviceDetails();
+}
+
+function serviceDetails(){
+  const s=selected();
+
+  if(!s){
+    $('serviceDetails').innerHTML=
+      '<p class="muted">กรุณาเลือกบริการ</p>';
+
+    $('orderSubmit').disabled=true;
+    updateTotal();
+    return;
+  }
+
+  $('serviceDetails').innerHTML=`
+    <h3 class="flex items-center gap-2 mb-4">
+      ${ico('sparkles')} สิ่งที่คุณจะได้รับ
+    </h3>
+
+    <p class="font-medium mb-4">
+      ${esc(s.name)}
+    </p>
+
+    <div class="detailgrid">
+      ${[
+        ['ราคาต่อ '+num(S.config.rateUnit)+' หน่วย','฿'+s.rate],
+        ['จำนวนขั้นต่ำ',num(s.min)],
+        ['จำนวนสูงสุด',num(s.max)],
+        ['เวลาเฉลี่ย',s.averageTime||'ไม่ระบุ']
+      ].map(x=>`
+        <div class="detailitem">
+          <p class="small muted mb-1">${esc(x[0])}</p>
+          <strong>${esc(x[1])}</strong>
+        </div>
+      `).join('')}
+    </div>
+
+    ${s.description?`
+      <p class="small leading-7 mt-4 whitespace-pre-wrap">
+        ${esc(s.description)}
+      </p>
+    `:''}
+
+    ${s.supported?'':notice(
+      'บริการประเภทนี้ต้องติดต่อแอดมิน'
+    )}`;
+
+  $('quantity').min=s.min||1;
+  $('quantity').max=s.max||1;
+
+  $('quantityHint').textContent=
+    'จำนวนขั้นต่ำ '+num(s.min)+
+    ' - สูงสุด '+num(s.max);
+
+  $('orderSubmit').disabled=
+    !s.supported||S.config.maintenance;
+
+  updateTotal();
+  icons();
+}
+
+function updateTotal(){
+  $('orderTotal').textContent=baht(
+    charge(selected(),$('quantity').value)
+  );
+}
+
+async function submitOrder(e){
+  e.preventDefault();
+
+  const s=selected();
+  const d=Object.fromEntries(new FormData(e.target));
+  const amount=charge(s,d.quantity);
+
+  if(!s||!s.supported||!amount){
+    return toast('กรุณาเลือกบริการและกรอกจำนวน',true);
+  }
+
+  if(amount>S.data.wallet.balance){
+    return toast('เครดิตไม่เพียงพอ',true);
+  }
+
+  if(!await confirmBox(
+    'ยืนยันคำสั่งซื้อ',
+    'จำนวน '+num(d.quantity)+' หน่วย รวม '+baht(amount)
+  ))return;
+
+  await task(async()=>{
+    const payload={
+      service:s.id,
+      link:d.link.trim(),
+      quantity:Number(d.quantity),
+      expectedAmount:amount
+    };
+
+    const r=await api('order',{
+      ...payload,
+      requestId:reqId('order',payload)
+    });
+
+    clearReq('order');
+
+    await refresh();
+
+    S.page='history';
+    renderApp();
+
+    toast(
+      r.status==='Rejected'
+        ?'Provider ปฏิเสธรายการ ไม่หักเครดิต'
+        :r.status==='Review'
+          ?'รอตรวจสอบ กรุณาอย่าสั่งซ้ำ'
+          :'ส่งคำสั่งซื้อเรียบร้อย'
+    );
+  });
+}
+
+/* ==================== SERVICE CATALOG ==================== */
+
+function servicesPage(){
+  const list=S.services.filter(s=>
+    (s.id+' '+s.name+' '+s.category)
+      .toLowerCase().includes(S.query.toLowerCase())
+  );
+
+  const size=30;
+  const pages=Math.max(1,Math.ceil(list.length/size));
+
+  S.listPage=Math.max(1,Math.min(S.listPage,pages));
+
+  const rows=list.slice(
+    (S.listPage-1)*size,S.listPage*size
+  );
+
+  $('content').innerHTML=`
+    ${heading('รายการบริการ','ตรวจสอบราคาและบริการทั้งหมด')}
+
+    <section class="card">
+      <form id="searchForm" class="flex gap-2 mb-5">
+        <input class="field" name="query"
+               value="${esc(S.query)}"
+               placeholder="ค้นหาบริการหรือ Service ID">
+
+        <button class="btn primary">
+          ${ico('search')} ค้นหา
+        </button>
+      </form>
+
+      <div class="flex justify-between items-center mb-4">
+        <span class="muted">${num(list.length)} รายการ</span>
+        ${button('โหลดใหม่','reload-services')}
+      </div>
+
+      ${rows.length?table(
+        ['ID','บริการ','ราคา / '+num(S.config.rateUnit),'ขั้นต่ำ','สูงสุด','สั่งซื้อ'],
+        rows.map(s=>`
+          <tr>
+            <td>${esc(s.id)}</td>
+            <td style="min-width:240px;white-space:normal">
+              <strong>${esc(s.name)}</strong>
+              <p class="small muted">${esc(s.category)}</p>
+            </td>
+            <td>฿${esc(s.rate)}</td>
+            <td>${num(s.min)}</td>
+            <td>${num(s.max)}</td>
+            <td>
+              ${s.supported
+                ?button('เลือก','select-service',s.id)
+                :button('สอบถาม','go','support')}
+            </td>
+          </tr>
+        `)
+      ):empty('ไม่พบบริการ')}
+
+      <div class="flex justify-between items-center mt-5">
+        <button class="btn white btn-sm"
+                data-act="list-page"
+                data-id="${S.listPage-1}"
+                ${S.listPage<=1?'disabled':''}>
+          ก่อนหน้า
+        </button>
+
+        <span class="muted small">${S.listPage} / ${pages}</span>
+
+        <button class="btn white btn-sm"
+                data-act="list-page"
+                data-id="${S.listPage+1}"
+                ${S.listPage>=pages?'disabled':''}>
+          ถัดไป
+        </button>
+      </div>
+    </section>`;
+
+  $('searchForm').onsubmit=e=>{
+    e.preventDefault();
+
+    S.query=new FormData(e.target).get('query');
+    S.listPage=1;
+
+    renderPage();
+  };
+}
+
+/* ==================== ORDER HISTORY ==================== */
+
+function orderTable(rows,actions=true,admin=false){
+  return table(
+    ['ออเดอร์','บริการ','จำนวน','ราคา','สถานะ',
+      ...(actions?['จัดการ']:[])],
+
+    rows.map(o=>`
+      <tr>
+        <td>
+          <strong>#${esc(o.providerId||o.id.slice(0,8))}</strong>
+          <p class="small muted">${date(o.created)}</p>
+        </td>
+
+        <td style="min-width:210px;white-space:normal">
+          ${esc(o.serviceName)}
+          ${o.parent?'<p class="small muted">เติมยอด</p>':''}
+          ${admin?`
+            <p class="small muted break-any">${esc(o.link)}</p>
+          `:''}
+        </td>
+
+        <td>${num(o.quantity)}</td>
+        <td>${baht(o.amount)}</td>
+        <td>${badge(o.status)}</td>
+
+        ${actions?`
+          <td>
+            <div class="flex flex-wrap gap-2">
+              ${button('รายละเอียด','order-details',o.id)}
+
+              ${o.providerId
+                ?button('อัปเดต','order-status',o.id):''}
+
+              ${!admin&&/^completed$/i.test(o.status)&&!o.parent
+                ?button('เติมยอด','refill',o.id):''}
+
+              ${!admin
+                ?button('ขอเคลม','claim',o.id):''}
+
+              ${admin&&['Review','Submitting'].includes(o.status)
+                ?button('ตรวจสอบ','resolve',o.id):''}
+            </div>
+          </td>
+        `:''}
+      </tr>
+    `)
+  );
+}
+
+function historyPage(){
+  $('content').innerHTML=`
+    ${heading(
+      'ประวัติการสั่งซื้อ',
+      'ติดตามสถานะ ขอเติมยอด และเคลมสินค้า'
+    )}
+
+    <div class="card">
+      ${S.data.orders.length
+        ?orderTable(S.data.orders)
+        :empty('ยังไม่มีคำสั่งซื้อ')}
+    </div>`;
+}
+
+function findOrder(id){
+  const list=S.page==='admin'
+    ?S.admin.orders:S.data.orders;
+
+  return list.find(o=>o.id===id);
+}
+
+async function showOrder(id){
+  const o=findOrder(id);
+
+  if(!o)return;
+
+  await popup('รายละเอียดออเดอร์',`
+    <div class="soft leading-8 break-any">
+      <p>รหัสรายการ: ${esc(o.id)}</p>
+      <p>Provider ID: ${esc(o.providerId||'-')}</p>
+      <p>บริการ: ${esc(o.serviceName)}</p>
+      <p>ลิงก์: ${esc(o.link)}</p>
+      <p>จำนวน: ${num(o.quantity)}</p>
+      <p>ราคา: ${baht(o.amount)}</p>
+      <p>ยอดเริ่มต้น: ${esc(o.startCount??'-')}</p>
+      <p>จำนวนคงเหลือ: ${esc(o.remains??'-')}</p>
+      <p>สถานะ: ${badge(o.status)}</p>
+    </div>
+  `,'',true);
+}
+
+async function refill(id){
+  const o=findOrder(id);
+
+  if(!o)return;
+
+  const loaded=await task(async()=>{
+    await loadServices();
+    return true;
+  });
+
+  if(!loaded)return;
+
+  const s=S.services.find(s=>s.id===o.service);
+
+  if(!s||!s.supported){
+    return toast('กรุณาติดต่อแอดมิน',true);
+  }
+
+  const max=Math.min(s.max,o.quantity);
+
+  if(max<s.min){
+    return toast('จำนวนไม่ถึงขั้นต่ำ กรุณาติดต่อแอดมิน',true);
+  }
+
+  const promise=popup('ขอเติมยอด',`
+    ${notice(
+      'ระบบจะสร้างออเดอร์ใหม่และหักเครดิตตามจำนวนที่ระบุ ไม่ใช่การเติมยอดฟรี'
+    )}
+
+    <label class="label">จำนวนยอดที่ต้องการเติม</label>
+
+    <input class="field"
+           name="quantity"
+           id="refillQty"
+           type="number"
+           step="1"
+           min="${s.min}"
+           max="${max}"
+           value="${s.min}"
+           required>
+
+    <div class="pricebox mt-4">
+      <p class="muted">ค่าเติมยอด</p>
+      <strong id="refillTotal">${baht(charge(s,s.min))}</strong>
+    </div>
+  `,'ยืนยันและหักเครดิต');
+
+  $('refillQty').oninput=e=>{
+    $('refillTotal').textContent=baht(
+      charge(s,e.target.value)
+    );
+  };
+
+  const d=await promise;
+
+  if(!d)return;
+
+  await task(async()=>{
+    const payload={
+      orderId:id,
+      quantity:Number(d.quantity),
+      expectedAmount:charge(s,d.quantity)
+    };
+
+    const r=await api('refill',{
+      ...payload,
+      requestId:reqId('refill',payload)
+    });
+
+    clearReq('refill');
+
+    await refresh();
+    renderApp();
+
+    toast(
+      r.status==='Rejected'
+        ?'Provider ปฏิเสธรายการ ไม่หักเครดิต'
+        :r.status==='Review'
+          ?'รอตรวจสอบ กรุณาอย่าสั่งซ้ำ'
+          :'ส่งคำขอเติมยอดเรียบร้อย'
+    );
+  });
+}
+
+/* ==================== TOPUP PAGE ==================== */
+
+function topupPage(){
+  const c=S.config;
+
+  $('content').innerHTML=`
+    ${heading(
+      'เติมเงินเข้าระบบ',
+      'โอนเงินและแนบหลักฐานการชำระเงิน'
+    )}
+
+    <div class="columns">
+      <section class="card">
+
+        <div class="soft mb-5">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="iconbox"
+                 style="background:#e3f5eb;color:#3d9b70">
+              ${ico('landmark')}
+            </div>
+
+            <div>
+              <h3>${esc(c.bank)}</h3>
+              <p class="small muted">บัญชีรับชำระเงิน</p>
+            </div>
+          </div>
+
+          <p class="muted small">เลขบัญชี</p>
+          <p class="text-3xl font-medium my-3">
+            ${esc(c.account)}
+          </p>
+
+          ${c.accountName?`
+            <p class="muted">${esc(c.accountName)}</p>
+          `:''}
+
+          <button class="btn white w-full mt-4"
+                  data-act="copy-account">
+            ${ico('copy')} คัดลอกเลขบัญชี
+          </button>
+        </div>
+
+        <form id="topupForm">
+          ${field(
+            'จำนวนเงินที่โอน (บาท)',
+            'amount','','number',
+            `required step=".01" min="${c.minTopup}" max="${c.maxTopup}"`
+          )}
+
+          <div class="group">
+            <label class="label">
+              ${ico('image-up')} แนบสลิป
+            </label>
+
+            <div class="upload">
+              ${ico('cloud-upload')}
+              <p class="mb-3">เลือกหลักฐานการโอนเงิน</p>
+
+              <input type="file" id="slip"
+                     class="max-w-full"
+                     accept="image/jpeg,image/png"
+                     required>
+
+              <p class="small muted mt-3">
+                JPG หรือ PNG ขนาดไม่เกิน 2 MB
+              </p>
+
+              <img id="slipPreview"
+                   class="hidden"
+                   alt="ตัวอย่างสลิป">
+            </div>
+          </div>
+
+          ${notice(
+            c.trustMode
+              ?'ระบบอาจเติมเครดิตให้ก่อนตามวงเงินเชื่อใจ และแอดมินจะตรวจสอบสลิปทุกครั้ง'
+              :'เครดิตจะเข้าหลังแอดมินตรวจสอบหลักฐานการโอนเงิน',
+            'shield-alert',true
+          )}
+
+          <label class="flex gap-3 my-5">
+            <input type="checkbox" required
+                   class="accent-pink-400">
+            <span class="small">
+              ฉันยืนยันว่าเป็นหลักฐานการโอนเงินจริง
+            </span>
+          </label>
+
+          <button class="btn primary w-full">
+            ${ico('circle-check')} ส่งหลักฐานเติมเงิน
+          </button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2 class="text-lg mb-5">ประวัติการเติมเงิน</h2>
+
+        ${S.data.topups.length
+          ?S.data.topups.map(t=>`
+            <div class="soft mb-3">
+              <div class="flex justify-between items-center gap-2">
+                <strong class="text-xl">${baht(t.amount)}</strong>
+                ${badge(t.status)}
+              </div>
+              <p class="small muted mt-2">${date(t.created)}</p>
+            </div>
+          `).join('')
+          :empty('ยังไม่มีประวัติการเติมเงิน')}
+      </section>
+    </div>`;
+
+  $('slip').onchange=e=>{
+    const f=e.target.files[0];
+    const preview=$('slipPreview');
+
+    if(!f){
+      preview.classList.add('hidden');
+      return;
+    }
+
+    if(f.size>2*1024*1024){
+      e.target.value='';
+      preview.classList.add('hidden');
+      return toast('ไฟล์มีขนาดเกิน 2 MB',true);
+    }
+
+    const reader=new FileReader();
+
+    reader.onload=()=>{
+      preview.src=reader.result;
+      preview.classList.remove('hidden');
+    };
+
+    reader.readAsDataURL(f);
+  };
+
+  $('topupForm').onsubmit=submitTopup;
+}
+
+function base64(file){
+  return new Promise((resolve,reject)=>{
+    const r=new FileReader();
+
+    r.onload=()=>resolve(
+      String(r.result).split(',')[1]
+    );
+
+    r.onerror=reject;
+    r.readAsDataURL(file);
+  });
+}
+
+async function submitTopup(e){
+  e.preventDefault();
+
+  const file=$('slip').files[0];
+  const d=Object.fromEntries(new FormData(e.target));
+
+  if(!file||file.size>2*1024*1024){
+    return toast('กรุณาแนบสลิปให้ถูกต้อง',true);
+  }
+
+  if(!await confirmBox(
+    'ยืนยันการส่งสลิป',
+    'ยอดโอน '+d.amount+' บาท'
+  ))return;
+
+  await task(async()=>{
+    const signature={
+      amount:d.amount,
+      name:file.name,
+      size:file.size,
+      modified:file.lastModified
+    };
+
+    const r=await api('topup',{
+      amount:d.amount,
+      file:await base64(file),
+      requestId:reqId('topup',signature)
+    });
+
+    clearReq('topup');
+
+    await refresh();
+    renderApp();
+
+    toast(
+      r.status==='trusted'
+        ?'เติมเครดิตแล้ว แอดมินจะตรวจสอบสลิปอีกครั้ง'
+        :'ส่งสลิปสำเร็จ รอแอดมินตรวจสอบ'
+    );
+  });
+}
+
+/* ==================== SUPPORT ==================== */
+
+function ticketCard(t,admin=false){
+  return `
+    <div class="soft mb-4">
+      <div class="flex justify-between flex-wrap gap-2">
+        <strong>${esc(t.subject)}</strong>
+        ${badge(t.status)}
+      </div>
+
+      <p class="small muted mt-2">
+        ${date(t.created)}
+      </p>
+
+      ${t.orderId?`
+        <p class="small muted break-any">
+          ออเดอร์: ${esc(t.orderId)}
+        </p>
+      `:''}
+
+      ${t.messages.map(m=>`
+        <div class="message ${m.from==='admin'?'admin':''}">
+          <p class="small font-medium mb-2">
+            ${m.from==='admin'?'แอดมิน':'ลูกค้า'}
+            · ${date(m.time)}
+          </p>
+          ${esc(m.text)}
+        </div>
+      `).join('')}
+
+      ${t.status!=='closed'?`
+        <div class="flex gap-2 mt-3">
+          ${button('ตอบกลับ','reply',t.id)}
+          ${admin?button('ปิดรายการ','close-ticket',t.id,'white'):''}
+        </div>
+      `:''}
+    </div>`;
+}
+
+function supportPage(){
+  $('content').innerHTML=`
+    ${heading(
+      'ติดต่อแอดมิน',
+      'สอบถามบริการ แจ้งปัญหา และขอเคลมสินค้า'
+    )}
+
+    <div class="columns">
+      <section class="card">
+        <h2 class="text-lg mb-5">ส่งข้อความใหม่</h2>
+
+        <form id="ticketForm">
+          <div class="group">
+            <label class="label">หัวข้อ</label>
+            <select class="field" name="subject">
+              <option>สอบถามทั่วไป</option>
+              <option>แจ้งปัญหาคำสั่งซื้อ</option>
+              <option>ขอเคลมสินค้า</option>
+              <option>แจ้งปัญหาการเติมเงิน</option>
+              <option>แจ้งปัญหาบัญชี</option>
+            </select>
+          </div>
+
+          <div class="group">
+            <label class="label">ข้อความ</label>
+            <textarea class="field"
+                      name="message"
+                      required maxlength="1000"
+                      placeholder="แจ้งรายละเอียดให้แอดมินทราบ"></textarea>
+          </div>
+
+          <button class="btn primary w-full">
+            ${ico('send')} ส่งข้อความ
+          </button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2 class="text-lg mb-5">ข้อความของคุณ</h2>
+
+        ${S.data.tickets.length
+          ?S.data.tickets.map(t=>ticketCard(t)).join('')
+          :empty('ยังไม่มีข้อความ')}
+      </section>
+    </div>`;
+
+  $('ticketForm').onsubmit=e=>{
+    e.preventDefault();
+
+    const d=Object.fromEntries(new FormData(e.target));
+
+    mutation('ticket',d,'ส่งข้อความแล้ว');
+  };
+}
+
+async function claim(id){
+  const d=await popup('ขอเคลมสินค้า',`
+    <label class="label">รายละเอียดปัญหา</label>
+    <textarea class="field" name="message"
+              required maxlength="1000"
+              placeholder="อธิบายยอดที่ลดลงหรือปัญหาที่พบ"></textarea>
+
+    <p class="small muted mt-3">
+      แอดมินจะตรวจสอบและตอบกลับในเมนูติดต่อแอดมิน
+    </p>
+  `,'ส่งคำขอ');
+
+  if(!d)return;
+
+  await task(async()=>{
+    await api('ticket',{
+      subject:'ขอเคลมสินค้า / แจ้งปัญหา',
+      orderId:id,
+      message:d.message
+    });
+
+    await refresh();
+
+    S.page='support';
+    renderApp();
+
+    toast('ส่งคำขอเคลมเรียบร้อย');
+  });
+}
+
+/* ==================== ADMIN PANEL ==================== */
+
+function adminPage(){
+  if(S.user.role!=='admin'||!S.admin){
+    $('content').innerHTML=empty('ไม่มีสิทธิ์เข้าถึง');
+    return;
+  }
+
+  const a=S.admin;
+
+  const pending=a.topups.filter(t=>
+    ['pending','trusted'].includes(t.status)
+  );
+
+  const waiting=a.tickets.filter(t=>
+    t.status==='waiting_admin'
+  );
+
+  const tabs=[
+    ['topups','wallet','ตรวจสลิป'],
+    ['orders','shopping-bag','ออเดอร์'],
+    ['users','users','สมาชิก'],
+    ['tickets','messages-square','ข้อความ'],
+    ['prices','tags','ราคา'],
+    ['settings','settings','ตั้งค่าเว็บ']
+  ];
+
+  $('content').innerHTML=`
+    ${heading(
+      'ระบบหลังบ้าน',
+      'จัดการสมาชิก การเงิน บริการ และการตั้งค่าเว็บไซต์'
+    )}
+
+    <div class="stats">
+      ${stat('สมาชิกทั้งหมด',num(a.users.length),
+        'users','#fbe5f0','#c7729f')}
+
+      ${stat('สลิปรอตรวจสอบ',num(pending.length),
+        'receipt-text','#fff1df','#cb985a')}
+
+      ${stat('คำสั่งซื้อทั้งหมด',num(a.orders.length),
+        'shopping-bag','#eee8fb','#a385ce')}
+
+      ${stat('ข้อความรอตอบ',num(waiting.length),
+        'message-circle','#e4f6ed','#55a27e')}
+    </div>
+
+    ${pending.length?notice(
+      'มีสลิป '+pending.length+' รายการที่ต้องตรวจสอบ',
+      'bell-ring',true
+    ):''}
+
+    <div class="tabs mb-5">
+      ${tabs.map(t=>`
+        <button class="tab ${S.adminTab===t[0]?'active':''}"
+                data-act="admin-tab" data-id="${t[0]}">
+          ${ico(t[1])} ${t[2]}
+        </button>
+      `).join('')}
+    </div>
+
+    <section class="card">
+      <div class="flex justify-between items-center mb-5">
+        <h2 class="text-lg">
+          ${tabs.find(t=>t[0]===S.adminTab)?.[2]||''}
+        </h2>
+        ${button('รีเฟรช','admin-refresh')}
+      </div>
+
+      <div id="adminContent"></div>
+    </section>`;
+
+  const views={
+    topups:adminTopups,
+    orders:adminOrders,
+    users:adminUsers,
+    tickets:adminTickets,
+    prices:adminPrices,
+    settings:adminSettings
+  };
+
+  (views[S.adminTab]||adminTopups)();
+}
+
+function adminTopups(){
+  const a=S.admin;
+
+  $('adminContent').innerHTML=a.topups.length?table(
+    ['สมาชิก','จำนวนเงิน','หลักฐาน','สถานะ','จัดการ'],
+
+    a.topups.map(t=>`
+      <tr>
+        <td>
+          ${esc(a.users.find(u=>u.id===t.owner)?.name||t.owner)}
+          <p class="small muted">${date(t.created)}</p>
+        </td>
+
+        <td>${baht(t.amount)}</td>
+
+        <td>
+          <a class="btn secondary btn-sm"
+             href="${esc(safeUrl(t.slipUrl))}"
+             target="_blank" rel="noopener noreferrer">
+            ดูสลิป
+          </a>
+        </td>
+
+        <td>${badge(t.status)}</td>
+
+        <td>
+          ${['pending','trusted'].includes(t.status)?`
+            <div class="flex gap-2">
+              ${button('อนุมัติ','approve',t.id)}
+              ${button('ปฏิเสธ','reject',t.id,'danger')}
+            </div>
+          `:'ตรวจสอบแล้ว'}
+        </td>
+      </tr>
+    `)
+  ):empty('ยังไม่มีรายการเติมเงิน');
+}
+
+function adminOrders(){
+  $('adminContent').innerHTML=
+    S.admin.orders.length
+      ?orderTable(S.admin.orders,true,true)
+      :empty('ยังไม่มีออเดอร์');
+}
+
+function adminUsers(){
+  $('adminContent').innerHTML=table(
+    ['สมาชิก','เครดิต','ใช้จ่ายสะสม','สถานะ','จัดการ'],
+
+    S.admin.users.map(u=>`
+      <tr>
+        <td>
+          <strong>${esc(u.name)}</strong>
+          <p class="small muted">${esc(u.email)}</p>
+        </td>
+
+        <td>${baht(u.wallet.balance)}</td>
+        <td>${baht(u.wallet.spent)}</td>
+        <td>${badge(u.status)}</td>
+
+        <td>
+          <div class="flex gap-2">
+            ${button('ปรับเครดิต','adjust',u.id)}
+
+            ${u.role!=='admin'
+              ?button(
+                u.status==='active'?'ระงับ':'ปลดระงับ',
+                'toggle-user',u.id,'white'
+              ):''}
+          </div>
+        </td>
+      </tr>
+    `)
+  );
+}
+
+function adminTickets(){
+  $('adminContent').innerHTML=
+    S.admin.tickets.length
+      ?S.admin.tickets.map(t=>ticketCard(t,true)).join('')
+      :empty('ยังไม่มีข้อความ');
+}
+
+function adminPrices(){
+  $('adminContent').innerHTML=`
+    ${notice(
+      'กำไรเพิ่มจากต้นทุน '+S.admin.settings.markup+
+      '% สามารถกำหนดราคาขายแต่ละบริการได้'
+    )}
+
+    <button class="btn secondary my-4"
+            data-act="admin-sync">
+      ${ico('refresh-cw')} นำเข้าบริการจาก API
+    </button>
+
+    <form id="priceForm">
+      ${field('Service ID','service','','text','required')}
+
+      ${field(
+        'ราคาขายต่อ '+num(S.config.rateUnit)+' หน่วย',
+        'rate','','number',
+        'step=".0001" min=".0001" placeholder="เว้นว่างเพื่อใช้ราคาอัตโนมัติ"'
+      )}
+
+      <button class="btn primary">
+        ${ico('save')} บันทึกราคา
+      </button>
+    </form>
+
+    <h3 class="mt-7 mb-4">ราคาที่กำหนดเอง</h3>
+
+    ${S.admin.prices.length
+      ?S.admin.prices.map(p=>`
+        <div class="soft flex justify-between mb-2">
+          <span>Service #${esc(p.id)}</span>
+          <strong>
+            ${p.rate==null?'ราคาอัตโนมัติ':'฿'+esc(p.rate)}
+          </strong>
+        </div>
+      `).join('')
+      :empty('ยังไม่มีการกำหนดราคาเฉพาะ')}`;
+
+  $('priceForm').onsubmit=e=>{
+    e.preventDefault();
+
+    const d=Object.fromEntries(new FormData(e.target));
+
+    S.servicesLoaded=0;
+
+    mutation('adminPrice',d,'บันทึกราคาสำเร็จ');
+  };
+}
+
+function adminSettings(){
+  const c=S.admin.settings;
+
+  $('adminContent').innerHTML=`
+    <form id="settingsForm">
+
+      <h3 class="text-lg mb-5">ข้อมูลเว็บไซต์</h3>
+
+      ${field('ชื่อเว็บไซต์','name',c.name)}
+      ${field('URL โลโก้','logo',c.logo,'url')}
+      ${field('URL พื้นหลัง','background',c.background,'url')}
+      ${field('ข้อความประกาศ','announcement',c.announcement)}
+
+      <h3 class="text-lg mt-7 mb-5">ข้อมูลการเงิน</h3>
+
+      ${field('ธนาคาร','bank',c.bank)}
+      ${field('เลขบัญชี','account',c.account)}
+      ${field('ชื่อเจ้าของบัญชี','accountName',c.accountName)}
+
+      <div class="formgrid">
+        ${field('กำไร (%)','markup',c.markup,'number','step="any"')}
+        ${field('ตัวคูณแปลงสกุลเงิน','multiplier',c.multiplier,'number','step="any"')}
+        ${field('หน่วยต่อราคา API','rateUnit',c.rateUnit,'number','step="1"')}
+        ${field('เติมเงินขั้นต่ำ','minTopup',c.minTopup,'number','step="any"')}
+        ${field('เติมเงินสูงสุด','maxTopup',c.maxTopup,'number','step="any"')}
+        ${field('วงเงินเชื่อใจต่อวัน','trustDailyLimit',c.trustDailyLimit,'number','step="any"')}
+      </div>
+
+      <label class="soft flex items-start gap-3 mb-4">
+        <input type="checkbox" name="trustMode"
+               ${c.trustMode?'checked':''}
+               class="accent-pink-400 mt-1">
+
+        <div>
+          <strong>เปิดระบบเติมเงินแบบเชื่อใจ</strong>
+          <p class="small muted mt-2">
+            ให้เครดิตก่อนตรวจสอบเงินจริง
+            มีความเสี่ยงจากสลิปปลอม
+          </p>
+        </div>
+      </label>
+
+      <label class="soft flex items-start gap-3 mb-5">
+        <input type="checkbox" name="maintenance"
+               ${c.maintenance?'checked':''}
+               class="accent-pink-400 mt-1">
+
+        <div>
+          <strong>ปิดรับออเดอร์ชั่วคราว</strong>
+          <p class="small muted mt-2">
+            สมาชิกยังสามารถเข้าสู่ระบบได้
+          </p>
+        </div>
+      </label>
+
+      <button class="btn primary w-full">
+        ${ico('save')} บันทึกการตั้งค่าทั้งหมด
+      </button>
+    </form>`;
+
+  $('settingsForm').onsubmit=async e=>{
+    e.preventDefault();
+
+    const d=Object.fromEntries(new FormData(e.target));
+
+    d.trustMode=e.target.elements.trustMode.checked;
+    d.maintenance=e.target.elements.maintenance.checked;
+
+    if(d.trustMode&&!c.trustMode){
+      if(!await confirmBox(
+        'เปิดระบบเชื่อใจ',
+        'ระบบไม่สามารถยืนยันเงินเข้าธนาคารจริงได้ คุณยอมรับความเสี่ยงหรือไม่?'
+      ))return;
+    }
+
+    S.servicesLoaded=0;
+
+    await mutation(
+      'adminSettings',
+      {settings:d},
+      'บันทึกการตั้งค่าแล้ว'
+    );
+  };
+}
+
+/* ==================== MUTATIONS ==================== */
+
+async function mutation(action,data,message){
+  await task(async()=>{
+    await api(action,data);
+    await refresh();
+
+    if(S.page==='admin'){
+      await refreshAdmin();
+    }
+
+    renderApp();
+    toast(message);
+
+    refreshNotifications().catch(()=>{});
+  });
+}
+
+async function adjust(id){
+  const d=await popup('ปรับเครดิตสมาชิก',`
+    <div class="group">
+      <label class="label">ประเภทรายการ</label>
+      <select class="field" name="direction">
+        <option value="credit">เพิ่มเครดิต</option>
+        <option value="debit">หักเครดิต</option>
+      </select>
+    </div>
+
+    ${field(
+      'จำนวนเงิน (บาท)','amount','','number',
+      'required min=".01" step=".01"'
+    )}
+
+    <label class="label">เหตุผล</label>
+    <textarea class="field" name="reason"
+              required maxlength="200"></textarea>
+  `);
+
+  if(!d)return;
+
+  await task(async()=>{
+    const payload={...d,userId:id};
+
+    await api('adminAdjust',{
+      ...payload,
+      requestId:reqId('adjust',payload)
+    });
+
+    clearReq('adjust');
+
+    await refresh();
+    await refreshAdmin();
+    renderApp();
+
+    toast('ปรับเครดิตเรียบร้อย');
+  });
+}
+
+async function resolveOrder(id){
+  const d=await popup('ตรวจสอบออเดอร์',`
+    ${notice(
+      'กรุณาตรวจสอบใน Provider ก่อนคืนเครดิต เพื่อป้องกันการคืนเครดิตให้รายการที่ส่งงานแล้ว',
+      'alert-triangle',true
+    )}
+
+    <div class="group">
+      <label class="label">ผลการตรวจสอบ</label>
+
+      <select class="field" name="decision">
+        <option value="attach">พบออเดอร์ที่ Provider</option>
+        <option value="release">ยืนยันว่าไม่รับออเดอร์ / คืนเครดิต</option>
+      </select>
+    </div>
+
+    ${field('Provider Order ID','providerId')}
+  `);
+
+  if(!d)return;
+
+  await mutation(
+    'adminResolve',
+    {...d,id},
+    'บันทึกผลการตรวจสอบแล้ว'
+  );
+}
+
+/* ==================== NOTIFICATIONS ==================== */
+
+async function showNotifications(){
+  const ok=await task(async()=>{
+    await refreshNotifications();
+    return true;
+  });
+
+  if(!ok)return;
+
+  await popup('การแจ้งเตือน',`
+    ${S.notifications.length
+      ?S.notifications.map(n=>notice(n.text,'bell')).join('')
+      :empty('ไม่มีการแจ้งเตือนใหม่')}
+  `,'',true);
+}
+
+/* ==================== EVENT CONTROLLER ==================== */
+
+document.addEventListener('click',async e=>{
+  const el=e.target.closest('[data-act],[data-page]');
+
+  if(!el||el.disabled||S.busy)return;
+
+  if(el.dataset.page){
+    return navigate(el.dataset.page);
+  }
+
+  const act=el.dataset.act;
+  const id=el.dataset.id;
+
+  try{
+    switch(act){
+
+      case 'landing':
+        landing();
+        break;
+
+      case 'login':
+        auth('login');
+        break;
+
+      case 'register':
+        auth('register');
+        break;
+
+      case 'toggle-password':{
+        const p=$('password');
+        p.type=p.type==='password'?'text':'password';
+        break;
+      }
+
+      case 'menu':
+        document.body.classList.toggle(
+          window.innerWidth<=850
+            ?'menu-open':'menu-collapsed'
+        );
+        break;
+
+      case 'logout':
+        if(!await confirmBox(
+          'ออกจากระบบ','ต้องการออกจากระบบใช่หรือไม่?'
+        ))break;
+
+        await task(async()=>{
+          try{
+            await api('logout');
+          }finally{
+            clearSession();
+            landing();
+          }
+        });
+        break;
+
+      case 'go':
+        await navigate(id);
+        break;
+
+      case 'dash-tab':
+        S.dashTab=id;
+        renderPage();
+        break;
+
+      case 'platform':
+        S.platform=id;
+        S.category='';
+        S.service='';
+
+        document.querySelectorAll('.platform')
+          .forEach(b=>b.classList.toggle(
+            'active',b.dataset.id===id
+          ));
+
+        categories();
+        break;
+
+      case 'reload-services':
+        await task(async()=>{
+          await loadServices(true);
+          renderPage();
+          toast('โหลดบริการเรียบร้อย');
+        });
+        break;
+
+      case 'list-page':
+        S.listPage=Number(id);
+        renderPage();
+        break;
+
+      case 'select-service':
+        S.platform='all';
+        S.service=id;
+        S.category=S.services.find(
+          s=>s.id===id
+        )?.category||'';
+
+        await navigate('order');
+        break;
+
+      case 'order-details':
+        await showOrder(id);
+        break;
+
+      case 'order-status':
+        await mutation(
+          'orderStatus',
+          {orderId:id},
+          'อัปเดตสถานะแล้ว'
+        );
+        break;
+
+      case 'refill':
+        await refill(id);
+        break;
+
+      case 'claim':
+        await claim(id);
+        break;
+
+      case 'copy-account':
+        await navigator.clipboard.writeText(
+          S.config.account
+        );
+        toast('คัดลอกเลขบัญชีแล้ว');
+        break;
+
+      case 'notifications':
+        await showNotifications();
+        break;
+
+      case 'profile':
+        await popup('บัญชีของฉัน',`
+          <div class="soft leading-8 break-any">
+            <p>ชื่อ: ${esc(S.user.name)}</p>
+            <p>อีเมล: ${esc(S.user.email)}</p>
+            <p>เครดิต: ${baht(S.data.wallet.balance)}</p>
+            <p>ระดับ: ${
+              S.user.role==='admin'
+                ?'ผู้ดูแลระบบ':'สมาชิกทั่วไป'
+            }</p>
+          </div>
+        `,'',true);
+        break;
+
+      case 'reply':{
+        const d=await popup('ตอบกลับข้อความ',`
+          <textarea class="field"
+                    name="message"
+                    required maxlength="1000"
+                    placeholder="พิมพ์ข้อความ"></textarea>
+        `,'ส่งข้อความ');
+
+        if(!d)break;
+
+        await mutation(
+          'reply',
+          {ticketId:id,message:d.message},
+          'ส่งข้อความแล้ว'
+        );
+
+        break;
+      }
+
+      case 'admin-tab':
+        S.adminTab=id;
+        renderPage();
+        break;
+
+      case 'admin-refresh':
+        await task(async()=>{
+          await refreshAdmin();
+          renderApp();
+          toast('อัปเดตข้อมูลแล้ว');
+        });
+        break;
+
+      case 'approve':
+      case 'reject':{
+        const approved=act==='approve';
+
+        if(!await confirmBox(
+          approved?'อนุมัติสลิป':'ปฏิเสธสลิป',
+          approved
+            ?'ยืนยันว่าตรวจสอบยอดเงินเข้าบัญชีจริงแล้ว'
+            :'หากเคยเติมเครดิตแบบเชื่อใจ ระบบจะนำเครดิตรายการนี้ออก'
+        ))break;
+
+        await mutation(
+          'adminTopup',
+          {
+            id,
+            decision:approved?'approved':'rejected'
+          },
+          'ตรวจสอบรายการแล้ว'
+        );
+
+        break;
+      }
+
+      case 'adjust':
+        await adjust(id);
+        break;
+
+      case 'toggle-user':{
+        const u=S.admin.users.find(u=>u.id===id);
+
+        if(!u)break;
+
+        if(!await confirmBox(
+          'เปลี่ยนสถานะสมาชิก',
+          'ยืนยันการเปลี่ยนสถานะบัญชี '+u.name
+        ))break;
+
+        await mutation(
+          'adminUser',
+          {
+            userId:id,
+            status:u.status==='active'?'blocked':'active'
+          },
+          'เปลี่ยนสถานะแล้ว'
+        );
+
+        break;
+      }
+
+      case 'close-ticket':
+        await mutation(
+          'adminCloseTicket',
+          {ticketId:id},
+          'ปิดรายการแล้ว'
+        );
+        break;
+
+      case 'resolve':
+        await resolveOrder(id);
+        break;
+
+      case 'admin-sync':
+        await task(async()=>{
+          const r=await api('adminSync');
+
+          S.servicesLoaded=0;
+
+          await refreshAdmin();
+
+          renderApp();
+
+          toast('นำเข้าบริการ '+num(r.count)+' รายการ');
+        });
+        break;
+    }
+  }catch(err){
+    toast(err.message||'เกิดข้อผิดพลาด',true);
+  }
+});
+
+/* ==================== AUTO NOTIFICATION ==================== */
+
+setInterval(()=>{
+  if(S.token&&S.user&&!S.busy&&!document.hidden){
+    refreshNotifications().catch(()=>{});
+  }
+},90000);
+
+/* ==================== START APPLICATION ==================== */
+
+async function boot(){
+  landing();
+
+  try{
+    const c=await api('public');
+
+    applyConfig(c);
+
+    if(!S.token){
+      landing();
+      return;
+    }
+
+    await refresh();
+
+    renderApp();
+
+    refreshNotifications().catch(()=>{});
+
+  }catch(err){
+    if(S.token){
+      clearSession();
+      auth('login');
+    }
+
+    toast(err.message,true);
+  }
+}
+
+boot();
+
+/* ==================== END FRONTEND ==================== */
+</script>
+</body>
+</html>
