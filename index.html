@@ -5,20 +5,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#fce8f2">
-
 <title>PonyoShop</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
 <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <script src="https://cdn.tailwindcss.com"></script>
 <script src="https://cdn.jsdelivr.net/npm/lucide@0.456.0/dist/umd/lucide.min.js"></script>
 
 <style>
-/* ==================== THEME ==================== */
-
 :root{
   --pink:#e77da9;
   --dark:#b94c80;
@@ -27,11 +23,10 @@
   --muted:#937f8d;
   --line:#f0dae5;
   --shadow:0 8px 30px #a9557e14;
-  --bg:url('https://i.postimg.cc/pXTbHwBC/D2DC3F32-5303-4C13-AFA0-6C8EAD901A0E.webp');
+  --bg:url('https://i.postimg.cc/pXTbHwBC/D2DC3F32-5303-4C13-AFA0-6C8EAD901A0E.webp')
 }
 
 *{box-sizing:border-box}
-
 html{scroll-behavior:smooth}
 
 body{
@@ -43,57 +38,28 @@ body{
   background-image:linear-gradient(#fff8fcc7,#fff8fcd1),var(--bg);
   background-size:cover;
   background-position:center;
-  background-attachment:fixed;
+  background-attachment:fixed
 }
 
-h1,h2,h3,h4{
-  font-family:Kanit,sans-serif;
-  font-weight:500;
-}
-
+h1,h2,h3,h4{font-family:Kanit,sans-serif;font-weight:500}
 button,input,select,textarea{font:inherit}
-
-button{
-  cursor:pointer;
-  transition:.18s ease;
-}
-
-button:disabled{
-  opacity:.45;
-  cursor:not-allowed;
-}
-
+button{cursor:pointer;transition:.18s ease}
+button:disabled{opacity:.45;cursor:not-allowed}
 button:active:not(:disabled){transform:scale(.98)}
-
-button:focus-visible,a:focus-visible{
-  outline:3px solid #eda4c6;
-  outline-offset:3px;
-}
-
-a{
-  color:var(--dark);
-  text-decoration:none;
-}
-
-svg{
-  width:20px;
-  height:20px;
-  flex-shrink:0;
-}
-
+button:focus-visible,a:focus-visible{outline:3px solid #eda4c6;outline-offset:3px}
+a{color:var(--dark);text-decoration:none}
+svg{width:20px;height:20px;flex-shrink:0}
 .hidden{display:none!important}
 .muted{color:var(--muted)}
 .small{font-size:12px}
 .wrap{overflow-wrap:anywhere}
-
-/* ==================== COMPONENTS ==================== */
 
 .brand{
   display:flex;
   align-items:center;
   gap:11px;
   font:500 23px Kanit,sans-serif;
-  color:var(--dark);
+  color:var(--dark)
 }
 
 .brand img{
@@ -102,7 +68,7 @@ svg{
   object-fit:cover;
   border:3px solid #fff;
   border-radius:16px;
-  box-shadow:var(--shadow);
+  box-shadow:var(--shadow)
 }
 
 .card{
@@ -111,7 +77,7 @@ svg{
   border-radius:25px;
   padding:24px;
   box-shadow:var(--shadow);
-  min-width:0;
+  min-width:0
 }
 
 .soft{
@@ -119,7 +85,7 @@ svg{
   background:#fff7fb;
   border-radius:18px;
   padding:17px;
-  overflow-wrap:anywhere;
+  overflow-wrap:anywhere
 }
 
 .btn{
@@ -131,42 +97,42 @@ svg{
   padding:12px 19px;
   border:1px solid transparent;
   border-radius:14px;
-  font-weight:600;
+  font-weight:600
 }
 
 .primary{
   background:linear-gradient(135deg,#efa2c3,#d975a4);
   color:white;
-  box-shadow:0 5px 15px #e99bbc40;
+  box-shadow:0 5px 15px #e99bbc40
 }
 
 .primary:hover{
-  background:linear-gradient(135deg,#e98bb5,#cf6398);
+  background:linear-gradient(135deg,#e98bb5,#cf6398)
 }
 
 .secondary{
   color:var(--dark);
   background:var(--soft);
-  border-color:#f4cddd;
+  border-color:#f4cddd
 }
 
 .white{
   background:white;
   border-color:var(--line);
-  color:var(--ink);
+  color:var(--ink)
 }
 
 .danger{
   background:#fff0f2;
   border-color:#f6d5da;
-  color:#b95365;
+  color:#b95365
 }
 
 .sm{
   min-height:34px;
   padding:7px 11px;
   font-size:12px;
-  border-radius:10px;
+  border-radius:10px
 }
 
 .iconbtn,.iconbox{
@@ -175,7 +141,7 @@ svg{
   border-radius:15px;
   background:#fce7f1;
   color:var(--dark);
-  flex-shrink:0;
+  flex-shrink:0
 }
 
 .iconbtn{
@@ -183,13 +149,10 @@ svg{
   width:44px;
   height:44px;
   border:1px solid var(--line);
-  background:#fff4f9;
+  background:#fff4f9
 }
 
-.iconbox{
-  width:47px;
-  height:47px;
-}
+.iconbox{width:47px;height:47px}
 
 .field{
   display:block;
@@ -201,22 +164,17 @@ svg{
   background:#fff;
   outline:none;
   color:var(--ink);
-  transition:.2s;
+  transition:.2s
 }
 
 .field:focus{
   border-color:#e795b8;
-  box-shadow:0 0 0 4px #fce7f1;
+  box-shadow:0 0 0 4px #fce7f1
 }
 
 .field::placeholder{color:#baa8b3}
-
 select.field{background:#fff8fc}
-
-textarea.field{
-  min-height:105px;
-  resize:vertical;
-}
+textarea.field{min-height:105px;resize:vertical}
 
 .label{
   display:flex;
@@ -224,16 +182,11 @@ textarea.field{
   gap:8px;
   font-weight:600;
   margin-bottom:9px;
-  color:#6c5162;
+  color:#6c5162
 }
 
 .group{margin-bottom:20px}
-
-.formgrid{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:15px;
-}
+.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
 
 .tag{
   display:inline-flex;
@@ -244,23 +197,12 @@ textarea.field{
   border-radius:99px;
   padding:5px 10px;
   background:#f9e9f1;
-  color:#a75a81;
+  color:#a75a81
 }
 
-.tag.green{
-  background:#e5f7ee;
-  color:#298663;
-}
-
-.tag.red{
-  background:#fce9ec;
-  color:#bd5867;
-}
-
-.tag.yellow{
-  background:#fff3de;
-  color:#a87a2c;
-}
+.tag.green{background:#e5f7ee;color:#298663}
+.tag.red{background:#fce9ec;color:#bd5867}
+.tag.yellow{background:#fff3de;color:#a87a2c}
 
 .notice{
   display:flex;
@@ -272,16 +214,11 @@ textarea.field{
   padding:15px;
   border-radius:15px;
   margin-bottom:12px;
-  overflow-wrap:anywhere;
+  overflow-wrap:anywhere
 }
 
 .notice svg{color:var(--dark)}
-
-.warning{
-  background:#fff9ec;
-  border-color:#f1dfb6;
-}
-
+.warning{background:#fff9ec;border-color:#f1dfb6}
 .warning svg{color:#c69342}
 
 .pricebox{
@@ -289,54 +226,24 @@ textarea.field{
   border:1px solid #efcfe1;
   border-radius:19px;
   padding:23px;
-  text-align:center;
+  text-align:center
 }
 
 .pricebox strong{
   font:500 37px Kanit,sans-serif;
   color:var(--dark);
-  line-height:1.4;
+  line-height:1.4
 }
 
-.tablewrap{
-  overflow-x:auto;
-  width:100%;
-}
+.tablewrap{overflow-x:auto;width:100%}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:13px;white-space:nowrap}
+th{background:#fff2f8;color:#97617e;padding:13px;font-weight:600}
+td{padding:14px 13px;border-bottom:1px solid #f6e9f0}
 
-table{
-  width:100%;
-  border-collapse:collapse;
-  text-align:left;
-  font-size:13px;
-  white-space:nowrap;
-}
+.empty{padding:40px 15px;text-align:center;color:var(--muted)}
+.empty svg{margin:0 auto 13px;width:38px;height:38px;color:#ddb2c7}
 
-th{
-  background:#fff2f8;
-  color:#97617e;
-  padding:13px;
-  font-weight:600;
-}
-
-td{
-  padding:14px 13px;
-  border-bottom:1px solid #f6e9f0;
-}
-
-.empty{
-  padding:40px 15px;
-  text-align:center;
-  color:var(--muted);
-}
-
-.empty svg{
-  margin:0 auto 13px;
-  width:38px;
-  height:38px;
-  color:#ddb2c7;
-}
-
-/* ==================== LANDING PAGE ==================== */
+/* Landing */
 
 .landing-nav{
   position:sticky;
@@ -348,54 +255,36 @@ td{
   gap:15px;
   padding:15px max(5%,20px);
   border-bottom:1px solid var(--line);
-  background:#fffafdf5;
-  backdrop-filter:blur(15px);
+  background:#fffafdF5;
+  backdrop-filter:blur(15px)
 }
 
-.landing-links{
-  display:flex;
-  gap:24px;
-  align-items:center;
-}
-
-.landing{
-  max-width:1220px;
-  margin:auto;
-  padding:35px 25px;
-}
+.landing-links{display:flex;gap:24px;align-items:center}
+.landing{max-width:1220px;margin:auto;padding:35px 25px}
 
 .hero{
   display:grid;
   grid-template-columns:1.15fr .85fr;
   gap:42px;
   align-items:center;
-  min-height:570px;
+  min-height:570px
 }
 
 .hero h1{
   font-size:clamp(37px,5.5vw,67px);
   line-height:1.22;
   letter-spacing:-1px;
-  margin:20px 0;
+  margin:20px 0
 }
 
 .gradient{
   background:linear-gradient(120deg,#dc78a6,#a582d7);
   -webkit-background-clip:text;
-  -webkit-text-fill-color:transparent;
+  -webkit-text-fill-color:transparent
 }
 
-.hero p{
-  color:#8e7585;
-  font-size:16px;
-  line-height:2;
-  max-width:600px;
-}
-
-.hero-visual{
-  position:relative;
-  padding:25px;
-}
+.hero p{color:#8e7585;font-size:16px;line-height:2;max-width:600px}
+.hero-visual{position:relative;padding:25px}
 
 .mock{
   border:1px solid #f4cedf;
@@ -403,7 +292,7 @@ td{
   border-radius:30px;
   padding:23px;
   box-shadow:0 25px 65px #d298bd30;
-  transform:rotate(-2deg);
+  transform:rotate(-2deg)
 }
 
 .mock-float{
@@ -417,55 +306,20 @@ td{
   border:1px solid var(--line);
   display:flex;
   align-items:center;
-  gap:12px;
+  gap:12px
 }
 
-.section-title{
-  text-align:center;
-  margin:55px 0 30px;
-}
+.section-title{text-align:center;margin:55px 0 30px}
+.section-title h2{font-size:32px;margin:8px 0}
+.cards3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+.faq details{border-bottom:1px solid var(--line);padding:16px 0}
+.faq summary{cursor:pointer;font-weight:600}
+.faq p{color:var(--muted);line-height:1.9;margin-top:12px}
+.footer{padding:40px 20px;text-align:center;color:#a08294}
 
-.section-title h2{
-  font-size:32px;
-  margin:8px 0;
-}
+/* Auth */
 
-.cards3{
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:17px;
-}
-
-.faq details{
-  border-bottom:1px solid var(--line);
-  padding:16px 0;
-}
-
-.faq summary{
-  cursor:pointer;
-  font-weight:600;
-}
-
-.faq p{
-  color:var(--muted);
-  line-height:1.9;
-  margin-top:12px;
-}
-
-.footer{
-  padding:40px 20px;
-  text-align:center;
-  color:#a08294;
-}
-
-/* ==================== AUTH ==================== */
-
-.auth{
-  min-height:100vh;
-  display:grid;
-  place-items:center;
-  padding:25px;
-}
+.auth{min-height:100vh;display:grid;place-items:center;padding:25px}
 
 .auth-card{
   width:min(100%,440px);
@@ -473,7 +327,7 @@ td{
   background:#fffffff7;
   border:1px solid #f1d2e2;
   border-radius:30px;
-  box-shadow:0 20px 70px #c78dae24;
+  box-shadow:0 20px 70px #c78dae24
 }
 
 .auth-logo{
@@ -482,10 +336,10 @@ td{
   object-fit:cover;
   border-radius:27px;
   margin:0 auto 20px;
-  border:5px solid #fff1f7;
+  border:5px solid #fff1f7
 }
 
-/* ==================== SIDEBAR ==================== */
+/* Dashboard */
 
 .sidebar{
   position:fixed;
@@ -498,17 +352,11 @@ td{
   display:flex;
   flex-direction:column;
   overflow-y:auto;
-  transition:transform .22s;
+  transition:transform .22s
 }
 
 .sidebar .brand{padding:0 8px 25px}
-
-.navlabel{
-  font-size:11px;
-  color:#bc9dae;
-  font-weight:600;
-  margin:20px 12px 10px;
-}
+.navlabel{font-size:11px;color:#bc9dae;font-weight:600;margin:20px 12px 10px}
 
 .navitem{
   display:flex;
@@ -520,22 +368,16 @@ td{
   text-align:left;
   border:0;
   border-radius:15px;
-  margin-bottom:4px;
+  margin-bottom:4px
 }
 
 .navitem:hover,.navitem.active{
   background:linear-gradient(120deg,#fce0ee,#f8e9ff);
-  color:#b74d7f;
+  color:#b74d7f
 }
 
 .navitem.active{font-weight:600}
-
-/* ==================== DASHBOARD ==================== */
-
-.main{
-  margin-left:247px;
-  min-height:100vh;
-}
+.main{margin-left:247px;min-height:100vh}
 
 .topbar{
   position:sticky;
@@ -549,7 +391,7 @@ td{
   padding:13px 28px;
   background:#fffcfef0;
   backdrop-filter:blur(18px);
-  border-bottom:1px solid var(--line);
+  border-bottom:1px solid var(--line)
 }
 
 .balance{
@@ -561,7 +403,7 @@ td{
   color:#b54f81;
   font-weight:700;
   padding:12px 15px;
-  border-radius:15px;
+  border-radius:15px
 }
 
 .avatar{
@@ -572,7 +414,7 @@ td{
   place-items:center;
   color:white;
   font-size:18px;
-  background:linear-gradient(135deg,#efa1c1,#b69cde);
+  background:linear-gradient(135deg,#efa1c1,#b69cde)
 }
 
 .dot{
@@ -585,43 +427,24 @@ td{
   border-radius:20px;
   padding:3px 6px;
   border:2px solid white;
-  line-height:1.2;
+  line-height:1.2
 }
 
-.content{
-  max-width:1450px;
-  padding:28px;
-  margin:auto;
-}
-
+.content{max-width:1450px;padding:28px;margin:auto}
 .heading{margin-bottom:25px}
-
-.heading h1{
-  font-size:29px;
-  margin-bottom:6px;
-}
-
+.heading h1{font-size:29px;margin-bottom:6px}
 .heading p{color:var(--muted)}
 
 .stats{
   display:grid;
   grid-template-columns:repeat(2,minmax(0,1fr));
   gap:18px;
-  margin:22px 0;
+  margin:22px 0
 }
 
-.stat{
-  padding:24px;
-  min-height:157px;
-}
-
+.stat{padding:24px;min-height:157px}
 .stat .iconbox{margin-bottom:17px}
-
-.statvalue{
-  margin-top:7px;
-  font:500 29px Kanit,sans-serif;
-  overflow-wrap:anywhere;
-}
+.statvalue{margin-top:7px;font:500 29px Kanit,sans-serif;overflow-wrap:anywhere}
 
 .tabs{
   display:flex;
@@ -630,7 +453,7 @@ td{
   border:1px solid var(--line);
   border-radius:17px;
   background:white;
-  overflow-x:auto;
+  overflow-x:auto
 }
 
 .tab{
@@ -643,28 +466,23 @@ td{
   padding:10px 15px;
   white-space:nowrap;
   border-radius:12px;
-  color:#9c7c90;
+  color:#9c7c90
 }
 
 .tab.active{
   color:white;
   background:linear-gradient(120deg,#e899bf,#c38ed3);
-  box-shadow:0 4px 12px #df9fc333;
+  box-shadow:0 4px 12px #df9fc333
 }
 
 .columns{
   display:grid;
   grid-template-columns:minmax(0,1.6fr) minmax(260px,1fr);
   gap:20px;
-  align-items:start;
+  align-items:start
 }
 
-.platforms{
-  display:flex;
-  flex-wrap:wrap;
-  gap:8px;
-  margin-bottom:25px;
-}
+.platforms{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:25px}
 
 .platform{
   width:47px;
@@ -674,14 +492,14 @@ td{
   background:white;
   display:grid;
   place-items:center;
-  color:#927286;
+  color:#927286
 }
 
 .platform.active{
   background:#fce6f0;
   border-color:#eaaac8;
   color:#bf5b8a;
-  box-shadow:0 4px 10px #eec5da65;
+  box-shadow:0 4px 10px #eec5da65
 }
 
 .details-box{
@@ -690,20 +508,11 @@ td{
   border-left:4px solid #dba3cb;
   border-radius:17px;
   padding:18px;
-  margin:17px 0 25px;
+  margin:17px 0 25px
 }
 
-.detailgrid{
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:10px;
-}
-
-.detailitem{
-  background:#ffffffa0;
-  border-radius:12px;
-  padding:12px;
-}
+.detailgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.detailitem{background:#ffffffa0;border-radius:12px;padding:12px}
 
 .live-strip{
   display:flex;
@@ -713,38 +522,21 @@ td{
   border:1px solid #f4d9e6;
   padding:13px;
   border-radius:13px;
-  margin-bottom:25px;
+  margin-bottom:25px
 }
 
-.live-dot{
-  width:8px;
-  height:8px;
-  border-radius:50%;
-  background:#d9a1bd;
-  flex-shrink:0;
-}
+.live-dot{width:8px;height:8px;border-radius:50%;background:#d9a1bd;flex-shrink:0}
 
 .upload{
   border:2px dashed #edbfd6;
   border-radius:20px;
   background:#fff7fb;
   text-align:center;
-  padding:28px 15px;
+  padding:28px 15px
 }
 
-.upload svg{
-  width:34px;
-  height:34px;
-  margin:0 auto 10px;
-  color:#d08baa;
-}
-
-#preview{
-  max-height:240px;
-  max-width:100%;
-  margin:15px auto 0;
-  border-radius:15px;
-}
+.upload svg{width:34px;height:34px;margin:0 auto 10px;color:#d08baa}
+#preview{max-height:240px;max-width:100%;margin:15px auto 0;border-radius:15px}
 
 .message{
   padding:13px 16px;
@@ -752,7 +544,7 @@ td{
   background:#f9edf5;
   margin:10px 0;
   overflow-wrap:anywhere;
-  white-space:pre-wrap;
+  white-space:pre-wrap
 }
 
 .message.admin{background:#f1eafa}
@@ -770,26 +562,14 @@ td{
   color:white;
   border:3px solid white;
   box-shadow:0 8px 25px #d98fb66b;
-  z-index:18;
+  z-index:18
 }
 
-.track{
-  height:10px;
-  background:#faeaf3;
-  border-radius:99px;
-  overflow:hidden;
-  margin:9px 0 20px;
-}
-
-.fill{
-  height:100%;
-  background:linear-gradient(90deg,#e9a3c2,#c39adb);
-  border-radius:99px;
-}
-
+.track{height:10px;background:#faeaf3;border-radius:99px;overflow:hidden;margin:9px 0 20px}
+.fill{height:100%;background:linear-gradient(90deg,#e9a3c2,#c39adb);border-radius:99px}
 .overlay{display:none}
 
-/* ==================== POPUPS ==================== */
+/* Popups */
 
 dialog{
   width:min(460px,calc(100% - 32px));
@@ -801,13 +581,10 @@ dialog{
   color:var(--ink);
   background:#fffdfd;
   box-shadow:0 25px 80px #98677a40;
-  overflow-y:auto;
+  overflow-y:auto
 }
 
-dialog::backdrop{
-  background:#50304440;
-  backdrop-filter:blur(5px);
-}
+dialog::backdrop{background:#50304440;backdrop-filter:blur(5px)}
 
 .dialogicon{
   width:57px;
@@ -817,13 +594,10 @@ dialog::backdrop{
   color:#c86a99;
   display:grid;
   place-items:center;
-  margin:0 auto 15px;
+  margin:0 auto 15px
 }
 
-.dialogicon svg{
-  width:28px;
-  height:28px;
-}
+.dialogicon svg{width:28px;height:28px}
 
 #toasts{
   position:fixed;
@@ -831,7 +605,7 @@ dialog::backdrop{
   top:90px;
   z-index:100;
   width:min(340px,calc(100% - 40px));
-  pointer-events:none;
+  pointer-events:none
 }
 
 .toast{
@@ -846,7 +620,7 @@ dialog::backdrop{
   align-items:flex-start;
   gap:11px;
   overflow-wrap:anywhere;
-  animation:toastIn .22s ease;
+  animation:toastIn .22s ease
 }
 
 .toast.error{border-left-color:#d96a7c}
@@ -863,7 +637,7 @@ dialog::backdrop{
   backdrop-filter:blur(3px);
   z-index:90;
   display:grid;
-  place-items:center;
+  place-items:center
 }
 
 .spinner{
@@ -873,14 +647,10 @@ dialog::backdrop{
   border:4px solid #f9e5ef;
   border-top-color:#dc91b5;
   animation:spin .75s linear infinite;
-  margin:0 auto 15px;
+  margin:0 auto 15px
 }
 
-@keyframes spin{
-  to{transform:rotate(360deg)}
-}
-
-/* ==================== RESPONSIVE ==================== */
+@keyframes spin{to{transform:rotate(360deg)}}
 
 @media(max-width:1100px){
   .columns{grid-template-columns:1fr}
@@ -890,74 +660,38 @@ dialog::backdrop{
 }
 
 @media(max-width:850px){
-  .sidebar{
-    width:250px;
-    transform:translateX(-105%);
-  }
-
-  body.menu-open .sidebar{
-    transform:translateX(0);
-  }
-
+  .sidebar{width:250px;transform:translateX(-105%)}
+  body.menu-open .sidebar{transform:translateX(0)}
   body.menu-open .overlay{
     display:block;
     position:fixed;
     inset:0;
     z-index:25;
     background:#54344738;
-    backdrop-filter:blur(2px);
+    backdrop-filter:blur(2px)
   }
-
   .main{margin-left:0}
   .topbar{padding:12px 18px}
-
-  .hero{
-    grid-template-columns:1fr;
-    gap:5px;
-    padding-top:30px;
-  }
-
-  .hero-visual{
-    max-width:520px;
-    width:100%;
-    margin:auto;
-  }
-
+  .hero{grid-template-columns:1fr;gap:5px;padding-top:30px}
+  .hero-visual{max-width:520px;width:100%;margin:auto}
   .landing-links{display:none}
-
-  .cards3{
-    grid-template-columns:repeat(2,minmax(0,1fr));
-  }
+  .cards3{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 
 @media(min-width:851px){
-  body.menu-collapsed .sidebar{
-    transform:translateX(-105%);
-  }
-
-  body.menu-collapsed .main{
-    margin-left:0;
-  }
+  body.menu-collapsed .sidebar{transform:translateX(-105%)}
+  body.menu-collapsed .main{margin-left:0}
 }
 
 @media(max-width:520px){
-  body{
-    font-size:13px;
-    background-attachment:scroll;
-  }
-
+  body{font-size:13px;background-attachment:scroll}
   .content{padding:17px 13px 75px}
   .card{padding:17px;border-radius:20px}
   .stats{gap:10px}
   .stat{min-height:140px;padding:16px}
   .statvalue{font-size:23px}
   .stat .iconbox{width:40px;height:40px}
-
-  .topbar{
-    padding:10px 12px;
-    min-height:67px;
-  }
-
+  .topbar{padding:10px 12px;min-height:67px}
   .topname{display:none}
   .balance{padding:10px;font-size:12px}
   .topbar .iconbtn,.avatar{width:39px;height:39px}
@@ -979,7 +713,7 @@ dialog::backdrop{
   *{
     animation-duration:.01ms!important;
     transition-duration:.01ms!important;
-    scroll-behavior:auto!important;
+    scroll-behavior:auto!important
   }
 }
 </style>
@@ -988,10 +722,7 @@ dialog::backdrop{
 <body>
 
 <div id="app"></div>
-
-<div id="toasts"
-     role="status"
-     aria-live="polite"></div>
+<div id="toasts" role="status" aria-live="polite"></div>
 
 <div id="loading" class="hidden">
   <div class="card text-center">
@@ -1005,32 +736,31 @@ dialog::backdrop{
     <i data-lucide="sparkles"></i>
   </div>
 
-  <h2 id="modalTitle"
-      class="text-center text-xl mb-5"></h2>
+  <h2 id="modalTitle" class="text-center text-xl mb-5"></h2>
 
   <form id="modalForm">
     <div id="modalBody"></div>
 
     <div class="flex gap-3 mt-5">
-      <button id="modalCancel"
-              type="button"
-              class="btn white flex-1">
+      <button id="modalCancel" type="button" class="btn white flex-1">
         ปิด
       </button>
 
-      <button id="modalConfirm"
-              type="submit"
-              class="btn primary flex-1">
+      <button id="modalConfirm" type="submit" class="btn primary flex-1">
         ยืนยัน
       </button>
     </div>
   </form>
 </dialog>
 
+<!-- PONYO_CATALOG_START -->
+<script id="ponyo-public-catalog" type="application/json">[]</script>
+<!-- PONYO_CATALOG_END -->
+
 <script>
 'use strict';
 
-/* ==================== CONFIGURATION ==================== */
+/* ==================== CONFIG ==================== */
 
 const GAS_URL='https://script.google.com/macros/s/AKfycbxtWreGdOzlOPDjdjpedYjMvi4Y-Gn0hn6FhKL4ku1N1xbfDnTGIiTOWbHNI0Oday7F/exec';
 
@@ -1102,27 +832,18 @@ const PLATFORMS=[
 
 const $=id=>document.getElementById(id);
 
-function esc(v){
-  return String(v??'').replace(
-    /[&<>"']/g,
-    c=>({
-      '&':'&amp;',
-      '<':'&lt;',
-      '>':'&gt;',
-      '"':'&quot;',
-      "'":'&#39;'
-    }[c])
-  );
-}
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({
+  '&':'&amp;',
+  '<':'&lt;',
+  '>':'&gt;',
+  '"':'&quot;',
+  "'":'&#39;'
+}[c]));
 
-function ico(n){
-  return `<i data-lucide="${esc(n)}"></i>`;
-}
+const ico=n=>`<i data-lucide="${esc(n)}"></i>`;
 
 function icons(){
-  if(window.lucide){
-    lucide.createIcons();
-  }
+  if(window.lucide)lucide.createIcons();
 }
 
 function safeUrl(v,f=''){
@@ -1135,12 +856,10 @@ function safeUrl(v,f=''){
 }
 
 function thb(v,precision=2){
-  return '฿'+Number(v||0).toLocaleString(
-    'en-US',{
-      minimumFractionDigits:2,
-      maximumFractionDigits:precision
-    }
-  );
+  return '฿'+Number(v||0).toLocaleString('en-US',{
+    minimumFractionDigits:2,
+    maximumFractionDigits:precision
+  });
 }
 
 function baht(s){
@@ -1156,87 +875,63 @@ function date(v){
 
   return !v||Number.isNaN(d.getTime())
     ?'-'
-    :d.toLocaleString('th-TH',{
-      timeZone:'Asia/Bangkok'
-    });
+    :d.toLocaleString('th-TH',{timeZone:'Asia/Bangkok'});
 }
 
 function roleName(r){
-  return r==='admin'
-    ?'ผู้ดูแลระบบ'
-    :'สมาชิกทั่วไป';
+  return r==='admin'?'ผู้ดูแลระบบ':'สมาชิกทั่วไป';
 }
 
 function brand(){
-  return `
-    <div class="brand">
-      <img src="${esc(safeUrl(S.config.logo,INITIAL.logo))}"
-           alt="Logo">
-
-      <span>${esc(S.config.name)}</span>
-    </div>`;
+  return `<div class="brand">
+    <img src="${esc(safeUrl(S.config.logo,INITIAL.logo))}" alt="Logo">
+    <span>${esc(S.config.name)}</span>
+  </div>`;
 }
 
 function heading(t,d){
-  return `
-    <div class="heading">
-      <h1>${esc(t)}</h1>
-      <p>${esc(d)}</p>
-    </div>`;
+  return `<div class="heading">
+    <h1>${esc(t)}</h1>
+    <p>${esc(d)}</p>
+  </div>`;
 }
 
 function empty(t){
-  return `
-    <div class="empty">
-      ${ico('inbox')}
-      <p>${esc(t)}</p>
-    </div>`;
+  return `<div class="empty">
+    ${ico('inbox')}<p>${esc(t)}</p>
+  </div>`;
 }
 
 function button(t,a,id='',cls='secondary'){
-  return `
-    <button type="button"
-            class="btn sm ${cls}"
-            data-act="${esc(a)}"
-            data-id="${esc(id)}">
-      ${esc(t)}
-    </button>`;
+  return `<button type="button"
+    class="btn sm ${cls}"
+    data-act="${esc(a)}"
+    data-id="${esc(id)}">${esc(t)}</button>`;
 }
 
 function field(t,n,v='',type='text',attrs=''){
-  return `
-    <div class="group">
-      <label class="label">${esc(t)}</label>
-
-      <input class="field"
-             name="${esc(n)}"
-             type="${type}"
-             value="${esc(v)}"
-             ${attrs}>
-    </div>`;
+  return `<div class="group">
+    <label class="label">${esc(t)}</label>
+    <input class="field"
+      name="${esc(n)}"
+      type="${type}"
+      value="${esc(v)}" ${attrs}>
+  </div>`;
 }
 
 function notice(t,i='info',w=false){
-  return `
-    <div class="notice ${w?'warning':''}">
-      ${ico(i)}
-      <span>${esc(t)}</span>
-    </div>`;
+  return `<div class="notice ${w?'warning':''}">
+    ${ico(i)}<span>${esc(t)}</span>
+  </div>`;
 }
 
 function table(h,r){
-  return `
-    <div class="tablewrap">
-      <table>
-        <thead>
-          <tr>
-            ${h.map(x=>`<th>${esc(x)}</th>`).join('')}
-          </tr>
-        </thead>
-
-        <tbody>${r.join('')}</tbody>
-      </table>
-    </div>`;
+  return `<div class="tablewrap">
+    <table>
+      <thead><tr>${h.map(x=>`<th>${esc(x)}</th>`).join('')}</tr></thead>
+      <tbody>${r.join('')}</tbody>
+    </table>
+  </div>`;
 }
 
 function badge(status){
@@ -1262,16 +957,12 @@ function badge(status){
     closed:'ปิดรายการ'
   };
 
-  const cls=
-    ['completed','approved','active','answered']
-      .includes(k)?'green':
-    ['rejected','blocked','canceled','cancelled']
-      .includes(k)?'red':'yellow';
+  const cls=['completed','approved','active','answered'].includes(k)
+    ?'green'
+    :['rejected','blocked','canceled','cancelled'].includes(k)
+    ?'red':'yellow';
 
-  return `
-    <span class="tag ${cls}">
-      ${esc(labels[k]||status||'-')}
-    </span>`;
+  return `<span class="tag ${cls}">${esc(labels[k]||status||'-')}</span>`;
 }
 
 function applyConfig(c){
@@ -1281,9 +972,7 @@ function applyConfig(c){
 
   document.documentElement.style.setProperty(
     '--bg',
-    `url(${JSON.stringify(
-      safeUrl(S.config.background,INITIAL.background)
-    )})`
+    `url(${JSON.stringify(safeUrl(S.config.background,INITIAL.background))})`
   );
 }
 
@@ -1292,23 +981,16 @@ function toast(t,error=false){
 
   e.className='toast'+(error?' error':'');
 
-  e.innerHTML=
-    ico(error?'circle-alert':'circle-check')+
+  e.innerHTML=ico(error?'circle-alert':'circle-check')+
     `<span>${esc(t)}</span>`;
 
   $('toasts').appendChild(e);
-
   icons();
 
   setTimeout(()=>e.remove(),5000);
 }
 
-function popup(
-  title,
-  body,
-  label='ยืนยัน',
-  readOnly=false
-){
+function popup(title,body,label='ยืนยัน',readOnly=false){
   return new Promise(resolve=>{
     const d=$('modal');
     let result=null;
@@ -1316,23 +998,15 @@ function popup(
     $('modalTitle').textContent=title;
     $('modalBody').innerHTML=body;
     $('modalConfirm').textContent=label;
-
-    $('modalConfirm').classList.toggle(
-      'hidden',readOnly
-    );
+    $('modalConfirm').classList.toggle('hidden',readOnly);
 
     $('modalForm').onsubmit=e=>{
       e.preventDefault();
-
-      result=Object.fromEntries(
-        new FormData(e.target)
-      );
-
+      result=Object.fromEntries(new FormData(e.target));
       d.close();
     };
 
     $('modalCancel').onclick=()=>d.close();
-
     d.onclose=()=>resolve(result);
 
     d.showModal();
@@ -1351,7 +1025,6 @@ async function task(fn){
   if(S.busy)return;
 
   S.busy=true;
-
   $('loading').classList.remove('hidden');
 
   try{
@@ -1360,7 +1033,6 @@ async function task(fn){
     toast(e.message||'เกิดข้อผิดพลาด',true);
   }finally{
     S.busy=false;
-
     $('loading').classList.add('hidden');
   }
 }
@@ -1370,21 +1042,17 @@ function reqId(kind,payload){
   const sig=JSON.stringify(payload);
 
   try{
-    const o=JSON.parse(
-      sessionStorage.getItem(k)||'null'
-    );
+    const o=JSON.parse(sessionStorage.getItem(k)||'null');
 
-    if(o&&o.signature===sig){
-      return o.id;
-    }
+    if(o&&o.signature===sig)return o.id;
   }catch{}
 
   const id=crypto.randomUUID();
 
-  sessionStorage.setItem(
-    k,
-    JSON.stringify({id,signature:sig})
-  );
+  sessionStorage.setItem(k,JSON.stringify({
+    id,
+    signature:sig
+  }));
 
   return id;
 }
@@ -1393,16 +1061,11 @@ function clearReq(k){
   sessionStorage.removeItem('ponyo_req_'+k);
 }
 
-/* ==================== SERVER CONNECTION ==================== */
+/* ==================== SERVER ==================== */
 
 async function api(action,data={}){
-  if(
-    !/^https:\/\/script\.google\.com\/.+\/exec$/
-      .test(GAS_URL)
-  ){
-    throw new Error(
-      'ระบบยังไม่ได้ตั้งค่าการเชื่อมต่อ'
-    );
+  if(!/^https:\/\/script\.google\.com\/.+\/exec$/.test(GAS_URL)){
+    throw new Error('ระบบยังไม่ได้ตั้งค่าการเชื่อมต่อ');
   }
 
   let r;
@@ -1410,21 +1073,17 @@ async function api(action,data={}){
   try{
     r=await fetch(GAS_URL,{
       method:'POST',
-
       headers:{
         'Content-Type':'text/plain;charset=UTF-8'
       },
-
       redirect:'follow',
       credentials:'omit',
-
       body:JSON.stringify({
         ...data,
         action,
         token:S.token
       })
     });
-
   }catch{
     throw new Error(
       'ระบบไม่พร้อมใช้งาน กรุณาตรวจสอบประวัติก่อนทำรายการซ้ำ'
@@ -1432,20 +1091,15 @@ async function api(action,data={}){
   }
 
   if(!r.ok){
-    throw new Error(
-      'ระบบไม่พร้อมใช้งาน ('+r.status+')'
-    );
+    throw new Error('ระบบไม่พร้อมใช้งาน ('+r.status+')');
   }
 
   let out;
 
   try{
     out=await r.json();
-
   }catch{
-    throw new Error(
-      'ระบบไม่พร้อมใช้งานชั่วคราว'
-    );
+    throw new Error('ระบบไม่พร้อมใช้งานชั่วคราว');
   }
 
   if(!out.ok){
@@ -1454,15 +1108,13 @@ async function api(action,data={}){
       auth('login');
     }
 
-    throw new Error(
-      out.error||'ทำรายการไม่สำเร็จ'
-    );
+    throw new Error(out.error||'ทำรายการไม่สำเร็จ');
   }
 
   return out.data;
 }
 
-/* ==================== AUTH SECURITY ==================== */
+/* ==================== ACCOUNT SECURITY ==================== */
 
 async function verifier(email,password){
   const e=new TextEncoder();
@@ -1477,14 +1129,9 @@ async function verifier(email,password){
 
   const b=await crypto.subtle.deriveBits({
     name:'PBKDF2',
-
-    salt:e.encode(
-      'PonyoShop-v1:'+email.trim().toLowerCase()
-    ),
-
+    salt:e.encode('PonyoShop-v1:'+email.trim().toLowerCase()),
     iterations:600000,
     hash:'SHA-256'
-
   },k,256);
 
   return [...new Uint8Array(b)]
@@ -1493,6 +1140,8 @@ async function verifier(email,password){
 }
 
 function clearSession(){
+  resetCatalogEditor();
+
   Object.assign(S,{
     token:'',
     user:null,
@@ -1508,8 +1157,7 @@ function clearSession(){
 
   sessionStorage.removeItem('ponyo_token');
 
-  ['order','refill','topup','adjust']
-    .forEach(clearReq);
+  ['order','refill','topup','adjust'].forEach(clearReq);
 
   document.body.classList.remove('menu-open');
 }
@@ -1521,11 +1169,11 @@ async function refresh(){
   applyConfig(S.data.settings);
 
   if(S.user.role!=='admin'){
+    resetCatalogEditor();
+
     S.admin=null;
 
-    if(S.page==='admin'){
-      S.page='dashboard';
-    }
+    if(S.page==='admin')S.page='dashboard';
   }
 }
 
@@ -1534,16 +1182,14 @@ async function refreshAdmin(){
 }
 
 async function loadServices(force=false){
-  if(
-    force||
-    !S.services.length||
-    Date.now()-S.loaded>300000
-  ){
+  if(force||!S.services.length||Date.now()-S.loaded>300000){
     try{
-      S.services=await api('services',{force});
+      S.services=publicServices(
+        await api('services',{force})
+      );
+
       S.serviceError='';
       S.loaded=Date.now();
-
     }catch(e){
       if(!S.token)throw e;
 
@@ -1565,10 +1211,7 @@ async function refreshNotes(){
 
   if(el){
     el.textContent=n.length;
-
-    el.classList.toggle(
-      'hidden',!n.length
-    );
+    el.classList.toggle('hidden',!n.length);
   }
 }
 
@@ -1607,7 +1250,6 @@ function landing(){
       <section class="hero">
 
         <div>
-
           <span class="tag">
             ${esc(S.config.name)} Social Media Panel
           </span>
@@ -1627,20 +1269,17 @@ function landing(){
 
           <div class="flex flex-wrap gap-3 mt-7">
 
-            <button class="btn primary"
-                    data-act="register">
+            <button class="btn primary" data-act="register">
               ${ico('sparkles')} เริ่มต้นใช้งาน
             </button>
 
-            <button class="btn white"
-                    data-act="login">
+            <button class="btn white" data-act="login">
               ${ico('log-in')} เข้าสู่ระบบ
             </button>
 
           </div>
 
           <div class="flex flex-wrap gap-4 mt-8 muted">
-
             <span class="flex items-center gap-2">
               ${ico('layout-grid')} หลายแพลตฟอร์ม
             </span>
@@ -1648,7 +1287,6 @@ function landing(){
             <span class="flex items-center gap-2">
               ${ico('headset')} ระบบช่วยเหลือ
             </span>
-
           </div>
 
         </div>
@@ -1667,15 +1305,10 @@ function landing(){
                 ['users','เพิ่มผู้ติดตาม'],
                 ['chart-column','ติดตามออเดอร์']
               ].map(x=>`
-
                 <div class="soft">
-                  <div class="iconbox mb-3">
-                    ${ico(x[0])}
-                  </div>
-
+                  <div class="iconbox mb-3">${ico(x[0])}</div>
                   <strong>${x[1]}</strong>
                 </div>
-
               `).join('')}
 
             </div>
@@ -1688,19 +1321,12 @@ function landing(){
           </div>
 
           <div class="mock-float">
-
-            <div class="iconbox">
-              ${ico('shopping-bag')}
-            </div>
+            <div class="iconbox">${ico('shopping-bag')}</div>
 
             <div>
               <strong>สั่งซื้อง่าย</strong>
-
-              <p class="small muted">
-                จัดการผ่านหน้าเว็บ
-              </p>
+              <p class="small muted">จัดการผ่านหน้าเว็บ</p>
             </div>
-
           </div>
 
         </div>
@@ -1711,35 +1337,25 @@ function landing(){
 
         <div class="section-title">
           <h2>บริการสำหรับทุกแพลตฟอร์ม</h2>
-
-          <p class="muted">
-            เลือกบริการที่คุณต้องการ
-          </p>
+          <p class="muted">เลือกบริการที่คุณต้องการ</p>
         </div>
 
         <div class="cards3">
 
           ${PLATFORMS.slice(1,7).map(p=>`
-
             <div class="card text-center">
-
               <div class="iconbox mx-auto mb-4">
                 ${ico(p[1])}
               </div>
 
               <h3 class="text-lg">${p[2]}</h3>
-
-              <p class="muted mt-2">
-                ดูบริการและราคา
-              </p>
+              <p class="muted mt-2">ดูบริการและราคา</p>
 
               <button class="btn secondary mt-4 w-full"
                       data-act="login">
                 ดูรายละเอียด
               </button>
-
             </div>
-
           `).join('')}
 
         </div>
@@ -1755,45 +1371,19 @@ function landing(){
         <div class="cards3">
 
           ${[
-            [
-              'user-round-plus',
-              'สมัครสมาชิก',
-              'สร้างบัญชีของคุณ'
-            ],
-            [
-              'wallet',
-              'เติมเครดิต',
-              'โอนเงินและแนบสลิป'
-            ],
-            [
-              'shopping-cart',
-              'เลือกบริการ',
-              'ตรวจสอบราคาและสั่งซื้อ'
-            ]
+            ['user-round-plus','สมัครสมาชิก','สร้างบัญชีของคุณ'],
+            ['wallet','เติมเครดิต','โอนเงินและแนบสลิป'],
+            ['shopping-cart','เลือกบริการ','ตรวจสอบราคาและสั่งซื้อ']
           ].map((x,i)=>`
-
             <div class="card">
-
               <div class="flex justify-between mb-4">
-
-                <div class="iconbox">
-                  ${ico(x[0])}
-                </div>
-
-                <span class="tag">
-                  STEP ${i+1}
-                </span>
-
+                <div class="iconbox">${ico(x[0])}</div>
+                <span class="tag">STEP ${i+1}</span>
               </div>
 
               <h3 class="text-lg">${x[1]}</h3>
-
-              <p class="muted mt-2">
-                ${x[2]}
-              </p>
-
+              <p class="muted mt-2">${x[2]}</p>
             </div>
-
           `).join('')}
 
         </div>
@@ -1809,29 +1399,15 @@ function landing(){
         <div class="card">
 
           ${[
-            [
-              'ต้องใช้รหัสผ่านโซเชียลหรือไม่?',
-              'ไม่ต้องใช้รหัสผ่านโซเชียลมีเดีย'
-            ],
-            [
-              'เติมเงินอย่างไร?',
-              'โอนเงินตามบัญชีที่แสดงและแนบสลิป'
-            ],
-            [
-              'หากยอดลดลงต้องทำอย่างไร?',
-              'ส่งคำขอเคลมให้แอดมิน หรือซื้อยอดเพิ่มจากประวัติ'
-            ],
-            [
-              'บริการมีความเสี่ยงหรือไม่?',
-              'การเพิ่มยอดอาจขัดกับข้อกำหนดของแพลตฟอร์ม และยอดอาจถูกนำออกได้'
-            ]
+            ['ต้องใช้รหัสผ่านโซเชียลหรือไม่?','ไม่ต้องใช้รหัสผ่านโซเชียลมีเดีย'],
+            ['เติมเงินอย่างไร?','โอนเงินตามบัญชีที่แสดงและแนบสลิป'],
+            ['หากยอดลดลงต้องทำอย่างไร?','ส่งคำขอเคลมให้แอดมิน หรือซื้อยอดเพิ่มจากประวัติ'],
+            ['บริการมีความเสี่ยงหรือไม่?','การเพิ่มยอดอาจขัดกับข้อกำหนดของแพลตฟอร์ม และยอดอาจถูกนำออกได้']
           ].map(x=>`
-
             <details>
               <summary>${x[0]}</summary>
               <p>${x[1]}</p>
             </details>
-
           `).join('')}
 
         </div>
@@ -1855,19 +1431,16 @@ function auth(mode){
   const reg=mode==='register';
 
   $('app').innerHTML=`
-
     <main class="auth">
-
       <div class="auth-card">
 
-        <button class="btn white sm mb-5"
-                data-act="landing">
+        <button class="btn white sm mb-5" data-act="landing">
           ${ico('arrow-left')} หน้าแรก
         </button>
 
         <img class="auth-logo"
-             src="${esc(safeUrl(S.config.logo,INITIAL.logo))}"
-             alt="Logo">
+          src="${esc(safeUrl(S.config.logo,INITIAL.logo))}"
+          alt="Logo">
 
         <h1 class="text-center text-3xl mb-2">
           ${reg?'สมัครสมาชิก':'เข้าสู่ระบบ'}
@@ -1880,14 +1453,12 @@ function auth(mode){
         <form id="authForm">
 
           ${reg?field(
-            'ชื่อผู้ใช้งาน',
-            'name','','text',
+            'ชื่อผู้ใช้งาน','name','','text',
             'required minlength="2" maxlength="60"'
           ):''}
 
           ${field(
-            'อีเมล',
-            'email','','email',
+            'อีเมล','email','','email',
             'required autocomplete="email" maxlength="150"'
           )}
 
@@ -1900,18 +1471,18 @@ function auth(mode){
             <div class="relative">
 
               <input class="field pr-12"
-                     id="password"
-                     name="password"
-                     type="password"
-                     required
-                     minlength="12"
-                     maxlength="128"
-                     autocomplete="${reg?'new-password':'current-password'}"
-                     placeholder="อย่างน้อย 12 ตัวอักษร">
+                id="password"
+                name="password"
+                type="password"
+                required
+                minlength="12"
+                maxlength="128"
+                autocomplete="${reg?'new-password':'current-password'}"
+                placeholder="อย่างน้อย 12 ตัวอักษร">
 
               <button type="button"
-                      data-act="toggle-password"
-                      class="absolute right-4 top-4 muted">
+                data-act="toggle-password"
+                class="absolute right-4 top-4 muted">
                 ${ico('eye')}
               </button>
 
@@ -1920,34 +1491,24 @@ function auth(mode){
           </div>
 
           ${reg?`
-
             ${field(
-              'ยืนยันรหัสผ่าน',
-              'confirmPassword','','password',
+              'ยืนยันรหัสผ่าน','confirmPassword','','password',
               'required minlength="12" maxlength="128" autocomplete="new-password"'
             )}
 
             <label class="flex gap-3 mb-6">
-
-              <input type="checkbox"
-                     required
-                     class="accent-pink-400 mt-1">
+              <input type="checkbox" required
+                class="accent-pink-400 mt-1">
 
               <span class="small muted">
                 ฉันเข้าใจเงื่อนไขและความเสี่ยงของบริการ
               </span>
-
             </label>
-
           `:''}
 
-          <button type="submit"
-                  class="btn primary w-full">
-
+          <button type="submit" class="btn primary w-full">
             ${ico(reg?'user-round-plus':'log-in')}
-
             ${reg?'สร้างบัญชี':'เข้าสู่ระบบ'}
-
           </button>
 
         </form>
@@ -1957,58 +1518,41 @@ function auth(mode){
           ${reg?'มีบัญชีอยู่แล้ว?':'ยังไม่มีบัญชี?'}
 
           <button class="text-pink-600 font-medium"
-                  data-act="${reg?'login':'register'}">
-
+            data-act="${reg?'login':'register'}">
             ${reg?'เข้าสู่ระบบ':'สมัครสมาชิก'}
-
           </button>
 
         </p>
 
       </div>
-
     </main>`;
 
   $('authForm').onsubmit=async e=>{
     e.preventDefault();
 
-    const d=Object.fromEntries(
-      new FormData(e.target)
-    );
+    const d=Object.fromEntries(new FormData(e.target));
 
-    if(
-      reg&&
-      d.password!==d.confirmPassword
-    ){
-      return toast(
-        'รหัสผ่านไม่ตรงกัน',true
-      );
+    if(reg&&d.password!==d.confirmPassword){
+      return toast('รหัสผ่านไม่ตรงกัน',true);
     }
 
     await task(async()=>{
-
       const r=await api(mode,{
         name:d.name,
         email:d.email,
-
-        verifier:await verifier(
-          d.email,d.password
-        )
+        verifier:await verifier(d.email,d.password)
       });
 
       S.token=r.token;
       S.user=r.user;
 
-      sessionStorage.setItem(
-        'ponyo_token',S.token
-      );
+      sessionStorage.setItem('ponyo_token',S.token);
 
       await refresh();
 
       S.page='dashboard';
 
       renderApp();
-
       refreshNotes().catch(()=>{});
 
       toast('เข้าสู่ระบบสำเร็จ');
@@ -2018,25 +1562,22 @@ function auth(mode){
   icons();
 }
 
-/* ==================== APPLICATION SHELL ==================== */
+/* ==================== APPLICATION ==================== */
 
 function renderApp(){
-  if(!S.user||!S.data){
-    return auth('login');
-  }
+  if(!S.user||!S.data)return auth('login');
 
   S.screen='app';
 
   const nav=n=>`
     <button class="navitem ${S.page===n[0]?'active':''}"
-            data-page="${n[0]}">
+      data-page="${n[0]}">
       ${ico(n[1])}${n[2]}
     </button>`;
 
   $('app').innerHTML=`
 
-    <div class="overlay"
-         data-act="menu"></div>
+    <div class="overlay" data-act="menu"></div>
 
     <aside class="sidebar">
 
@@ -2047,33 +1588,22 @@ function renderApp(){
       ${NAV.map(nav).join('')}
 
       ${S.user.role==='admin'?`
-
         <p class="navlabel">ผู้ดูแลระบบ</p>
-
-        ${nav([
-          'admin','shield-check','ระบบหลังบ้าน'
-        ])}
-
+        ${nav(['admin','shield-check','ระบบหลังบ้าน'])}
       `:''}
 
       <div class="mt-auto pt-6">
 
         <div class="soft mb-3">
-
-          <p class="small muted">
-            เข้าสู่ระบบในชื่อ
-          </p>
-
+          <p class="small muted">เข้าสู่ระบบในชื่อ</p>
           <strong>${esc(S.user.name)}</strong>
 
           <p class="small muted wrap">
             ${esc(S.user.email)}
           </p>
-
         </div>
 
-        <button class="navitem"
-                data-act="logout">
+        <button class="navitem" data-act="logout">
           ${ico('log-out')} ออกจากระบบ
         </button>
 
@@ -2087,9 +1617,7 @@ function renderApp(){
 
         <div class="flex items-center gap-3">
 
-          <button class="iconbtn"
-                  data-act="menu"
-                  aria-label="เมนู">
+          <button class="iconbtn" data-act="menu" aria-label="เมนู">
             ${ico('menu')}
           </button>
 
@@ -2101,60 +1629,42 @@ function renderApp(){
 
         <div class="flex items-center gap-2">
 
-          <button class="balance"
-                  data-page="topup">
-
+          <button class="balance" data-page="topup">
             ${ico('wallet')}
-
             ${baht(S.data.wallet.balance)}
-
           </button>
 
-          <button class="iconbtn"
-                  data-act="notes"
-                  aria-label="แจ้งเตือน">
+          <button class="iconbtn" data-act="notes" aria-label="แจ้งเตือน">
 
             ${ico('bell')}
 
             <span id="noteCount"
-                  class="dot ${S.notes.length?'':'hidden'}">
+              class="dot ${S.notes.length?'':'hidden'}">
               ${S.notes.length}
             </span>
 
           </button>
 
-          <button class="avatar"
-                  data-act="profile"
-                  aria-label="บัญชี">
-
-            ${esc(
-              S.user.name.charAt(0).toUpperCase()
-            )}
-
+          <button class="avatar" data-act="profile" aria-label="บัญชี">
+            ${esc(S.user.name.charAt(0).toUpperCase())}
           </button>
 
         </div>
 
       </header>
 
-      <main id="content"
-            class="content"></main>
+      <main id="content" class="content"></main>
 
     </div>
 
-    <button class="floating"
-            data-page="support"
-            aria-label="ติดต่อแอดมิน">
-
+    <button class="floating" data-page="support" aria-label="ติดต่อแอดมิน">
       ${ico('message-circle')}
-
     </button>`;
 
   renderPage();
 }
 
 function renderPage(){
-
   ({
     dashboard,
     order:orderPage,
@@ -2163,7 +1673,6 @@ function renderPage(){
     topup:topupPage,
     support:supportPage,
     admin:adminPage
-
   }[S.page]||dashboard)();
 
   icons();
@@ -2175,11 +1684,9 @@ async function navigate(page){
   document.body.classList.remove('menu-open');
 
   await task(async()=>{
-
     await refresh();
 
     if(page==='admin'){
-
       if(S.user.role!=='admin'){
         throw new Error('ไม่มีสิทธิ์');
       }
@@ -2201,26 +1708,18 @@ async function navigate(page){
 
 /* ==================== DASHBOARD ==================== */
 
-function stat(
-  t,v,i,
-  bg='#fce7f1',
-  color='#d17ba6'
-){
-  return `
-    <div class="card stat">
+function stat(t,v,i,bg='#fce7f1',color='#d17ba6'){
+  return `<div class="card stat">
 
-      <div class="iconbox"
-           style="background:${bg};color:${color}">
-        ${ico(i)}
-      </div>
+    <div class="iconbox" style="background:${bg};color:${color}">
+      ${ico(i)}
+    </div>
 
-      <p class="muted">${esc(t)}</p>
+    <p class="muted">${esc(t)}</p>
 
-      <div class="statvalue">
-        ${esc(v)}
-      </div>
+    <div class="statvalue">${esc(v)}</div>
 
-    </div>`;
+  </div>`;
 }
 
 function dashboard(){
@@ -2232,8 +1731,7 @@ function dashboard(){
   ).length;
 
   const waiting=os.filter(
-    o=>!/^(completed|partial|rejected|canceled|cancelled)$/i
-      .test(o.status)
+    o=>!/^(completed|partial|rejected|canceled|cancelled)$/i.test(o.status)
   ).length;
 
   $('content').innerHTML=`
@@ -2243,26 +1741,18 @@ function dashboard(){
       'ยินดีต้อนรับกลับมา! นี่คือภาพรวมบัญชีของคุณ'
     )}
 
-    ${notice(
-      S.config.announcement,'megaphone'
-    )}
+    ${notice(S.config.announcement,'megaphone')}
 
     <div class="tabs">
 
       <button class="tab ${S.dashTab==='overview'?'active':''}"
-              data-act="dash-tab"
-              data-id="overview">
-
+        data-act="dash-tab" data-id="overview">
         ${ico('house')} ภาพรวม
-
       </button>
 
       <button class="tab ${S.dashTab==='stats'?'active':''}"
-              data-act="dash-tab"
-              data-id="stats">
-
+        data-act="dash-tab" data-id="stats">
         ${ico('chart-column')} สถิติเชิงลึก
-
       </button>
 
     </div>
@@ -2271,43 +1761,27 @@ function dashboard(){
 
       <div class="stats">
 
-        ${stat(
-          'ยอดเงินคงเหลือ',
-          baht(d.wallet.balance),
-          'wallet','#e5f7ee','#43a67c'
-        )}
+        ${stat('ยอดเงินคงเหลือ',baht(d.wallet.balance),
+          'wallet','#e5f7ee','#43a67c')}
 
-        ${stat(
-          'ยอดใช้จ่ายสะสม',
-          baht(d.wallet.spent),
-          'chart-no-axes-combined',
-          '#f0e8fc','#ac86d2'
-        )}
+        ${stat('ยอดใช้จ่ายสะสม',baht(d.wallet.spent),
+          'chart-no-axes-combined','#f0e8fc','#ac86d2')}
 
-        ${stat(
-          'จำนวนคำสั่งซื้อ',
-          num(os.length),
-          'shopping-bag',
-          '#fff0e4','#d7a05d'
-        )}
+        ${stat('จำนวนคำสั่งซื้อ',num(os.length),
+          'shopping-bag','#fff0e4','#d7a05d')}
 
-        ${stat(
-          'ระดับสมาชิก',
-          roleName(S.user.role),
-          'crown','#fce7f1','#d17ba6'
-        )}
+        ${stat('ระดับสมาชิก',roleName(S.user.role),
+          'crown','#fce7f1','#d17ba6')}
 
       </div>
 
       <div class="grid grid-cols-2 gap-3 mb-6">
 
-        <button class="btn primary"
-                data-page="order">
+        <button class="btn primary" data-page="order">
           ${ico('shopping-cart')} สั่งซื้อ
         </button>
 
-        <button class="btn white"
-                data-page="topup">
+        <button class="btn white" data-page="topup">
           ${ico('wallet')} เติมเงิน
         </button>
 
@@ -2317,9 +1791,7 @@ function dashboard(){
 
       <div class="card my-5">
 
-        <h2 class="text-xl mb-5">
-          สถิติคำสั่งซื้อ
-        </h2>
+        <h2 class="text-xl mb-5">สถิติคำสั่งซื้อ</h2>
 
         ${[
           ['เสร็จสมบูรณ์',complete],
@@ -2328,19 +1800,14 @@ function dashboard(){
         ].map(x=>`
 
           <div class="flex justify-between">
-
             <span>${x[0]}</span>
             <strong>${x[1]}</strong>
-
           </div>
 
           <div class="track">
-
             <div class="fill"
-                 style="width:${os.length?
-                   x[1]/os.length*100:0}%">
+              style="width:${os.length?x[1]/os.length*100:0}%">
             </div>
-
           </div>
 
         `).join('')}
@@ -2369,8 +1836,7 @@ function dashboard(){
 /* ==================== SERVICE FILTER ==================== */
 
 function platformOf(s){
-  const t=(s.name+' '+s.category)
-    .toLowerCase();
+  const t=(s.name+' '+s.category).toLowerCase();
 
   const r=[
     ['instagram',/instagram|อินสตาแกรม|ไอจี/],
@@ -2386,30 +1852,23 @@ function platformOf(s){
     ['shopee',/shopee/]
   ];
 
-  return r.find(
-    x=>x[1].test(t)
-  )?.[0]||'other';
+  return r.find(x=>x[1].test(t))?.[0]||'other';
 }
 
 function platformServices(){
-  return S.services.filter(s=>
-    S.platform==='all'||
-    platformOf(s)===S.platform
+  return S.services.filter(
+    s=>S.platform==='all'||platformOf(s)===S.platform
   );
 }
 
 function selected(){
-  return S.services.find(
-    s=>s.id===S.selected
-  );
+  return S.services.find(s=>s.id===S.selected);
 }
 
 function charge(s,q){
   q=Number(q);
 
-  return !s||
-    !Number.isSafeInteger(q)||
-    q<=0
+  return !s||!Number.isSafeInteger(q)||q<=0
     ?0
     :Math.ceil(q*Number(s.rate)/1000*100);
 }
@@ -2430,28 +1889,23 @@ function orderPage(){
       <section class="card">
 
         <div class="live-strip">
-
           <span class="live-dot"></span>
-
-          <span class="font-medium">
-            บริการทั้งหมด
-          </span>
+          <span class="font-medium">บริการทั้งหมด</span>
 
           <span class="small muted">
             ${num(S.services.length)} รายการ
           </span>
-
         </div>
 
         ${S.serviceError
           ?notice(S.serviceError,'cloud-off',true)
+          :!S.services.length
+          ?notice('ยังไม่มีบริการที่เปิดขายในขณะนี้')
           :''}
 
         ${S.config.maintenance
-          ?notice(
-            'ระบบปิดปรับปรุงชั่วคราว',
-            'alert-triangle',true
-          ):''}
+          ?notice('ระบบปิดปรับปรุงชั่วคราว','alert-triangle',true)
+          :''}
 
         <div class="flex items-center justify-between mb-4">
 
@@ -2468,10 +1922,10 @@ function orderPage(){
           ${PLATFORMS.map(p=>`
 
             <button class="platform ${S.platform===p[0]?'active':''}"
-                    data-act="platform"
-                    data-id="${p[0]}"
-                    title="${p[2]}"
-                    aria-label="${p[2]}">
+              data-act="platform"
+              data-id="${p[0]}"
+              title="${p[2]}"
+              aria-label="${p[2]}">
 
               ${ico(p[1])}
 
@@ -2484,8 +1938,8 @@ function orderPage(){
         <div class="group">
 
           <input class="field"
-                 id="orderSearch"
-                 placeholder="ค้นหาบริการ เช่น TikTok, R30">
+            id="orderSearch"
+            placeholder="ค้นหาบริการ เช่น TikTok, R30">
 
         </div>
 
@@ -2497,8 +1951,7 @@ function orderPage(){
               ${ico('folder')} หมวดหมู่
             </label>
 
-            <select id="category"
-                    class="field"></select>
+            <select id="category" class="field"></select>
 
           </div>
 
@@ -2508,21 +1961,16 @@ function orderPage(){
               ${ico('heart-handshake')} บริการ
             </label>
 
-            <select id="service"
-                    class="field"
-                    required></select>
+            <select id="service" class="field" required></select>
 
-            <p id="hint"
-               class="small muted mt-2"></p>
+            <p id="hint" class="small muted mt-2"></p>
 
           </div>
 
-          <div id="details"
-               class="details-box"></div>
+          <div id="details" class="details-box"></div>
 
           ${field(
-            'ลิงก์ / Username',
-            'link','','text',
+            'ลิงก์ / Username','link','','text',
             'required maxlength="1500" placeholder="https://... หรือ @username"'
           )}
 
@@ -2533,50 +1981,35 @@ function orderPage(){
             </label>
 
             <input class="field"
-                   id="quantity"
-                   name="quantity"
-                   type="number"
-                   min="1"
-                   step="1"
-                   required
-                   placeholder="กรอกจำนวน">
+              id="quantity"
+              name="quantity"
+              type="number"
+              min="1"
+              step="1"
+              required
+              placeholder="กรอกจำนวน">
 
-            <p id="quantityHint"
-               class="small muted mt-3"></p>
+            <p id="quantityHint" class="small muted mt-3"></p>
 
           </div>
 
           <div class="pricebox mb-5">
-
-            <p class="muted">
-              ยอดที่ต้องชำระ
-            </p>
-
+            <p class="muted">ยอดที่ต้องชำระ</p>
             <strong id="total">฿0.00</strong>
-
           </div>
 
           <label class="flex gap-3 mb-5">
 
-            <input type="checkbox"
-                   required
-                   class="accent-pink-400 mt-1">
+            <input type="checkbox" required class="accent-pink-400 mt-1">
 
             <span class="small muted">
-              ฉันตรวจสอบลิงก์ จำนวน
-              และรายละเอียดบริการแล้ว
+              ฉันตรวจสอบลิงก์ จำนวน และรายละเอียดบริการแล้ว
             </span>
 
           </label>
 
-          <button type="submit"
-                  id="orderSubmit"
-                  class="btn primary w-full">
-
-            ${ico('shopping-cart')}
-
-            สั่งซื้อบริการ
-
+          <button type="submit" id="orderSubmit" class="btn primary w-full">
+            ${ico('shopping-cart')} สั่งซื้อบริการ
           </button>
 
         </form>
@@ -2587,13 +2020,9 @@ function orderPage(){
 
         <div class="flex items-center gap-3 mb-5">
 
-          <div class="iconbox">
-            ${ico('shield-alert')}
-          </div>
+          <div class="iconbox">${ico('shield-alert')}</div>
 
-          <h2 class="text-lg">
-            ข้อควรรู้ก่อนสั่งซื้อ
-          </h2>
+          <h2 class="text-lg">ข้อควรรู้ก่อนสั่งซื้อ</h2>
 
         </div>
 
@@ -2606,11 +2035,8 @@ function orderPage(){
           ['ban','ห้ามใช้บริการกับเนื้อหาผิดกฎหมาย']
         ].map(x=>notice(x[1],x[0])).join('')}
 
-        <button class="btn secondary w-full mt-3"
-                data-page="support">
-
+        <button class="btn secondary w-full mt-3" data-page="support">
           ${ico('headset')} ติดต่อแอดมิน
-
         </button>
 
       </aside>
@@ -2638,26 +2064,16 @@ function orderPage(){
 }
 
 function categories(){
-  const c=[...new Set(
-    platformServices().map(s=>s.category)
-  )].sort();
+  const c=[...new Set(platformServices().map(s=>s.category))].sort();
 
-  if(!c.includes(S.category)){
-    S.category='';
-  }
+  if(!c.includes(S.category))S.category='';
 
   $('category').innerHTML=
     '<option value="">ทุกหมวดหมู่</option>'+
-
     c.map(x=>`
-
-      <option value="${esc(x)}"
-              ${x===S.category?'selected':''}>
-
+      <option value="${esc(x)}" ${x===S.category?'selected':''}>
         ${esc(x)}
-
       </option>
-
     `).join('');
 
   options();
@@ -2667,44 +2083,27 @@ function options(){
   const q=$('orderSearch').value.toLowerCase();
 
   const r=platformServices().filter(s=>
-
     (!S.category||s.category===S.category)&&
-
-    (s.id+' '+s.name+' '+s.category)
-      .toLowerCase().includes(q)
+    (s.id+' '+s.name+' '+s.category).toLowerCase().includes(q)
   );
 
   const v=r.slice(0,300);
+  const current=r.find(s=>s.id===S.selected);
 
-  const current=r.find(
-    s=>s.id===S.selected
-  );
-
-  if(current&&!v.includes(current)){
-    v.push(current);
-  }
+  if(current&&!v.includes(current))v.push(current);
 
   $('service').innerHTML=
     '<option value="">เลือกบริการ</option>'+
-
     v.map(s=>`
-
-      <option value="${esc(s.id)}"
-              ${s.id===S.selected?'selected':''}>
-
-        ${esc(s.id)} -
-        ${esc(s.name)} -
-        ${thb(s.rate,4)}
+      <option value="${esc(s.id)}" ${s.id===S.selected?'selected':''}>
+        ${esc(s.id)} - ${esc(s.name)} - ${thb(s.rate,4)}
         ${s.supported?'':' [สอบถามแอดมิน]'}
-
       </option>
-
     `).join('');
 
   S.selected=$('service').value;
 
-  $('hint').textContent=
-    'พบ '+num(r.length)+' รายการ'+
+  $('hint').textContent='พบ '+num(r.length)+' รายการ'+
     (r.length>300?' กรุณาค้นหาเพิ่มเติม':'');
 
   details();
@@ -2714,30 +2113,21 @@ function details(){
   const s=selected();
 
   if(!s){
-
-    $('details').innerHTML=
-      '<p class="muted">กรุณาเลือกบริการ</p>';
-
+    $('details').innerHTML='<p class="muted">กรุณาเลือกบริการ</p>';
     $('orderSubmit').disabled=true;
-
     $('quantityHint').textContent='';
 
     updateTotal();
-
     return;
   }
 
   $('details').innerHTML=`
 
     <h3 class="mb-4 flex items-center gap-2">
-
       ${ico('sparkles')} สิ่งที่คุณจะได้รับ
-
     </h3>
 
-    <p class="font-medium mb-4">
-      ${esc(s.name)}
-    </p>
+    <p class="font-medium mb-4">${esc(s.name)}</p>
 
     <div class="detailgrid">
 
@@ -2746,20 +2136,12 @@ function details(){
         ['ขั้นต่ำ',num(s.min)],
         ['สูงสุด',num(s.max)],
         ['เวลาเฉลี่ย',s.averageTime||'ไม่ระบุ'],
-        [
-          'การรับประกันเติมยอด',
-          s.refill?'รองรับตามเงื่อนไข':'ไม่ระบุ'
-        ]
+        ['การรับประกันเติมยอด',s.refill?'รองรับตามเงื่อนไข':'ไม่ระบุ']
       ].map(x=>`
 
         <div class="detailitem">
-
-          <p class="small muted mb-1">
-            ${esc(x[0])}
-          </p>
-
+          <p class="small muted mb-1">${esc(x[0])}</p>
           <strong>${esc(x[1])}</strong>
-
         </div>
 
       `).join('')}
@@ -2767,38 +2149,28 @@ function details(){
     </div>
 
     ${s.description?`
-
       <p class="mt-4 small leading-7 whitespace-pre-wrap">
         ${esc(s.description)}
       </p>
-
     `:''}
 
-    ${!s.supported
-      ?notice('บริการนี้ต้องติดต่อแอดมิน')
-      :''}`;
+    ${!s.supported?notice('บริการนี้ต้องติดต่อแอดมิน'):''}`;
 
   $('quantity').min=s.min||1;
   $('quantity').max=s.max||1;
 
   $('quantityHint').textContent=
-    'จำนวนขั้นต่ำ '+num(s.min)+
-    ' — สูงสุด '+num(s.max);
+    'จำนวนขั้นต่ำ '+num(s.min)+' — สูงสุด '+num(s.max);
 
-  $('orderSubmit').disabled=
-    !s.supported||S.config.maintenance;
+  $('orderSubmit').disabled=!s.supported||S.config.maintenance;
 
   updateTotal();
-
   icons();
 }
 
 function updateTotal(){
   $('total').textContent=baht(
-    charge(
-      selected(),
-      $('quantity').value
-    )
+    charge(selected(),$('quantity').value)
   );
 }
 
@@ -2807,16 +2179,16 @@ async function submitOrder(e){
 
   const s=selected();
 
-  const d=Object.fromEntries(
-    new FormData(e.target)
-  );
+  const d=Object.fromEntries(new FormData(e.target));
 
   const amount=charge(s,d.quantity);
 
-  if(!s||!s.supported||!amount){
-    return toast(
-      'กรุณาเลือกบริการและกรอกจำนวน',true
-    );
+  if(
+    !s||!s.supported||!amount||
+    Number(d.quantity)<s.min||
+    Number(d.quantity)>s.max
+  ){
+    return toast('กรุณาเลือกบริการและกรอกจำนวนให้ถูกต้อง',true);
   }
 
   if(amount>S.data.wallet.balance){
@@ -2825,8 +2197,7 @@ async function submitOrder(e){
 
   if(!await confirmBox(
     'ยืนยันคำสั่งซื้อ',
-    'จำนวน '+num(d.quantity)+
-    ' หน่วย รวม '+baht(amount)
+    'จำนวน '+num(d.quantity)+' หน่วย รวม '+baht(amount)
   ))return;
 
   await task(async()=>{
@@ -2848,36 +2219,31 @@ async function submitOrder(e){
     await refresh();
 
     S.page='history';
-
     renderApp();
 
     toast(
       r.status==='Rejected'
         ?'รายการไม่สำเร็จ ไม่หักเครดิต'
         :r.status==='Review'
-          ?'รอตรวจสอบ กรุณาอย่าสั่งซ้ำ'
-          :'ส่งคำสั่งซื้อแล้ว'
+        ?'รอตรวจสอบ กรุณาอย่าสั่งซ้ำ'
+        :'ส่งคำสั่งซื้อแล้ว'
     );
   });
 }
 
-/* ==================== SERVICE CATALOG ==================== */
+/* ==================== SERVICE LIST ==================== */
 
 function servicesPage(){
-  const r=S.services.filter(s=>
 
+  const r=S.services.filter(s=>
     (s.id+' '+s.name+' '+s.category)
       .toLowerCase()
       .includes(S.query.toLowerCase())
   );
 
-  const pages=Math.max(
-    1,Math.ceil(r.length/30)
-  );
+  const pages=Math.max(1,Math.ceil(r.length/30));
 
-  S.listPage=Math.max(
-    1,Math.min(S.listPage,pages)
-  );
+  S.listPage=Math.max(1,Math.min(S.listPage,pages));
 
   $('content').innerHTML=`
 
@@ -2888,17 +2254,13 @@ function servicesPage(){
 
     <section class="card">
 
-      ${S.serviceError
-        ?notice(S.serviceError,'cloud-off',true)
-        :''}
+      ${S.serviceError?notice(S.serviceError,'cloud-off',true):''}
 
-      <form id="searchForm"
-            class="flex gap-2 mb-4">
+      <form id="searchForm" class="flex gap-2 mb-4">
 
-        <input class="field"
-               name="query"
-               value="${esc(S.query)}"
-               placeholder="ค้นหาบริการหรือรหัส">
+        <input class="field" name="query"
+          value="${esc(S.query)}"
+          placeholder="ค้นหาบริการหรือรหัส">
 
         <button class="btn primary">
           ${ico('search')} ค้นหา
@@ -2908,9 +2270,7 @@ function servicesPage(){
 
       <div class="flex justify-between items-center mb-5">
 
-        <span class="muted">
-          ${num(r.length)} รายการ
-        </span>
+        <span class="muted">${num(r.length)} รายการ</span>
 
         ${button('โหลดใหม่','reload')}
 
@@ -2918,15 +2278,9 @@ function servicesPage(){
 
       ${r.length?table(
 
-        [
-          'ID','บริการ','ราคา / 1,000',
-          'ขั้นต่ำ','สูงสุด','สั่งซื้อ'
-        ],
+        ['ID','บริการ','ราคา / 1,000','ขั้นต่ำ','สูงสุด','สั่งซื้อ'],
 
-        r.slice(
-          (S.listPage-1)*30,
-          S.listPage*30
-        ).map(s=>`
+        r.slice((S.listPage-1)*30,S.listPage*30).map(s=>`
 
           <tr>
 
@@ -2936,24 +2290,18 @@ function servicesPage(){
 
               <strong>${esc(s.name)}</strong>
 
-              <p class="small muted">
-                ${esc(s.category)}
-              </p>
+              <p class="small muted">${esc(s.category)}</p>
 
             </td>
 
             <td>${thb(s.rate,4)}</td>
-
             <td>${num(s.min)}</td>
-
             <td>${num(s.max)}</td>
 
             <td>
-
               ${s.supported
                 ?button('เลือก','select-service',s.id)
                 :button('สอบถาม','go','support')}
-
             </td>
 
           </tr>
@@ -2965,25 +2313,19 @@ function servicesPage(){
       <div class="flex justify-between items-center mt-5">
 
         <button class="btn white sm"
-                data-act="list-page"
-                data-id="${S.listPage-1}"
-                ${S.listPage<=1?'disabled':''}>
-
+          data-act="list-page"
+          data-id="${S.listPage-1}"
+          ${S.listPage<=1?'disabled':''}>
           ก่อนหน้า
-
         </button>
 
-        <span class="muted">
-          ${S.listPage} / ${pages}
-        </span>
+        <span class="muted">${S.listPage} / ${pages}</span>
 
         <button class="btn white sm"
-                data-act="list-page"
-                data-id="${S.listPage+1}"
-                ${S.listPage>=pages?'disabled':''}>
-
+          data-act="list-page"
+          data-id="${S.listPage+1}"
+          ${S.listPage>=pages?'disabled':''}>
           ถัดไป
-
         </button>
 
       </div>
@@ -2993,9 +2335,7 @@ function servicesPage(){
   $('searchForm').onsubmit=e=>{
     e.preventDefault();
 
-    S.query=new FormData(e.target)
-      .get('query');
-
+    S.query=new FormData(e.target).get('query');
     S.listPage=1;
 
     renderPage();
@@ -3004,19 +2344,12 @@ function servicesPage(){
 
 /* ==================== ORDER HISTORY ==================== */
 
-function orderTable(
-  r,
-  actions=true,
-  admin=false
-){
+function orderTable(r,actions=true,admin=false){
+
   return table(
 
     [
-      'ออเดอร์',
-      'บริการ',
-      'จำนวน',
-      'ราคา',
-      'สถานะ',
+      'ออเดอร์','บริการ','จำนวน','ราคา','สถานะ',
       ...(actions?['จัดการ']:[])
     ],
 
@@ -3025,24 +2358,15 @@ function orderTable(
       <tr>
 
         <td>
-
-          <strong>
-            #${esc(o.id.slice(0,8))}
-          </strong>
-
-          <p class="small muted">
-            ${date(o.created)}
-          </p>
-
+          <strong>#${esc(o.id.slice(0,8))}</strong>
+          <p class="small muted">${date(o.created)}</p>
         </td>
 
         <td style="min-width:210px;white-space:normal">
 
           ${esc(o.serviceName)}
 
-          ${o.parent
-            ?'<p class="small muted">เติมยอด</p>'
-            :''}
+          ${o.parent?'<p class="small muted">เติมยอด</p>':''}
 
         </td>
 
@@ -3053,11 +2377,7 @@ function orderTable(
           ${baht(o.amount)}
 
           ${o.refunded?`
-
-            <p class="small muted">
-              คืน ${baht(o.refunded)}
-            </p>
-
+            <p class="small muted">คืน ${baht(o.refunded)}</p>
           `:''}
 
         </td>
@@ -3067,11 +2387,9 @@ function orderTable(
           ${badge(o.status)}
 
           ${o.refillStatus?`
-
             <p class="small mt-2">
               เคลม: ${badge(o.refillStatus)}
             </p>
-
           `:''}
 
         </td>
@@ -3079,35 +2397,25 @@ function orderTable(
         ${actions?`
 
           <td>
-
             <div class="flex flex-wrap gap-2">
 
-              ${button(
-                'รายละเอียด','order-details',o.id
-              )}
+              ${button('รายละเอียด','order-details',o.id)}
 
               ${o.providerId
                 ?button('อัปเดต','order-status',o.id)
                 :''}
 
-              ${!admin&&
-                /^completed$/i.test(o.status)&&
-                !o.parent
+              ${!admin&&/^completed$/i.test(o.status)&&!o.parent
                 ?button('เติมยอด','refill',o.id)
                 :''}
 
-              ${!admin
-                ?button('ขอเคลม','claim',o.id)
-                :''}
+              ${!admin?button('ขอเคลม','claim',o.id):''}
 
-              ${admin&&
-                ['Review','Submitting'].includes(o.status)
+              ${admin&&['Review','Submitting'].includes(o.status)
                 ?button('ตรวจสอบ','resolve',o.id)
                 :''}
 
-              ${admin&&
-                /^completed$/i.test(o.status)&&
-                o.providerId&&!o.refillId
+              ${admin&&/^completed$/i.test(o.status)&&o.providerId&&!o.refillId
                 ?button('ส่งเคลม','native-refill',o.id)
                 :''}
 
@@ -3122,7 +2430,6 @@ function orderTable(
                 :''}
 
             </div>
-
           </td>
 
         `:''}
@@ -3153,14 +2460,13 @@ function historyPage(){
 }
 
 function findOrder(id){
-  return (
-    S.page==='admin'
-      ?S.admin.orders
-      :S.data.orders
-  ).find(o=>o.id===id);
+
+  return (S.page==='admin'?S.admin.orders:S.data.orders)
+    .find(o=>o.id===id);
 }
 
 async function showOrder(id){
+
   const o=findOrder(id);
 
   if(!o)return;
@@ -3174,71 +2480,48 @@ async function showOrder(id){
       <p>รหัสรายการ: ${esc(o.id)}</p>
 
       ${S.page==='admin'?`
-
-        <p>
-          รหัสอ้างอิง: ${esc(o.providerId||'-')}
-        </p>
-
+        <p>รหัสอ้างอิง: ${esc(o.providerId||'-')}</p>
       `:''}
 
       <p>บริการ: ${esc(o.serviceName)}</p>
-
       <p>ลิงก์: ${esc(o.link)}</p>
-
       <p>จำนวน: ${num(o.quantity)}</p>
-
       <p>ราคา: ${baht(o.amount)}</p>
-
       <p>ยอดเริ่มต้น: ${esc(o.startCount??'-')}</p>
-
       <p>จำนวนคงเหลือ: ${esc(o.remains??'-')}</p>
-
       <p>สถานะ: ${badge(o.status)}</p>
-
       <p>เคลม: ${badge(o.refillStatus||'-')}</p>
 
     </div>`,
 
     '',true
-
   );
 }
 
 /* ==================== REFILL ==================== */
 
 async function refill(id){
+
   const o=findOrder(id);
 
   if(!o)return;
 
   const ok=await task(async()=>{
-
     await loadServices();
-
     return !S.serviceError;
   });
 
-  if(!ok){
-    return toast(
-      'ระบบบริการไม่พร้อมใช้งาน',true
-    );
-  }
+  if(!ok)return toast('ระบบบริการไม่พร้อมใช้งาน',true);
 
-  const s=S.services.find(
-    x=>x.id===o.service
-  );
+  const s=S.services.find(x=>x.id===o.service);
 
   if(!s||!s.supported){
     return toast('กรุณาติดต่อแอดมิน',true);
   }
 
-  const max=Math.min(
-    s.max,o.quantity
-  );
+  const max=Math.min(s.max,o.quantity);
 
-  if(max<s.min){
-    return toast('จำนวนไม่ถึงขั้นต่ำ',true);
-  }
+  if(max<s.min)return toast('จำนวนไม่ถึงขั้นต่ำ',true);
 
   const p=popup(
 
@@ -3248,28 +2531,21 @@ async function refill(id){
       'ระบบจะสร้างคำสั่งซื้อใหม่และหักเครดิตตามราคาปัจจุบัน ไม่ใช่การเคลมฟรี'
     )}
 
-    <label class="label">
-      จำนวนที่ต้องการเติม
-    </label>
+    <label class="label">จำนวนที่ต้องการเติม</label>
 
     <input class="field"
-           name="quantity"
-           id="refillQty"
-           type="number"
-           min="${s.min}"
-           max="${max}"
-           step="1"
-           value="${s.min}"
-           required>
+      name="quantity"
+      id="refillQty"
+      type="number"
+      min="${s.min}"
+      max="${max}"
+      step="1"
+      value="${s.min}"
+      required>
 
     <div class="pricebox mt-4">
-
       <p class="muted">ค่าเติมยอด</p>
-
-      <strong id="refillTotal">
-        ${baht(charge(s,s.min))}
-      </strong>
-
+      <strong id="refillTotal">${baht(charge(s,s.min))}</strong>
     </div>`,
 
     'ยืนยันและหักเครดิต'
@@ -3277,10 +2553,7 @@ async function refill(id){
   );
 
   $('refillQty').oninput=e=>{
-
-    $('refillTotal').textContent=baht(
-      charge(s,e.target.value)
-    );
+    $('refillTotal').textContent=baht(charge(s,e.target.value));
   };
 
   const d=await p;
@@ -3303,22 +2576,19 @@ async function refill(id){
     clearReq('refill');
 
     await refresh();
-
     renderApp();
 
     toast(
-
       r.status==='Rejected'
         ?'รายการไม่สำเร็จ ไม่หักเครดิต'
         :r.status==='Review'
-          ?'รอตรวจสอบ กรุณาอย่าสั่งซ้ำ'
-          :'ส่งคำขอแล้ว'
-
+        ?'รอตรวจสอบ กรุณาอย่าสั่งซ้ำ'
+        :'ส่งคำขอแล้ว'
     );
   });
 }
 
-/* ==================== TOPUP PAGE ==================== */
+/* ==================== TOPUP ==================== */
 
 function topupPage(){
 
@@ -3326,10 +2596,7 @@ function topupPage(){
 
   $('content').innerHTML=`
 
-    ${heading(
-      'เติมเงินเข้าระบบ',
-      'โอนเงินและแนบหลักฐานการชำระเงิน'
-    )}
+    ${heading('เติมเงินเข้าระบบ','โอนเงินและแนบหลักฐานการชำระเงิน')}
 
     <div class="columns">
 
@@ -3340,37 +2607,25 @@ function topupPage(){
           <div class="flex items-center gap-3 mb-4">
 
             <div class="iconbox"
-                 style="background:#e2f7e9;color:#3b9d6e">
-
+              style="background:#e2f7e9;color:#3b9d6e">
               ${ico('landmark')}
-
             </div>
 
             <div>
-
               <h3>${esc(c.bank)}</h3>
-
-              <p class="small muted">
-                บัญชีรับชำระเงิน
-              </p>
-
+              <p class="small muted">บัญชีรับชำระเงิน</p>
             </div>
 
           </div>
 
           <p class="muted small">เลขบัญชี</p>
 
-          <p class="text-3xl font-medium my-3">
-            ${esc(c.account)}
-          </p>
+          <p class="text-3xl font-medium my-3">${esc(c.account)}</p>
 
           <p>${esc(c.accountName)}</p>
 
-          <button class="btn white w-full mt-4"
-                  data-act="copy-account">
-
+          <button class="btn white w-full mt-4" data-act="copy-account">
             ${ico('copy')} คัดลอกเลขบัญชี
-
           </button>
 
         </div>
@@ -3378,8 +2633,7 @@ function topupPage(){
         <form id="topupForm">
 
           ${field(
-            'จำนวนเงินที่โอน (บาท)',
-            'amount','','number',
+            'จำนวนเงินที่โอน (บาท)','amount','','number',
             `required step=".01" min="${c.minTopup}" max="${c.maxTopup}"`
           )}
 
@@ -3393,43 +2647,31 @@ function topupPage(){
 
               ${ico('cloud-upload')}
 
-              <p class="mb-3">
-                เลือกรูปหลักฐานการโอนเงิน
-              </p>
+              <p class="mb-3">เลือกรูปหลักฐานการโอนเงิน</p>
 
-              <input type="file"
-                     id="slip"
-                     class="max-w-full"
-                     accept="image/jpeg,image/png"
-                     required>
+              <input type="file" id="slip"
+                class="max-w-full"
+                accept="image/jpeg,image/png"
+                required>
 
-              <p class="small muted mt-3">
-                JPG / PNG ไม่เกิน 2 MB
-              </p>
+              <p class="small muted mt-3">JPG / PNG ไม่เกิน 2 MB</p>
 
-              <img id="preview"
-                   class="hidden"
-                   alt="ตัวอย่างสลิป">
+              <img id="preview" class="hidden" alt="ตัวอย่างสลิป">
 
             </div>
 
           </div>
 
           ${notice(
-
             c.trustMode
               ?'ระบบอาจให้เครดิตก่อนตามวงเงินเชื่อใจ แต่แอดมินต้องตรวจสอบสลิปทุกครั้ง'
               :'เครดิตจะเข้าหลังแอดมินตรวจสอบสลิป',
-
             'shield-alert',true
-
           )}
 
           <label class="flex gap-3 my-5">
 
-            <input type="checkbox"
-                   required
-                   class="accent-pink-400">
+            <input type="checkbox" required class="accent-pink-400">
 
             <span class="small">
               ฉันยืนยันว่าเป็นสลิปการโอนเงินจริง
@@ -3437,8 +2679,7 @@ function topupPage(){
 
           </label>
 
-          <button type="submit"
-                  class="btn primary w-full">
+          <button type="submit" class="btn primary w-full">
 
             ${ico('circle-check')} ส่งหลักฐานการเติมเงิน
 
@@ -3450,9 +2691,7 @@ function topupPage(){
 
       <section class="card">
 
-        <h2 class="text-lg mb-5">
-          ประวัติการเติมเงิน
-        </h2>
+        <h2 class="text-lg mb-5">ประวัติการเติมเงิน</h2>
 
         ${S.data.topups.length?
 
@@ -3462,23 +2701,19 @@ function topupPage(){
 
               <div class="flex justify-between items-center gap-2">
 
-                <strong class="text-xl">
-                  ${baht(t.amount)}
-                </strong>
+                <strong class="text-xl">${baht(t.amount)}</strong>
 
                 ${badge(t.status)}
 
               </div>
 
-              <p class="small muted mt-2">
-                ${date(t.created)}
-              </p>
+              <p class="small muted mt-2">${date(t.created)}</p>
 
             </div>
 
           `).join('')
 
-        :empty('ยังไม่มีประวัติการเติมเงิน')}
+          :empty('ยังไม่มีประวัติการเติมเงิน')}
 
       </section>
 
@@ -3492,22 +2727,16 @@ function topupPage(){
 
     if(!f)return;
 
-    if(
-      f.size>2097152||
-      !['image/png','image/jpeg'].includes(f.type)
-    ){
+    if(f.size>2097152||!['image/png','image/jpeg'].includes(f.type)){
 
       e.target.value='';
 
-      return toast(
-        'ใช้ไฟล์ JPG / PNG ไม่เกิน 2 MB',true
-      );
+      return toast('ใช้ไฟล์ JPG / PNG ไม่เกิน 2 MB',true);
     }
 
     const r=new FileReader();
 
     r.onload=()=>{
-
       const p=$('preview');
 
       if(p){
@@ -3523,30 +2752,26 @@ function topupPage(){
 }
 
 function base64(file){
+
   return new Promise((res,rej)=>{
 
     const r=new FileReader();
 
-    r.onload=()=>res(
-      String(r.result).split(',')[1]
-    );
+    r.onload=()=>res(String(r.result).split(',')[1]);
 
-    r.onerror=()=>rej(
-      new Error('อ่านไฟล์ไม่สำเร็จ')
-    );
+    r.onerror=()=>rej(new Error('อ่านไฟล์ไม่สำเร็จ'));
 
     r.readAsDataURL(file);
   });
 }
 
 async function submitTopup(e){
+
   e.preventDefault();
 
   const file=$('slip').files[0];
 
-  const d=Object.fromEntries(
-    new FormData(e.target)
-  );
+  const d=Object.fromEntries(new FormData(e.target));
 
   if(!file||file.size>2097152){
     return toast('กรุณาแนบสลิป',true);
@@ -3575,20 +2800,17 @@ async function submitTopup(e){
     clearReq('topup');
 
     await refresh();
-
     renderApp();
 
     toast(
-
       r.status==='trusted'
         ?'เติมเครดิตแล้ว แอดมินจะตรวจสลิปอีกครั้ง'
         :'ส่งสลิปสำเร็จ รอแอดมินตรวจสอบ'
-
     );
   });
 }
 
-/* ==================== SUPPORT SYSTEM ==================== */
+/* ==================== SUPPORT ==================== */
 
 function ticketCard(t,admin=false){
 
@@ -3604,16 +2826,10 @@ function ticketCard(t,admin=false){
 
       </div>
 
-      <p class="small muted mt-2">
-        ${date(t.created)}
-      </p>
+      <p class="small muted mt-2">${date(t.created)}</p>
 
       ${t.orderId?`
-
-        <p class="small muted wrap">
-          ออเดอร์: ${esc(t.orderId)}
-        </p>
-
+        <p class="small muted wrap">ออเดอร์: ${esc(t.orderId)}</p>
       `:''}
 
       ${t.messages.map(m=>`
@@ -3621,11 +2837,7 @@ function ticketCard(t,admin=false){
         <div class="message ${m.from==='admin'?'admin':''}">
 
           <p class="small font-medium mb-2">
-
-            ${m.from==='admin'?'แอดมิน':'ลูกค้า'}
-
-            · ${date(m.time)}
-
+            ${m.from==='admin'?'แอดมิน':'ลูกค้า'} · ${date(m.time)}
           </p>
 
           ${esc(m.text)}
@@ -3640,13 +2852,9 @@ function ticketCard(t,admin=false){
 
           ${button('ตอบกลับ','reply',t.id)}
 
-          ${admin
-            ?button('ปิดรายการ','close-ticket',t.id,'white')
-            :''}
+          ${admin?button('ปิดรายการ','close-ticket',t.id,'white'):''}
 
-          ${admin&&t.orderId
-            ?button('ส่งเคลม','native-refill',t.orderId)
-            :''}
+          ${admin&&t.orderId?button('ส่งเคลม','native-refill',t.orderId):''}
 
         </div>
 
@@ -3668,9 +2876,7 @@ function supportPage(){
 
       <section class="card">
 
-        <h2 class="text-lg mb-5">
-          ส่งข้อความใหม่
-        </h2>
+        <h2 class="text-lg mb-5">ส่งข้อความใหม่</h2>
 
         <form id="ticketForm">
 
@@ -3686,11 +2892,7 @@ function supportPage(){
                 'ขอเคลมสินค้า',
                 'แจ้งปัญหาการเติมเงิน',
                 'แจ้งปัญหาบัญชี'
-              ].map(x=>`
-
-                <option>${x}</option>
-
-              `).join('')}
+              ].map(x=>`<option>${x}</option>`).join('')}
 
             </select>
 
@@ -3700,18 +2902,14 @@ function supportPage(){
 
             <label class="label">ข้อความ</label>
 
-            <textarea class="field"
-                      name="message"
-                      maxlength="1000"
-                      required
-                      placeholder="แจ้งรายละเอียดให้แอดมินทราบ"></textarea>
+            <textarea class="field" name="message"
+              maxlength="1000" required
+              placeholder="แจ้งรายละเอียดให้แอดมินทราบ"></textarea>
 
           </div>
 
           <button class="btn primary w-full">
-
             ${ico('send')} ส่งข้อความ
-
           </button>
 
         </form>
@@ -3720,16 +2918,10 @@ function supportPage(){
 
       <section class="card">
 
-        <h2 class="text-lg mb-5">
-          ข้อความของคุณ
-        </h2>
+        <h2 class="text-lg mb-5">ข้อความของคุณ</h2>
 
         ${S.data.tickets.length
-
-          ?S.data.tickets.map(
-            t=>ticketCard(t)
-          ).join('')
-
+          ?S.data.tickets.map(t=>ticketCard(t)).join('')
           :empty('ยังไม่มีข้อความ')}
 
       </section>
@@ -3742,11 +2934,7 @@ function supportPage(){
 
     mutation(
       'ticket',
-
-      Object.fromEntries(
-        new FormData(e.target)
-      ),
-
+      Object.fromEntries(new FormData(e.target)),
       'ส่งข้อความแล้ว'
     );
   };
@@ -3760,17 +2948,11 @@ async function claim(id){
 
     `<label class="label">รายละเอียดปัญหา</label>
 
-    <textarea class="field"
-              name="message"
-              required
-              maxlength="1000"
-              placeholder="อธิบายยอดที่ลดลงหรือปัญหาที่พบ"></textarea>
+    <textarea class="field" name="message" required maxlength="1000"
+      placeholder="อธิบายยอดที่ลดลงหรือปัญหาที่พบ"></textarea>
 
     <p class="small muted mt-3">
-
-      แอดมินจะตรวจสอบและแจ้งผล
-      ในเมนูติดต่อแอดมิน
-
+      แอดมินจะตรวจสอบและแจ้งผลในเมนูติดต่อแอดมิน
     </p>`,
 
     'ส่งคำขอ'
@@ -3800,12 +2982,12 @@ async function claim(id){
 /* ==================== ADMIN PANEL ==================== */
 
 function adminPage(){
+
   const a=S.admin;
 
   if(!a||S.user.role!=='admin'){
 
-    $('content').innerHTML=
-      empty('ไม่มีสิทธิ์เข้าถึง');
+    $('content').innerHTML=empty('ไม่มีสิทธิ์เข้าถึง');
 
     return;
   }
@@ -3814,16 +2996,14 @@ function adminPage(){
     t=>['pending','trusted'].includes(t.status)
   );
 
-  const waiting=a.tickets.filter(
-    t=>t.status==='waiting_admin'
-  );
+  const waiting=a.tickets.filter(t=>t.status==='waiting_admin');
 
   const tabs=[
     ['topups','wallet','ตรวจสลิป'],
     ['orders','shopping-bag','ออเดอร์'],
     ['users','users','สมาชิกและยศ'],
     ['tickets','messages-square','ข้อความ'],
-    ['prices','tags','ราคา'],
+    ['prices','tags','จัดการบริการ'],
     ['settings','settings','ตั้งค่า'],
     ['health','activity','สถานะระบบ']
   ];
@@ -3837,40 +3017,21 @@ function adminPage(){
 
     <div class="stats">
 
-      ${stat(
-        'สมาชิกทั้งหมด',
-        num(a.users.length),
-        'users'
-      )}
+      ${stat('สมาชิกทั้งหมด',num(a.users.length),'users')}
 
-      ${stat(
-        'สลิปรอตรวจสอบ',
-        num(pending.length),
-        'receipt-text','#fff1df','#ca985a'
-      )}
+      ${stat('สลิปรอตรวจสอบ',num(pending.length),
+        'receipt-text','#fff1df','#ca985a')}
 
-      ${stat(
-        'ออเดอร์ทั้งหมด',
-        num(a.orders.length),
-        'shopping-bag','#f1e9fc','#a888cf'
-      )}
+      ${stat('ออเดอร์ทั้งหมด',num(a.orders.length),
+        'shopping-bag','#f1e9fc','#a888cf')}
 
-      ${stat(
-        'ข้อความรอตอบ',
-        num(waiting.length),
-        'messages-square','#e6f7ef','#5aa485'
-      )}
+      ${stat('ข้อความรอตอบ',num(waiting.length),
+        'messages-square','#e6f7ef','#5aa485')}
 
     </div>
 
     ${pending.length
-
-      ?notice(
-        'มีสลิป '+pending.length+
-        ' รายการที่ต้องตรวจสอบ',
-        'bell-ring',true
-      )
-
+      ?notice('มีสลิป '+pending.length+' รายการที่ต้องตรวจสอบ','bell-ring',true)
       :''}
 
     <div class="tabs mb-5">
@@ -3878,11 +3039,9 @@ function adminPage(){
       ${tabs.map(t=>`
 
         <button class="tab ${S.adminTab===t[0]?'active':''}"
-                data-act="admin-tab"
-                data-id="${t[0]}">
-
+          data-act="admin-tab"
+          data-id="${t[0]}">
           ${ico(t[1])}${t[2]}
-
         </button>
 
       `).join('')}
@@ -3894,11 +3053,7 @@ function adminPage(){
       <div class="flex justify-between items-center mb-5">
 
         <h2 class="text-lg">
-
-          ${tabs.find(
-            t=>t[0]===S.adminTab
-          )?.[2]||''}
-
+          ${tabs.find(t=>t[0]===S.adminTab)?.[2]||''}
         </h2>
 
         ${button('รีเฟรช','admin-refresh')}
@@ -3917,7 +3072,6 @@ function adminPage(){
     prices:adminPrices,
     settings:adminSettings,
     health:adminHealth
-
   }[S.adminTab]||adminTopups)();
 }
 
@@ -3927,111 +3081,75 @@ function adminTopups(){
 
   const a=S.admin;
 
-  $('adminContent').innerHTML=
+  $('adminContent').innerHTML=a.topups.length?table(
 
-    a.topups.length?table(
+    ['สมาชิก','จำนวนเงิน','หลักฐาน','สถานะ','จัดการ'],
 
-      [
-        'สมาชิก',
-        'จำนวนเงิน',
-        'หลักฐาน',
-        'สถานะ',
-        'จัดการ'
-      ],
+    a.topups.map(t=>`
 
-      a.topups.map(t=>`
+      <tr>
 
-        <tr>
+        <td>
 
-          <td>
+          ${esc(a.users.find(u=>u.id===t.owner)?.name||t.owner)}
 
-            ${esc(
-              a.users.find(
-                u=>u.id===t.owner
-              )?.name||t.owner
-            )}
+          <p class="small muted">${date(t.created)}</p>
 
-            <p class="small muted">
-              ${date(t.created)}
-            </p>
+        </td>
 
-          </td>
+        <td>${baht(t.amount)}</td>
 
-          <td>${baht(t.amount)}</td>
+        <td>${button('ดูสลิป','slip-view',t.id)}</td>
 
-          <td>
-            ${button('ดูสลิป','slip-view',t.id)}
-          </td>
+        <td>${badge(t.status)}</td>
 
-          <td>${badge(t.status)}</td>
+        <td>
 
-          <td>
+          ${['pending','trusted'].includes(t.status)?`
 
-            ${['pending','trusted'].includes(t.status)?`
+            <div class="flex gap-2">
 
-              <div class="flex gap-2">
+              ${button('อนุมัติ','approve',t.id)}
 
-                ${button('อนุมัติ','approve',t.id)}
+              ${button('ปฏิเสธ','reject',t.id,'danger')}
 
-                ${button(
-                  'ปฏิเสธ','reject',t.id,'danger'
-                )}
+            </div>
 
-              </div>
+          `:'ตรวจสอบแล้ว'}
 
-            `:'ตรวจสอบแล้ว'}
+        </td>
 
-          </td>
+      </tr>
 
-        </tr>
+    `)
 
-      `)
-
-    ):empty('ยังไม่มีรายการเติมเงิน');
+  ):empty('ยังไม่มีรายการเติมเงิน');
 }
-
-/* ==================== ADMIN ORDERS ==================== */
 
 function adminOrders(){
 
-  $('adminContent').innerHTML=
+  $('adminContent').innerHTML=S.admin.orders.length
 
-    S.admin.orders.length
+    ?orderTable(S.admin.orders,true,true)
 
-      ?orderTable(
-        S.admin.orders,true,true
-      )
-
-      :empty('ยังไม่มีออเดอร์');
+    :empty('ยังไม่มีออเดอร์');
 }
 
-/* ==================== ADMIN MEMBERS ==================== */
+/* ==================== ADMIN USERS ==================== */
 
 function adminUsers(){
 
   $('adminContent').innerHTML=table(
 
-    [
-      'ชื่อ / อีเมล',
-      'ยศ',
-      'เครดิต',
-      'ยอดใช้จ่าย',
-      'สถานะ',
-      'จัดการ'
-    ],
+    ['ชื่อ / อีเมล','ยศ','เครดิต','ยอดใช้จ่าย','สถานะ','จัดการ'],
 
     S.admin.users.map(u=>`
 
       <tr>
 
         <td>
-
           <strong>${esc(u.name)}</strong>
-
-          <p class="small muted">
-            ${esc(u.email)}
-          </p>
-
+          <p class="small muted">${esc(u.email)}</p>
         </td>
 
         <td>${roleName(u.role)}</td>
@@ -4048,34 +3166,22 @@ function adminUsers(){
 
             ${button('ปรับเครดิต','adjust',u.id)}
 
-            ${u.id!==S.user.id&&
-              u.status==='active'
+            ${u.id!==S.user.id&&u.status==='active'
 
               ?button(
-                u.role==='admin'
-                  ?'ถอดยศแอดมิน'
-                  :'แต่งตั้งแอดมิน',
-
+                u.role==='admin'?'ถอดยศแอดมิน':'แต่งตั้งแอดมิน',
                 'change-role',
                 u.id,
-
-                u.role==='admin'
-                  ?'danger'
-                  :'secondary'
+                u.role==='admin'?'danger':'secondary'
               )
 
               :''}
 
-            ${u.id!==S.user.id&&
-              u.role!=='admin'
+            ${u.id!==S.user.id&&u.role!=='admin'
 
               ?button(
-                u.status==='active'
-                  ?'ระงับ'
-                  :'ปลดระงับ',
-
-                'toggle-user',
-                u.id,'white'
+                u.status==='active'?'ระงับ':'ปลดระงับ',
+                'toggle-user',u.id,'white'
               )
 
               :''}
@@ -4093,99 +3199,775 @@ function adminUsers(){
 
 function adminTickets(){
 
-  $('adminContent').innerHTML=
+  $('adminContent').innerHTML=S.admin.tickets.length
 
-    S.admin.tickets.length
+    ?S.admin.tickets.map(t=>ticketCard(t,true)).join('')
 
-      ?S.admin.tickets.map(
-        t=>ticketCard(t,true)
-      ).join('')
-
-      :empty('ยังไม่มีข้อความ');
+    :empty('ยังไม่มีข้อความ');
 }
 
-/* ==================== ADMIN PRICES ==================== */
+/* ===================================================
+   PONYOSHOP V4.2
+   SERVICE CATALOG MANAGEMENT
+   =================================================== */
 
-function adminPrices(){
+const PUBLISHED=(()=>{
+  try{
+    const x=JSON.parse(
+      document.getElementById('ponyo-public-catalog').textContent
+    );
+
+    return Array.isArray(x)?x:[];
+  }catch{
+    return [];
+  }
+})();
+
+const publishedMap=new Map(
+  PUBLISHED.map(x=>[String(x.id),x])
+);
+
+const CM={
+  rows:[],
+  query:'',
+  filter:'all',
+  page:1,
+  loaded:false,
+  draft:new Map(),
+  owner:''
+};
+
+/* ==================== LOCAL DRAFT ==================== */
+
+function draftKey(){
+  return 'ponyo_catalog_v42:'+S.user.id;
+}
+
+function resetCatalogEditor(){
+  CM.rows=[];
+  CM.query='';
+  CM.filter='all';
+  CM.page=1;
+  CM.loaded=false;
+  CM.draft=new Map();
+  CM.owner='';
+}
+
+function openDraft(){
+
+  if(S.user?.role!=='admin'){
+    throw new Error('ไม่มีสิทธิ์');
+  }
+
+  if(CM.owner===S.user.id)return;
+
+  resetCatalogEditor();
+
+  CM.owner=S.user.id;
+
+  let rows=PUBLISHED.map(x=>({
+    ...x,
+    visible:true
+  }));
+
+  try{
+    const v=JSON.parse(
+      localStorage.getItem(draftKey())||'null'
+    );
+
+    if(Array.isArray(v))rows=v;
+
+  }catch{}
+
+  CM.draft=new Map(
+    rows
+      .filter(x=>x&&x.id!=null)
+      .map(x=>[String(x.id),x])
+  );
+}
+
+function saveDraft(){
+
+  localStorage.setItem(
+    draftKey(),
+    JSON.stringify([...CM.draft.values()])
+  );
+}
+
+/* ==================== PUBLIC SERVICES ==================== */
+
+function publicServices(rows){
+
+  return rows
+    .filter(s=>publishedMap.has(String(s.id)))
+    .map(s=>{
+
+      const x=publishedMap.get(String(s.id));
+
+      return {
+        ...s,
+
+        name:x.name||s.name,
+
+        category:x.category||s.category,
+
+        description:typeof x.description==='string'
+          ?x.description
+          :s.description
+      };
+    });
+}
+
+function draftFor(s){
+
+  return CM.draft.get(String(s.id))||{
+
+    id:String(s.id),
+
+    visible:false,
+
+    name:s.name,
+
+    category:s.category,
+
+    description:s.description||'',
+
+    cost:'',
+
+    profit:S.admin?.settings?.markup??30
+  };
+}
+
+async function loadCatalogEditor(){
+
+  openDraft();
+
+  CM.rows=await api('services',{force:false});
+
+  CM.loaded=true;
+}
+
+/* ==================== CATALOG MANAGER ==================== */
+
+function catalogManager(){
+
+  openDraft();
+
+  const rows=CM.rows.filter(s=>{
+
+    const d=draftFor(s);
+
+    return (
+      CM.filter==='all'||
+      (CM.filter==='visible')===!!d.visible
+    )&&[
+      s.id,
+      s.name,
+      s.category,
+      d.name,
+      d.category
+    ].join(' ').toLowerCase().includes(CM.query.toLowerCase());
+
+  });
+
+  const pages=Math.max(1,Math.ceil(rows.length/20));
+
+  CM.page=Math.min(pages,Math.max(1,CM.page));
+
+  const count=[...CM.draft.values()]
+    .filter(x=>x.visible).length;
 
   $('adminContent').innerHTML=`
 
     ${notice(
-      'บวกกำไรจากต้นทุน '+
-      S.admin.settings.markup+
-      '% สามารถกำหนดราคาขายเฉพาะบริการได้'
+      'ราคาขายบันทึกในระบบทันที ส่วนสถานะแสดงผล ชื่อ หมวดหมู่ และรายละเอียดเป็นฉบับร่างในเครื่องนี้ จนกว่าจะส่งออกไฟล์และเผยแพร่ใหม่',
+      'info',true
     )}
 
-    <button class="btn secondary mb-5"
-            data-act="sync">
+    <div class="grid grid-cols-2 gap-3 mb-4">
 
-      ${ico('refresh-cw')} อัปเดตรายการบริการ
+      <div class="soft">
+
+        <p class="muted small">บริการที่เลือก (ฉบับร่าง)</p>
+
+        <strong class="text-xl">${num(count)}</strong>
+
+      </div>
+
+      <div class="soft">
+
+        <p class="muted small">รายการที่เผยแพร่ในไฟล์ปัจจุบัน</p>
+
+        <strong class="text-xl">${num(PUBLISHED.length)}</strong>
+
+      </div>
+
+    </div>
+
+    <div class="flex gap-2 flex-wrap mb-4">
+
+      <button class="btn secondary" data-act="catalog-load">
+        ${ico('refresh-cw')} โหลดรายการจากฐานข้อมูล
+      </button>
+
+      <button class="btn primary" data-act="catalog-export">
+        ${ico('download')} ส่งออก index.html
+      </button>
+
+      <button class="btn white" data-act="catalog-reset">
+        คืนฉบับร่างตามที่เผยแพร่
+      </button>
+
+    </div>
+
+    ${notice(
+      'ต้นทุนจริงไม่ถูกส่งมาจากระบบเดิม ต้องกรอกต้นทุนที่ทราบเอง หน่วยบาทต่อ 1,000 หน่วย กำไรใช้วิธีบวกจากต้นทุน ไม่ใช่อัตรากำไรต่อยอดขาย'
+    )}
+
+    ${CM.loaded?`
+
+      <form id="catalogSearch" class="formgrid mb-4">
+
+        <input class="field" name="query"
+          value="${esc(CM.query)}"
+          placeholder="ค้นหารหัส ชื่อ หรือหมวดหมู่">
+
+        <select class="field" name="filter">
+
+          <option value="all"
+            ${CM.filter==='all'?'selected':''}>
+            ทั้งหมด
+          </option>
+
+          <option value="visible"
+            ${CM.filter==='visible'?'selected':''}>
+            เลือกแสดง
+          </option>
+
+          <option value="hidden"
+            ${CM.filter==='hidden'?'selected':''}>
+            ซ่อน
+          </option>
+
+        </select>
+
+        <button class="btn secondary">
+          ค้นหา / กรอง
+        </button>
+
+      </form>
+
+      <div class="flex gap-2 flex-wrap mb-4">
+
+        ${button('เลือกแสดงหน้าที่ค้นพบ','catalog-all')}
+
+        ${button('ซ่อนหน้าที่ค้นพบ','catalog-none','','white')}
+
+      </div>
+
+      ${rows.length?table(
+
+        ['แสดง','รหัส / บริการ','ราคาขายปัจจุบัน','จัดการ'],
+
+        rows.slice((CM.page-1)*20,CM.page*20).map(s=>{
+
+          const d=draftFor(s);
+
+          return `
+
+            <tr>
+
+              <td>
+
+                <button type="button"
+                  class="tag ${d.visible?'green':''}"
+                  data-act="catalog-toggle"
+                  data-id="${esc(s.id)}"
+                  aria-pressed="${!!d.visible}">
+
+                  ${d.visible?'แสดง':'ซ่อน'}
+
+                </button>
+
+              </td>
+
+              <td style="min-width:220px;white-space:normal">
+
+                <strong>${esc(d.name||s.name)}</strong>
+
+                <p class="small muted">
+
+                  #${esc(s.id)} · ${esc(d.category||s.category)}
+
+                </p>
+
+                ${!s.supported
+                  ?'<p class="small muted">สอบถามแอดมินก่อนซื้อ</p>'
+                  :''}
+
+              </td>
+
+              <td>${thb(s.rate,4)}</td>
+
+              <td>${button('แก้ไข','catalog-edit',s.id)}</td>
+
+            </tr>`;
+        })
+
+      ):empty('ไม่พบบริการ')}
+
+      <div class="flex justify-between items-center mt-4">
+
+        <button class="btn white sm"
+          data-act="catalog-page"
+          data-id="${CM.page-1}"
+          ${CM.page<=1?'disabled':''}>
+
+          ก่อนหน้า
+
+        </button>
+
+        <span>${CM.page} / ${pages}</span>
+
+        <button class="btn white sm"
+          data-act="catalog-page"
+          data-id="${CM.page+1}"
+          ${CM.page>=pages?'disabled':''}>
+
+          ถัดไป
+
+        </button>
+
+      </div>
+
+    `:empty('กดโหลดรายการจากฐานข้อมูลเพื่อเลือกบริการ')}`;
+
+  if($('catalogSearch')){
+
+    $('catalogSearch').onsubmit=e=>{
+
+      e.preventDefault();
+
+      const f=new FormData(e.target);
+
+      CM.query=String(f.get('query')||'');
+      CM.filter=String(f.get('filter')||'all');
+      CM.page=1;
+
+      catalogManager();
+      icons();
+    };
+  }
+}
+
+function catalogFilteredPage(){
+
+  return CM.rows.filter(s=>{
+
+    const d=draftFor(s);
+
+    return (
+      CM.filter==='all'||
+      (CM.filter==='visible')===!!d.visible
+    )&&[
+      s.id,
+      s.name,
+      s.category,
+      d.name,
+      d.category
+    ].join(' ').toLowerCase().includes(CM.query.toLowerCase());
+
+  }).slice((CM.page-1)*20,CM.page*20);
+}
+
+function repaintCatalog(){
+
+  catalogManager();
+
+  icons();
+}
+
+/* ==================== EDIT SERVICE ==================== */
+
+async function editCatalog(id){
+
+  const s=CM.rows.find(
+    x=>String(x.id)===String(id)
+  );
+
+  if(!s)return;
+
+  const d=draftFor(s);
+
+  const promise=popup(
+
+    'แก้ไขบริการ #'+s.id,
+
+    `<label class="flex gap-2 mb-4">
+
+      <input type="checkbox"
+        name="visible"
+        ${d.visible?'checked':''}>
+
+      แสดงบนหน้าร้านหลังเผยแพร่
+
+    </label>
+
+    ${field(
+      'ชื่อบริการ',
+      'name',
+      d.name||s.name,
+      'text',
+      'required maxlength="500"'
+    )}
+
+    ${field(
+      'หมวดหมู่',
+      'category',
+      d.category||s.category,
+      'text',
+      'required maxlength="300"'
+    )}
+
+    <label class="label">รายละเอียด</label>
+
+    <textarea class="field mb-4"
+      name="description"
+      maxlength="3000">${esc(d.description??s.description??'')}</textarea>
+
+    <p class="small muted mb-4">
+
+      จำนวนขั้นต่ำ ${num(s.min)} / สูงสุด ${num(s.max)} ตามระบบเดิม
+
+    </p>
+
+    ${notice(
+      'ต้นทุนและเปอร์เซ็นต์ที่กรอกเก็บเป็นร่างในเครื่องเท่านั้น ราคาขายที่ยืนยันจะบันทึกในฐานข้อมูลจริง'
+    )}
+
+    ${field(
+      'ต้นทุนที่กำหนดเอง (บาท / 1,000)',
+      'cost',
+      d.cost??'',
+      'number',
+      'min="0.0001" step="any" id="cmCost"'
+    )}
+
+    ${field(
+      'กำไรบวกจากต้นทุน (%)',
+      'profit',
+      d.profit??30,
+      'number',
+      'min="0" max="10000" step="any" id="cmProfit"'
+    )}
+
+    <button type="button"
+      id="cmCalc"
+      class="btn secondary w-full mb-4">
+
+      คำนวณราคาจากต้นทุน
 
     </button>
 
-    <form id="priceForm">
+    ${field(
+      'ราคาขายจริง (บาท / 1,000)',
+      'rate',
+      s.rate>0?s.rate:'',
+      'number',
+      'min="0.0001" max="100000000" step="0.0001" id="cmRate"'
+    )}
 
-      ${field(
-        'รหัสบริการ',
-        'service','','text','required'
-      )}
+    <div id="cmResult" class="small muted mb-4"></div>
 
-      ${field(
-        'ราคาขายต่อ 1,000 หน่วย (บาท)',
-        'rate','','number',
-        'step=".0001" min=".0001" placeholder="เว้นว่างเพื่อใช้ราคาอัตโนมัติ"'
-      )}
+    <div class="group">
 
-      <button class="btn primary">
+      <label class="label">การบันทึกราคา</label>
 
-        ${ico('save')} บันทึกราคา
+      <select class="field" name="priceMode">
 
-      </button>
+        <option value="keep">
+          ไม่เปลี่ยนราคาขาย
+        </option>
 
-    </form>
+        <option value="set">
+          บันทึกราคาขายที่ระบุลงระบบ
+        </option>
 
-    <h3 class="mt-7 mb-3">
-      ราคาที่กำหนดเอง
-    </h3>
+        <option value="auto">
+          คืนราคาขายอัตโนมัติของระบบเดิม
+        </option>
 
-    ${S.admin.prices.length?
+      </select>
 
-      S.admin.prices.map(p=>`
+    </div>`,
 
-        <div class="soft mb-2 flex justify-between">
+    'บันทึก'
 
-          <span>รหัส #${esc(p.id)}</span>
+  );
 
-          <strong>
+  const form=$('modalForm');
 
-            ${p.rate==null
-              ?'ราคาอัตโนมัติ'
-              :thb(p.rate,4)}
+  function showCalc(){
 
-          </strong>
+    const c=Number($('cmCost').value);
 
-        </div>
+    const r=Number($('cmRate').value);
 
-      `).join('')
+    $('cmResult').textContent=c>0&&r>0
 
-    :empty('ยังไม่มีราคาที่กำหนดเอง')}`;
+      ?'กำไรต่อ 1,000 หน่วย: '+thb(r-c,4)+
+        ' ('+((r-c)/c*100).toFixed(2)+'% ของต้นทุน)'
 
-  $('priceForm').onsubmit=e=>{
+      :'';
+  }
 
-    e.preventDefault();
+  $('cmCalc').onclick=()=>{
 
-    S.loaded=0;
+    const c=Number($('cmCost').value);
 
-    mutation(
-      'adminPrice',
+    const p=Number($('cmProfit').value);
 
-      Object.fromEntries(
-        new FormData(e.target)
-      ),
+    if(!(
+      c>0&&
+      p>=0&&
+      p<=10000&&
+      Number.isFinite(c)&&
+      Number.isFinite(p)
+    )){
 
-      'บันทึกราคาแล้ว'
-    );
+      return toast('กรอกต้นทุนและกำไรให้ถูกต้อง',true);
+    }
+
+    const r=Math.ceil(
+      c*(1+p/100)*10000
+    )/10000;
+
+    if(r>100000000){
+
+      return toast('ราคาเกินช่วงที่กำหนด',true);
+    }
+
+    $('cmRate').value=r.toFixed(4);
+
+    form.elements.priceMode.value='set';
+
+    showCalc();
   };
+
+  $('cmCost').oninput=showCalc;
+
+  $('cmRate').oninput=()=>{
+
+    form.elements.priceMode.value='set';
+
+    showCalc();
+  };
+
+  showCalc();
+
+  const v=await promise;
+
+  if(!v)return;
+
+  const rate=Number(v.rate);
+
+  if(
+    v.priceMode==='set'&&
+    !(Number.isFinite(rate)&&rate>0&&rate<=100000000)
+  ){
+
+    return toast('ราคาขายไม่ถูกต้อง',true);
+  }
+
+  if(
+    v.priceMode==='set'&&
+    Number(v.cost)>rate&&
+    !await confirmBox(
+      'ยืนยันราคาขายต่ำกว่าต้นทุน',
+      'ราคาขายที่ระบุต่ำกว่าต้นทุนที่กรอก ยืนยันหรือไม่?'
+    )
+  )return;
+
+  await task(async()=>{
+
+    if(v.priceMode!=='keep'){
+
+      await api('adminPrice',{
+
+        service:String(s.id),
+
+        rate:v.priceMode==='auto'?'':rate
+
+      });
+
+      S.loaded=0;
+
+      await refreshAdmin();
+
+      CM.loaded=false;
+
+      await loadCatalogEditor();
+    }
+
+    CM.draft.set(String(s.id),{
+
+      id:String(s.id),
+
+      visible:v.visible==='on',
+
+      name:v.name.trim(),
+
+      category:v.category.trim(),
+
+      description:v.description,
+
+      cost:v.cost,
+
+      profit:v.profit
+
+    });
+
+    saveDraft();
+
+    repaintCatalog();
+
+    toast(
+
+      v.priceMode==='keep'
+
+        ?'บันทึกฉบับร่างในเครื่องแล้ว'
+
+        :'บันทึกราคาขายและฉบับร่างแล้ว'
+
+    );
+
+  });
+}
+
+/* ==================== EXPORT PUBLIC CATALOG ==================== */
+
+function publishedDraft(){
+
+  return [...CM.draft.values()]
+
+    .filter(x=>x.visible)
+
+    .map(x=>({
+
+      id:String(x.id),
+
+      name:String(x.name||''),
+
+      category:String(x.category||''),
+
+      description:String(x.description||'')
+
+    }));
+}
+
+function embedCatalog(source,rows){
+
+  const start='<!-- PONYO_CATALOG_START -->';
+
+  const end='<!-- PONYO_CATALOG_END -->';
+
+  const a=source.indexOf(start);
+
+  const b=source.indexOf(end);
+
+  if(a<0||b<a){
+
+    throw new Error('ไม่พบตำแหน่งรายการบริการในไฟล์');
+  }
+
+  const json=JSON.stringify(rows)
+
+    .replace(/</g,'\\u003c')
+
+    .replace(/>/g,'\\u003e')
+
+    .replace(/&/g,'\\u0026');
+
+  return source.slice(0,a)+
+
+    start+
+
+    '\n<scr'+'ipt id="ponyo-public-catalog" type="application/json">'+
+
+    json+
+
+    '</scr'+'ipt>\n'+
+
+    source.slice(b);
+}
+
+async function exportCatalog(){
+
+  const rows=publishedDraft();
+
+  if(!await confirmBox(
+
+    'ส่งออกหน้าร้าน',
+
+    'ไฟล์ใหม่จะแสดง '+rows.length+
+
+    ' บริการ เมื่อนำขึ้น GitHub แทนไฟล์เดิม'+
+
+    (!rows.length?' (หน้าร้านจะไม่มีบริการ)':'')
+
+  ))return;
+
+  await task(async()=>{
+
+    const r=await fetch(
+
+      location.href.split('#')[0],
+
+      {
+        cache:'no-store',
+        credentials:'same-origin'
+      }
+
+    );
+
+    if(!r.ok){
+
+      throw new Error('อ่านไฟล์หน้าเว็บไม่ได้');
+    }
+
+    const source=await r.text();
+
+    const out=embedCatalog(source,rows);
+
+    const url=URL.createObjectURL(
+
+      new Blob([out],{type:'text/html;charset=utf-8'})
+
+    );
+
+    const a=document.createElement('a');
+
+    a.href=url;
+
+    a.download='index.html';
+
+    document.body.appendChild(a);
+
+    a.click();
+
+    a.remove();
+
+    setTimeout(()=>URL.revokeObjectURL(url),30000);
+
+    toast('ส่งออกแล้ว นำไฟล์ขึ้น GitHub เพื่อเผยแพร่');
+
+  });
+}
+
+function adminPrices(){
+
+  catalogManager();
+
 }
 
 /* ==================== ADMIN SETTINGS ==================== */
@@ -4198,79 +3980,60 @@ function adminSettings(){
 
     <form id="settingsForm">
 
-      <h3 class="text-lg mb-5">
-        ข้อมูลเว็บไซต์
-      </h3>
+      <h3 class="text-lg mb-5">ข้อมูลเว็บไซต์</h3>
 
       ${field('ชื่อเว็บไซต์','name',c.name)}
 
       ${field('โลโก้','logo',c.logo,'url')}
 
-      ${field(
-        'พื้นหลัง','background',c.background,'url'
-      )}
+      ${field('พื้นหลัง','background',c.background,'url')}
 
-      ${field(
-        'ประกาศ','announcement',c.announcement
-      )}
+      ${field('ประกาศ','announcement',c.announcement)}
 
-      <h3 class="text-lg mt-7 mb-5">
-        การเงิน (บาทไทย)
-      </h3>
+      <h3 class="text-lg mt-7 mb-5">การเงิน (บาทไทย)</h3>
 
       ${field('ธนาคาร','bank',c.bank)}
 
       ${field('เลขบัญชี','account',c.account)}
 
-      ${field(
-        'ชื่อเจ้าของบัญชี','accountName',c.accountName
-      )}
+      ${field('ชื่อเจ้าของบัญชี','accountName',c.accountName)}
 
       <div class="formgrid">
 
         ${field(
-          'กำไรจากต้นทุน (%)',
-          'markup',c.markup,'number',
+          'กำไรจากต้นทุน (%)','markup',c.markup,'number',
           'step="any" min="0"'
         )}
 
         ${field(
-          'เติมเงินขั้นต่ำ',
-          'minTopup',c.minTopup,'number',
+          'เติมเงินขั้นต่ำ','minTopup',c.minTopup,'number',
           'step="any" min="1"'
         )}
 
         ${field(
-          'เติมเงินสูงสุด',
-          'maxTopup',c.maxTopup,'number',
+          'เติมเงินสูงสุด','maxTopup',c.maxTopup,'number',
           'step="any" min="1"'
         )}
 
         ${field(
-          'วงเงินเชื่อใจต่อวัน',
-          'trustDailyLimit',
-          c.trustDailyLimit,'number',
-          'step="any" min="1"'
+          'วงเงินเชื่อใจต่อวัน','trustDailyLimit',
+          c.trustDailyLimit,'number','step="any" min="1"'
         )}
 
       </div>
 
       <label class="soft flex gap-3 mb-4">
 
-        <input type="checkbox"
-               name="trustMode"
-               ${c.trustMode?'checked':''}
-               class="accent-pink-400">
+        <input type="checkbox" name="trustMode"
+          ${c.trustMode?'checked':''}
+          class="accent-pink-400">
 
         <div>
 
-          <strong>
-            เปิดระบบเติมเงินแบบเชื่อใจ
-          </strong>
+          <strong>เปิดระบบเติมเงินแบบเชื่อใจ</strong>
 
           <p class="small muted mt-2">
-            เพิ่มเครดิตก่อนตรวจเงินจริง
-            มีความเสี่ยงจากสลิปปลอม
+            เพิ่มเครดิตก่อนตรวจเงินจริง มีความเสี่ยงจากสลิปปลอม
           </p>
 
         </div>
@@ -4279,16 +4042,13 @@ function adminSettings(){
 
       <label class="soft flex gap-3 mb-5">
 
-        <input type="checkbox"
-               name="maintenance"
-               ${c.maintenance?'checked':''}
-               class="accent-pink-400">
+        <input type="checkbox" name="maintenance"
+          ${c.maintenance?'checked':''}
+          class="accent-pink-400">
 
         <div>
 
-          <strong>
-            ปิดรับคำสั่งซื้อชั่วคราว
-          </strong>
+          <strong>ปิดรับคำสั่งซื้อชั่วคราว</strong>
 
           <p class="small muted mt-2">
             สมาชิกยังสามารถเข้าสู่ระบบได้
@@ -4310,17 +4070,14 @@ function adminSettings(){
 
     e.preventDefault();
 
-    const d=Object.fromEntries(
-      new FormData(e.target)
-    );
+    const d=Object.fromEntries(new FormData(e.target));
 
-    d.trustMode=
-      e.target.elements.trustMode.checked;
+    d.trustMode=e.target.elements.trustMode.checked;
 
-    d.maintenance=
-      e.target.elements.maintenance.checked;
+    d.maintenance=e.target.elements.maintenance.checked;
 
     if(
+
       d.trustMode&&!c.trustMode&&
 
       !await confirmBox(
@@ -4343,17 +4100,29 @@ function adminSettings(){
 /* ==================== SYSTEM HEALTH ==================== */
 
 const HEALTH_MESSAGES={
+
   OK:'ระบบพร้อมใช้งาน',
+
   CONFIG_MISSING:'ระบบยังไม่ได้ตั้งค่าฝั่งเซิร์ฟเวอร์',
+
   CREDENTIAL_REJECTED:'ข้อมูลยืนยันตัวตนไม่ผ่าน',
+
   NETWORK:'ไม่สามารถเชื่อมต่อระบบได้',
+
   INVALID_RESPONSE:'ผลตอบกลับผิดรูปแบบ',
+
   CURRENCY_CONFIG:'การตั้งค่าต้นทุนเป็นบาทยังไม่ครบ',
+
   EMPTY_CATALOG:'ไม่พบรายการบริการ',
+
   STORAGE:'บันทึกรายการไม่สำเร็จ',
+
   INSUFFICIENT_FUNDS:'เครดิตต้นทางไม่เพียงพอ',
+
   REQUEST_REJECTED:'ระบบปฏิเสธคำขอ',
+
   INVALID_BALANCE:'ตรวจสอบเครดิตไม่สำเร็จ'
+
 };
 
 function adminHealth(){
@@ -4364,17 +4133,11 @@ function adminHealth(){
 
     <div class="soft mb-5 flex items-center gap-3">
 
-      <div class="iconbox">
-
-        ${ico('activity')}
-
-      </div>
+      <div class="iconbox">${ico('activity')}</div>
 
       <div>
 
-        <h3 class="text-lg">
-          ตรวจสอบระบบบริการ
-        </h3>
+        <h3 class="text-lg">ตรวจสอบระบบบริการ</h3>
 
         <p class="small muted">
           ตรวจสอบสถานะและรายการที่พร้อมใช้งาน
@@ -4386,15 +4149,13 @@ function adminHealth(){
 
     <div class="flex gap-2 flex-wrap mb-5">
 
-      <button class="btn primary"
-              data-act="health-test">
+      <button class="btn primary" data-act="health-test">
 
         ${ico('activity')} ตรวจสอบระบบ
 
       </button>
 
-      <button class="btn secondary"
-              data-act="sync">
+      <button class="btn secondary" data-act="sync">
 
         ${ico('refresh-cw')} อัปเดตรายการ
 
@@ -4420,10 +4181,7 @@ function adminHealth(){
 
         <p class="leading-8">
 
-          ${esc(
-            HEALTH_MESSAGES[r.code]||
-            'ระบบไม่พร้อมชั่วคราว'
-          )}
+          ${esc(HEALTH_MESSAGES[r.code]||'ระบบไม่พร้อมชั่วคราว')}
 
         </p>
 
@@ -4441,32 +4199,20 @@ function adminHealth(){
 
         <div class="pricebox mt-4">
 
-          <p class="muted">
-            เครดิตระบบ (บาท)
-          </p>
+          <p class="muted">เครดิตระบบ (บาท)</p>
 
-          <strong>
-
-            ${r.balanceTHB==null
-              ?'-'
-              :thb(r.balanceTHB)}
-
-          </strong>
+          <strong>${r.balanceTHB==null?'-':thb(r.balanceTHB)}</strong>
 
         </div>
 
       </div>
 
-    `:notice(
-      'กดตรวจสอบระบบเพื่อดูสถานะปัจจุบัน'
-    )}`;
+    `:notice('กดตรวจสอบระบบเพื่อดูสถานะปัจจุบัน')}`;
 }
 
-/* ==================== ACTION HELPERS ==================== */
+/* ==================== ADMIN ACTIONS ==================== */
 
-async function mutation(
-  action,data,message
-){
+async function mutation(action,data,message){
 
   await task(async()=>{
 
@@ -4474,10 +4220,8 @@ async function mutation(
 
     await refresh();
 
-    if(
-      S.page==='admin'&&
-      S.user.role==='admin'
-    ){
+    if(S.page==='admin'&&S.user.role==='admin'){
+
       await refreshAdmin();
     }
 
@@ -4486,6 +4230,7 @@ async function mutation(
     toast(message);
 
     refreshNotes().catch(()=>{});
+
   });
 }
 
@@ -4510,17 +4255,13 @@ async function adjust(id){
     </div>
 
     ${field(
-      'จำนวนเงิน (บาท)',
-      'amount','','number',
+      'จำนวนเงิน (บาท)','amount','','number',
       'required min=".01" step=".01"'
     )}
 
     <label class="label">เหตุผล</label>
 
-    <textarea class="field"
-              name="reason"
-              required
-              maxlength="200"></textarea>`
+    <textarea class="field" name="reason" required maxlength="200"></textarea>`
 
   );
 
@@ -4528,14 +4269,14 @@ async function adjust(id){
 
   await task(async()=>{
 
-    const p={
-      ...d,
-      userId:id
-    };
+    const p={...d,userId:id};
 
     await api('adminAdjust',{
+
       ...p,
+
       requestId:reqId('adjust',p)
+
     });
 
     clearReq('adjust');
@@ -4547,6 +4288,7 @@ async function adjust(id){
     renderApp();
 
     toast('ปรับเครดิตเรียบร้อย');
+
   });
 }
 
@@ -4563,9 +4305,7 @@ async function resolveOrder(id){
 
     <div class="group">
 
-      <label class="label">
-        ผลการตรวจสอบ
-      </label>
+      <label class="label">ผลการตรวจสอบ</label>
 
       <select class="field" name="decision">
 
@@ -4581,19 +4321,13 @@ async function resolveOrder(id){
 
     </div>
 
-    ${field(
-      'รหัสอ้างอิงออเดอร์','providerId'
-    )}`
+    ${field('รหัสอ้างอิงออเดอร์','providerId')}`
 
   );
 
   if(d){
 
-    await mutation(
-      'adminResolve',
-      {...d,id},
-      'บันทึกผลแล้ว'
-    );
+    await mutation('adminResolve',{...d,id},'บันทึกผลแล้ว');
   }
 }
 
@@ -4603,10 +4337,7 @@ async function refund(id){
 
   if(!o)return;
 
-  const max=(
-    Number(o.amount)-
-    Number(o.refunded||0)
-  )/100;
+  const max=(Number(o.amount)-Number(o.refunded||0))/100;
 
   const d=await popup(
 
@@ -4618,10 +4349,8 @@ async function refund(id){
     )}
 
     ${field(
-      'จำนวนเงิน (บาท)',
-      'amount',
-      max.toFixed(2),
-      'number',
+      'จำนวนเงิน (บาท)','amount',
+      max.toFixed(2),'number',
       `required min=".01" max="${max}" step=".01"`
     )}`
 
@@ -4641,17 +4370,14 @@ async function refund(id){
 
 document.addEventListener('click',async e=>{
 
-  const b=e.target.closest(
-    '[data-act],[data-page]'
-  );
+  const b=e.target.closest('[data-act],[data-page]');
 
   if(!b||b.disabled||S.busy)return;
 
-  if(b.dataset.page){
-    return navigate(b.dataset.page);
-  }
+  if(b.dataset.page)return navigate(b.dataset.page);
 
   const a=b.dataset.act;
+
   const id=b.dataset.id;
 
   try{
@@ -4679,7 +4405,9 @@ document.addEventListener('click',async e=>{
       case 'toggle-password':
 
         $('password').type=
+
           $('password').type==='password'
+
             ?'text':'password';
 
         break;
@@ -4687,11 +4415,7 @@ document.addEventListener('click',async e=>{
       case 'menu':
 
         document.body.classList.toggle(
-
-          innerWidth<=850
-            ?'menu-open'
-            :'menu-collapsed'
-
+          innerWidth<=850?'menu-open':'menu-collapsed'
         );
 
         break;
@@ -4734,7 +4458,9 @@ document.addEventListener('click',async e=>{
       case 'platform':
 
         S.platform=id;
+
         S.category='';
+
         S.selected='';
 
         document.querySelectorAll('.platform')
@@ -4756,9 +4482,7 @@ document.addEventListener('click',async e=>{
           renderPage();
 
           toast(
-            S.serviceError||
-            'โหลดบริการเรียบร้อย',
-
+            S.serviceError||'โหลดบริการเรียบร้อย',
             !!S.serviceError
           );
 
@@ -4780,9 +4504,7 @@ document.addEventListener('click',async e=>{
 
         S.selected=id;
 
-        S.category=S.services.find(
-          s=>s.id===id
-        )?.category||'';
+        S.category=S.services.find(s=>s.id===id)?.category||'';
 
         await navigate('order');
 
@@ -4818,9 +4540,7 @@ document.addEventListener('click',async e=>{
 
       case 'copy-account':
 
-        await navigator.clipboard.writeText(
-          S.config.account
-        );
+        await navigator.clipboard.writeText(S.config.account);
 
         toast('คัดลอกเลขบัญชีแล้ว');
 
@@ -4856,6 +4576,7 @@ document.addEventListener('click',async e=>{
           await refreshNotes();
 
           return true;
+
         });
 
         if(ok){
@@ -4866,13 +4587,12 @@ document.addEventListener('click',async e=>{
 
             S.notes.length
 
-              ?S.notes.map(
-                n=>notice(n.text,'bell')
-              ).join('')
+              ?S.notes.map(n=>notice(n.text,'bell')).join('')
 
               :empty('ไม่มีการแจ้งเตือนใหม่'),
 
             '',true
+
           );
         }
 
@@ -4888,19 +4608,14 @@ document.addEventListener('click',async e=>{
           '<textarea class="field" name="message" required maxlength="1000"></textarea>',
 
           'ส่งข้อความ'
+
         );
 
         if(d){
 
           await mutation(
-
             'reply',
-
-            {
-              ticketId:id,
-              message:d.message
-            },
-
+            {ticketId:id,message:d.message},
             'ส่งข้อความแล้ว'
           );
         }
@@ -4912,9 +4627,146 @@ document.addEventListener('click',async e=>{
 
         S.adminTab=id;
 
-        renderPage();
+        if(id==='prices'&&S.user.role==='admin'){
+
+          await task(async()=>{
+
+            await loadCatalogEditor();
+
+            renderPage();
+
+          });
+
+        }else{
+
+          renderPage();
+
+        }
 
         break;
+
+      /* ==================== MANAGE SERVICES ==================== */
+
+      case 'catalog-load':
+
+        await task(async()=>{
+
+          await loadCatalogEditor();
+
+          repaintCatalog();
+
+        });
+
+        break;
+
+      case 'catalog-toggle':{
+
+        openDraft();
+
+        const s=CM.rows.find(
+          x=>String(x.id)===String(id)
+        );
+
+        if(s){
+
+          const d=draftFor(s);
+
+          CM.draft.set(String(id),{
+
+            ...d,
+
+            visible:!d.visible
+
+          });
+
+          saveDraft();
+
+          repaintCatalog();
+
+        }
+
+        break;
+      }
+
+      case 'catalog-page':
+
+        CM.page=Number(id);
+
+        repaintCatalog();
+
+        break;
+
+      case 'catalog-all':
+
+      case 'catalog-none':{
+
+        openDraft();
+
+        for(const s of catalogFilteredPage()){
+
+          CM.draft.set(String(s.id),{
+
+            ...draftFor(s),
+
+            visible:a==='catalog-all'
+
+          });
+
+        }
+
+        saveDraft();
+
+        repaintCatalog();
+
+        break;
+      }
+
+      case 'catalog-edit':
+
+        if(S.user.role==='admin'){
+
+          await editCatalog(id);
+
+        }
+
+        break;
+
+      case 'catalog-export':
+
+        openDraft();
+
+        await exportCatalog();
+
+        break;
+
+      case 'catalog-reset':
+
+        if(await confirmBox(
+
+          'คืนฉบับร่าง',
+
+          'ล้างการแก้ชื่อ รายละเอียด และการเลือกแสดงในเครื่องนี้ ราคาที่บันทึกแล้วจะไม่เปลี่ยน'
+
+        )){
+
+          localStorage.removeItem(draftKey());
+
+          CM.owner='';
+
+          openDraft();
+
+          await task(async()=>{
+
+            await loadCatalogEditor();
+
+            repaintCatalog();
+
+          });
+        }
+
+        break;
+
+      /* ==================== ADMIN ==================== */
 
       case 'admin-refresh':
 
@@ -4925,9 +4777,11 @@ document.addEventListener('click',async e=>{
           if(S.user.role==='admin'){
 
             await refreshAdmin();
+
           }
 
           renderApp();
+
         });
 
         break;
@@ -4941,13 +4795,10 @@ document.addEventListener('click',async e=>{
           renderPage();
 
           toast(
-
-            HEALTH_MESSAGES[S.diagnosis.code]||
-            'ตรวจสอบแล้ว',
-
+            HEALTH_MESSAGES[S.diagnosis.code]||'ตรวจสอบแล้ว',
             !S.diagnosis.ok
-
           );
+
         });
 
         break;
@@ -4964,13 +4815,19 @@ document.addEventListener('click',async e=>{
 
           S.serviceError='';
 
+          CM.loaded=false;
+
           await refreshAdmin();
+
+          if(S.adminTab==='prices'){
+
+            await loadCatalogEditor();
+
+          }
 
           renderApp();
 
-          toast(
-            'อัปเดตบริการ '+num(r.count)+' รายการ'
-          );
+          toast('อัปเดตบริการ '+num(r.count)+' รายการ');
 
         });
 
@@ -4997,10 +4854,11 @@ document.addEventListener('click',async e=>{
             'หลักฐานการโอนเงิน',
 
             `<img class="rounded-xl w-full"
-                  alt="สลิป"
-                  src="data:${r.mime};base64,${r.file}">`,
+              alt="สลิป"
+              src="data:${r.mime};base64,${r.file}">`,
 
             '',true
+
           );
         }
 
@@ -5008,6 +4866,7 @@ document.addEventListener('click',async e=>{
       }
 
       case 'approve':
+
       case 'reject':{
 
         const yes=a==='approve';
@@ -5017,7 +4876,9 @@ document.addEventListener('click',async e=>{
           yes?'อนุมัติสลิป':'ปฏิเสธสลิป',
 
           yes
+
             ?'ยืนยันว่าตรวจสอบเงินเข้าจริงแล้ว'
+
             :'เครดิตที่ให้ก่อนตรวจสอบจะถูกนำออก'
 
         )){
@@ -5032,6 +4893,7 @@ document.addEventListener('click',async e=>{
             },
 
             'ตรวจสอบรายการแล้ว'
+
           );
         }
 
@@ -5046,13 +4908,12 @@ document.addEventListener('click',async e=>{
 
       case 'change-role':{
 
-        const u=S.admin.users.find(
-          x=>x.id===id
-        );
+        const u=S.admin.users.find(x=>x.id===id);
 
         if(!u)break;
 
         const role=u.role==='admin'
+
           ?'customer':'admin';
 
         if(await confirmBox(
@@ -5060,10 +4921,13 @@ document.addEventListener('click',async e=>{
           'เปลี่ยนยศสมาชิก',
 
           'ยืนยันเปลี่ยนยศ '+u.name+
+
           ' เป็น '+roleName(role)+
 
           (role==='admin'
+
             ?' โดยได้รับสิทธิ์จัดการระบบและการเงินทั้งหมด'
+
             :'')
 
         )){
@@ -5072,12 +4936,10 @@ document.addEventListener('click',async e=>{
 
             'adminRole',
 
-            {
-              userId:id,
-              role
-            },
+            {userId:id,role},
 
             'เปลี่ยนยศเรียบร้อย'
+
           );
         }
 
@@ -5086,18 +4948,15 @@ document.addEventListener('click',async e=>{
 
       case 'toggle-user':{
 
-        const u=S.admin.users.find(
-          x=>x.id===id
-        );
+        const u=S.admin.users.find(x=>x.id===id);
 
-        if(
+        if(u&&await confirmBox(
 
-          u&&await confirmBox(
-            'เปลี่ยนสถานะสมาชิก',
-            'ยืนยันการเปลี่ยนสถานะ '+u.name
-          )
+          'เปลี่ยนสถานะสมาชิก',
 
-        ){
+          'ยืนยันการเปลี่ยนสถานะ '+u.name
+
+        )){
 
           await mutation(
 
@@ -5105,11 +4964,11 @@ document.addEventListener('click',async e=>{
 
             {
               userId:id,
-              status:u.status==='active'
-                ?'blocked':'active'
+              status:u.status==='active'?'blocked':'active'
             },
 
             'เปลี่ยนสถานะแล้ว'
+
           );
         }
 
@@ -5137,6 +4996,7 @@ document.addEventListener('click',async e=>{
           {ticketId:id},
 
           'ปิดรายการแล้ว'
+
         );
 
         break;
@@ -5154,8 +5014,11 @@ document.addEventListener('click',async e=>{
           await task(async()=>{
 
             const r=await api(
+
               'adminProviderRefill',
+
               {orderId:id}
+
             );
 
             await refreshAdmin();
@@ -5165,13 +5028,16 @@ document.addEventListener('click',async e=>{
             toast(
 
               r.refillStatus==='Rejected'
+
                 ?'คำขอถูกปฏิเสธ'
+
                 :r.refillStatus==='Review'
+
                   ?'รอตรวจสอบ'
+
                   :'ส่งคำขอแล้ว',
 
-              ['Rejected','Review']
-                .includes(r.refillStatus)
+              ['Rejected','Review'].includes(r.refillStatus)
 
             );
 
@@ -5189,6 +5055,7 @@ document.addEventListener('click',async e=>{
           {orderId:id},
 
           'อัปเดตสถานะเคลมแล้ว'
+
         );
 
         break;
@@ -5197,27 +5064,19 @@ document.addEventListener('click',async e=>{
 
   }catch(err){
 
-    toast(
-      err.message||'เกิดข้อผิดพลาด',
-      true
-    );
+    toast(err.message||'เกิดข้อผิดพลาด',true);
+
   }
 });
 
-/* ==================== AUTO NOTIFICATIONS ==================== */
+/* ==================== NOTIFICATIONS ==================== */
 
 setInterval(()=>{
 
-  if(
-
-    S.token&&
-    S.user&&
-    !S.busy&&
-    !document.hidden
-
-  ){
+  if(S.token&&S.user&&!S.busy&&!document.hidden){
 
     refreshNotes().catch(()=>{});
+
   }
 
 },90000);
@@ -5245,19 +5104,20 @@ async function boot(){
     }else if(S.screen==='landing'){
 
       landing();
+
     }
 
   }catch(e){
 
     toast(e.message,true);
+
   }
 }
 
 boot();
 
-/* ==================== END PONYOSHOP ==================== */
+/* ==================== END PONYOSHOP V4.2 ==================== */
 
 </script>
-
 </body>
 </html>
