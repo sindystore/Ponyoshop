@@ -20,11 +20,13 @@ tailwind.config = {
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-<script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+<script defer
+  src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js">
+</script>
 
 <style>
 /*********************************************************
- * PONYOSHOP V2 — DESIGN SYSTEM
+ * PONYOSHOP V2.1 — DESIGN SYSTEM
  *********************************************************/
 
 :root {
@@ -111,8 +113,15 @@ h1 {
   font-weight:600;
 }
 
-h2 { font-size:20px;font-weight:600; }
-h3 { font-size:16px;font-weight:500; }
+h2 {
+  font-size:20px;
+  font-weight:600;
+}
+
+h3 {
+  font-size:16px;
+  font-weight:500;
+}
 
 img { max-width:100%; }
 
@@ -149,7 +158,6 @@ svg.lucide {
 
 .between { justify-content:space-between; }
 .wrap { flex-wrap:wrap; }
-
 .center { text-align:center; }
 
 .gradient-text {
@@ -185,9 +193,17 @@ svg.lucide {
   gap:18px;
 }
 
-.grid2 { grid-template-columns:repeat(2,minmax(0,1fr)); }
-.grid3 { grid-template-columns:repeat(3,minmax(0,1fr)); }
-.grid4 { grid-template-columns:repeat(4,minmax(0,1fr)); }
+.grid2 {
+  grid-template-columns:repeat(2,minmax(0,1fr));
+}
+
+.grid3 {
+  grid-template-columns:repeat(3,minmax(0,1fr));
+}
+
+.grid4 {
+  grid-template-columns:repeat(4,minmax(0,1fr));
+}
 
 .btn {
   min-height:44px;
@@ -271,9 +287,20 @@ svg.lucide {
   height:24px;
 }
 
-.green { background:#dcfce7;color:#16824c; }
-.purple { background:#ede9fe;color:#8b5cf6; }
-.blue { background:#e0f2fe;color:#0284c7; }
+.green {
+  background:#dcfce7;
+  color:#16824c;
+}
+
+.purple {
+  background:#ede9fe;
+  color:#8b5cf6;
+}
+
+.blue {
+  background:#e0f2fe;
+  color:#0284c7;
+}
 
 .field {
   display:flex;
@@ -343,7 +370,9 @@ input[type=checkbox] {
   background:var(--soft);
 }
 
-.warning { border-left-color:#e8a324; }
+.warning {
+  border-left-color:#e8a324;
+}
 
 .brand {
   display:inline-flex;
@@ -458,7 +487,9 @@ input[type=checkbox] {
   color:var(--text);
 }
 
-.feature .icon-box { margin-bottom:13px; }
+.feature .icon-box {
+  margin-bottom:13px;
+}
 
 .footer {
   text-align:center;
@@ -485,7 +516,9 @@ input[type=checkbox] {
   border-right:1px solid var(--border);
 }
 
-.sidebar .brand { margin:0 4px 20px; }
+.sidebar .brand {
+  margin:0 4px 20px;
+}
 
 .nav-label {
   padding:13px 12px 6px;
@@ -749,9 +782,14 @@ th {
   font-weight:500;
 }
 
-td { max-width:350px;overflow-wrap:anywhere; }
+td {
+  max-width:350px;
+  overflow-wrap:anywhere;
+}
 
-tr:last-child td { border-bottom:0; }
+tr:last-child td {
+  border-bottom:0;
+}
 
 .status {
   display:inline-flex;
@@ -763,9 +801,20 @@ tr:last-child td { border-bottom:0; }
   font-size:11px;
 }
 
-.status.good { background:#dcfce7;color:#15803d; }
-.status.bad { background:#ffe4e8;color:#be123c; }
-.status.wait { background:#fef3c7;color:#92400e; }
+.status.good {
+  background:#dcfce7;
+  color:#15803d;
+}
+
+.status.bad {
+  background:#ffe4e8;
+  color:#be123c;
+}
+
+.status.wait {
+  background:#fef3c7;
+  color:#92400e;
+}
 
 .empty {
   text-align:center;
@@ -837,7 +886,9 @@ dialog::backdrop {
   animation:appear .2s ease;
 }
 
-.toast.error { border-left-color:var(--red); }
+.toast.error {
+  border-left-color:var(--red);
+}
 
 .loading {
   text-align:center;
@@ -860,8 +911,14 @@ dialog::backdrop {
 }
 
 @keyframes appear {
-  from { opacity:0;transform:translateY(-8px); }
-  to { opacity:1;transform:translateY(0); }
+  from {
+    opacity:0;
+    transform:translateY(-8px);
+  }
+  to {
+    opacity:1;
+    transform:translateY(0);
+  }
 }
 
 /*********************************************************
@@ -880,25 +937,61 @@ dialog::backdrop {
     transition:transform .2s ease;
   }
 
-  .sidebar.open { transform:translateX(0); }
-  .workspace { margin-left:0; }
-  .mobile { display:inline-flex; }
-  .content { padding:24px 20px 85px; }
+  .sidebar.open {
+    transform:translateX(0);
+  }
+
+  .workspace {
+    margin-left:0;
+  }
+
+  .mobile {
+    display:inline-flex;
+  }
+
+  .content {
+    padding:24px 20px 85px;
+  }
 }
 
 @media(max-width:650px) {
-  body { font-size:13px; }
+  body {
+    font-size:13px;
+  }
 
-  .content { padding:17px 12px 85px; }
-  .card { padding:17px;border-radius:19px; }
+  .content {
+    padding:17px 12px 85px;
+  }
 
-  .grid2,.grid3,.grid4 { gap:12px; }
-  .grid3 { grid-template-columns:repeat(2,minmax(0,1fr)); }
-  .form-grid { grid-template-columns:minmax(0,1fr); }
+  .card {
+    padding:17px;
+    border-radius:19px;
+  }
 
-  .topbar { padding:10px;min-height:61px; }
-  .top-actions { gap:6px; }
-  .hide-mobile { display:none!important; }
+  .grid2,.grid3,.grid4 {
+    gap:12px;
+  }
+
+  .grid3 {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+
+  .form-grid {
+    grid-template-columns:minmax(0,1fr);
+  }
+
+  .topbar {
+    padding:10px;
+    min-height:61px;
+  }
+
+  .top-actions {
+    gap:6px;
+  }
+
+  .hide-mobile {
+    display:none!important;
+  }
 
   .icon-btn,.avatar {
     width:37px;
@@ -923,11 +1016,23 @@ dialog::backdrop {
     flex-wrap:wrap;
   }
 
-  .public-nav .brand { font-size:18px; }
-  .public-nav .brand img { width:34px;height:34px; }
-  .public-nav .btn { font-size:11px;padding:7px 10px; }
+  .public-nav .brand {
+    font-size:18px;
+  }
 
-  .landing { padding:24px 12px; }
+  .public-nav .brand img {
+    width:34px;
+    height:34px;
+  }
+
+  .public-nav .btn {
+    font-size:11px;
+    padding:7px 10px;
+  }
+
+  .landing {
+    padding:24px 12px;
+  }
 
   .hero {
     grid-template-columns:minmax(0,1fr);
@@ -936,16 +1041,26 @@ dialog::backdrop {
     gap:25px;
   }
 
-  .hero .row { justify-content:center; }
-  .hero-image { width:200px; }
-  .modal-content { padding:19px; }
-  .amount-options .btn { padding:8px 5px; }
+  .hero .row {
+    justify-content:center;
+  }
+
+  .hero-image {
+    width:200px;
+  }
+
+  .modal-content {
+    padding:19px;
+  }
+
+  .amount-options .btn {
+    padding:8px 5px;
+  }
 
   input:not([type=checkbox]),textarea,select {
     font-size:16px;
   }
 
-  /* เปลี่ยนตารางเป็นการ์ดบนมือถือ */
   .table-wrap {
     border:0;
     overflow:visible;
@@ -958,7 +1073,9 @@ dialog::backdrop {
     max-width:none;
   }
 
-  thead { display:none; }
+  thead {
+    display:none;
+  }
 
   tbody {
     display:grid;
@@ -987,13 +1104,23 @@ dialog::backdrop {
     color:var(--muted);
   }
 
-  td:last-child { border-bottom:0; }
+  td:last-child {
+    border-bottom:0;
+  }
 }
 
 @media(max-width:360px) {
-  .wallet-pill svg:last-child { display:none; }
-  .grid4,.grid2 { grid-template-columns:minmax(0,1fr); }
-  .top-actions { gap:4px; }
+  .wallet-pill svg:last-child {
+    display:none;
+  }
+
+  .grid4,.grid2 {
+    grid-template-columns:minmax(0,1fr);
+  }
+
+  .top-actions {
+    gap:4px;
+  }
 }
 
 @media(prefers-reduced-motion:reduce) {
@@ -1028,7 +1155,7 @@ dialog::backdrop {
  * 01 — CONFIGURATION
  *********************************************************/
 
-// ใส่ URL Web App เดิมของคุณที่ลงท้าย /exec
+// ใส่ URL Google Web App ที่ใช้งานจริงตรงนี้
 const GAS_URL =
   'https://script.google.com/macros/s/AKfycbwomIhRM3tPtxjhkOe7inHrBR3uCVPWxGJMdErmJTnRWHOf4SZn41vVmbTE_z15zsMD/exec';
 
@@ -1134,11 +1261,14 @@ function esc(value) {
 }
 
 function icon(name) {
-  return `<i data-lucide="${esc(name)}" aria-hidden="true"></i>`;
+  return `<i data-lucide="${esc(name)}"
+    aria-hidden="true"></i>`;
 }
 
 function icons() {
-  if (window.lucide) window.lucide.createIcons();
+  if (window.lucide) {
+    window.lucide.createIcons();
+  }
 }
 
 function money(value) {
@@ -1156,9 +1286,10 @@ function rate(value) {
 
   return Number.isFinite(n)
     ? '฿' + n.toLocaleString('th-TH',{
-      minimumFractionDigits:2,
-      maximumFractionDigits:6
-    }) : '—';
+        minimumFractionDigits:2,
+        maximumFractionDigits:6
+      })
+    : '—';
 }
 
 function count(value) {
@@ -1170,28 +1301,35 @@ function date(value) {
 
   const d = new Date(value);
 
-  return Number.isNaN(d.getTime()) ? esc(value) :
-    d.toLocaleString('th-TH',{
-      dateStyle:'medium',
-      timeStyle:'short',
-      timeZone:'Asia/Bangkok'
-    });
+  return Number.isNaN(d.getTime())
+    ? esc(value)
+    : d.toLocaleString('th-TH',{
+        dateStyle:'medium',
+        timeStyle:'short',
+        timeZone:'Asia/Bangkok'
+      });
 }
 
 function shortId(id) {
-  return esc(String(id || '').slice(0,8).toUpperCase());
+  return esc(
+    String(id || '').slice(0,8).toUpperCase()
+  );
 }
 
 function imageURL(url) {
-  return /^https:\/\/[^\s"'()\\]+$/i.test(String(url || ''))
-    ? String(url) : '';
+  return /^https:\/\/[^\s"'()\\]+$/i.test(
+    String(url || '')
+  ) ? String(url) : '';
 }
 
 function btn(label,action,ico='',cls='primary',id='') {
   return `
-    <button type="button" class="btn ${cls}"
-      data-act="${esc(action)}" data-id="${esc(id)}">
-      ${ico ? icon(ico) : ''}${esc(label)}
+    <button type="button"
+      class="btn ${cls}"
+      data-act="${esc(action)}"
+      data-id="${esc(id)}">
+      ${ico ? icon(ico) : ''}
+      ${esc(label)}
     </button>
   `;
 }
@@ -1199,97 +1337,138 @@ function btn(label,action,ico='',cls='primary',id='') {
 function iconBtn(action,ico,label,id='') {
   return `
     <button type="button" class="icon-btn"
-      data-act="${esc(action)}" data-id="${esc(id)}"
-      aria-label="${esc(label)}" title="${esc(label)}">
+      data-act="${esc(action)}"
+      data-id="${esc(id)}"
+      aria-label="${esc(label)}"
+      title="${esc(label)}">
       ${icon(ico)}
     </button>
   `;
 }
 
 function submitBtn(label,ico='check') {
-  return `<button type="submit" class="btn primary block">
-    ${icon(ico)}${esc(label)}
-  </button>`;
+  return `
+    <button type="submit" class="btn primary block">
+      ${icon(ico)}${esc(label)}
+    </button>
+  `;
 }
 
 function field(label,name,value='',type='text',extra='') {
-  return `<div class="field">
-    <label for="f-${esc(name)}">${esc(label)}</label>
-    <input id="f-${esc(name)}" name="${esc(name)}"
-      type="${esc(type)}" value="${esc(value)}" ${extra}>
-  </div>`;
+  return `
+    <div class="field">
+      <label for="f-${esc(name)}">${esc(label)}</label>
+      <input id="f-${esc(name)}"
+        name="${esc(name)}"
+        type="${esc(type)}"
+        value="${esc(value)}" ${extra}>
+    </div>
+  `;
 }
 
 function area(label,name,value='',extra='') {
-  return `<div class="field">
-    <label for="f-${esc(name)}">${esc(label)}</label>
-    <textarea id="f-${esc(name)}" name="${esc(name)}"
-      ${extra}>${esc(value)}</textarea>
-  </div>`;
+  return `
+    <div class="field">
+      <label for="f-${esc(name)}">${esc(label)}</label>
+      <textarea id="f-${esc(name)}"
+        name="${esc(name)}" ${extra}>${esc(value)}</textarea>
+    </div>
+  `;
 }
 
-function check(label,name='confirmed',checked=false,required=true) {
-  return `<label class="check">
-    <input type="checkbox" name="${esc(name)}"
-      ${checked ? 'checked' : ''} ${required ? 'required' : ''}>
-    <span>${esc(label)}</span>
-  </label>`;
+function check(
+  label,
+  name='confirmed',
+  checked=false,
+  required=true
+) {
+  return `
+    <label class="check">
+      <input type="checkbox"
+        name="${esc(name)}"
+        ${checked ? 'checked' : ''}
+        ${required ? 'required' : ''}>
+      <span>${esc(label)}</span>
+    </label>
+  `;
 }
 
 function heading(title,subtitle='',extra='') {
-  return `<div class="page-heading between wrap">
-    <div>
-      <h1>${esc(title)}</h1>
-      <p class="muted">${esc(subtitle)}</p>
+  return `
+    <div class="page-heading between wrap">
+      <div>
+        <h1>${esc(title)}</h1>
+        <p class="muted">${esc(subtitle)}</p>
+      </div>
+      ${extra}
     </div>
-    ${extra}
-  </div>`;
+  `;
 }
 
 function empty(message='ยังไม่มีข้อมูล') {
-  return `<div class="empty">
-    ${icon('inbox')}<p>${esc(message)}</p>
-  </div>`;
+  return `
+    <div class="empty">
+      ${icon('inbox')}
+      <p>${esc(message)}</p>
+    </div>
+  `;
 }
 
 function loading() {
-  return `<div class="loading">
-    <span class="spinner"></span>
-    <p>กำลังโหลดข้อมูล</p>
-  </div>`;
+  return `
+    <div class="loading">
+      <span class="spinner"></span>
+      <p>กำลังโหลดข้อมูล</p>
+    </div>
+  `;
 }
 
 function stat(label,value,ico,color='') {
-  return `<article class="card stat">
-    <div class="icon-box ${color}">${icon(ico)}</div>
-    <span class="muted small">${esc(label)}</span>
-    <div class="stat-value">${esc(value)}</div>
-  </article>`;
+  return `
+    <article class="card stat">
+      <div class="icon-box ${color}">${icon(ico)}</div>
+      <span class="muted small">${esc(label)}</span>
+      <div class="stat-value">${esc(value)}</div>
+    </article>
+  `;
 }
 
 function notice(message,ico='info',cls='') {
-  return `<div class="notice ${cls}">
-    ${icon(ico)}<div class="grow small">${esc(message)}</div>
-  </div>`;
+  return `
+    <div class="notice ${cls}">
+      ${icon(ico)}
+      <div class="grow small">${esc(message)}</div>
+    </div>
+  `;
 }
 
 function table(headers,rows) {
   if (!rows.length) return empty();
 
-  return `<div class="table-wrap">
-    <table>
-      <thead><tr>
-        ${headers.map(h=>`<th>${esc(h)}</th>`).join('')}
-      </tr></thead>
-      <tbody>
-        ${rows.map(r=>`<tr>
-          ${r.map((c,i)=>`<td data-label="${esc(headers[i])}">
-            <div>${c}</div>
-          </td>`).join('')}
-        </tr>`).join('')}
-      </tbody>
-    </table>
-  </div>`;
+  return `
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            ${headers.map(h =>
+              `<th>${esc(h)}</th>`
+            ).join('')}
+          </tr>
+        </thead>
+        <tbody>
+          ${rows.map(r => `
+            <tr>
+              ${r.map((c,i) => `
+                <td data-label="${esc(headers[i])}">
+                  <div>${c}</div>
+                </td>
+              `).join('')}
+            </tr>
+          `).join('')}
+        </tbody>
+      </table>
+    </div>
+  `;
 }
 
 function status(value) {
@@ -1316,15 +1495,30 @@ function status(value) {
 
   let cls = '';
 
-  if (['CREDITED','VERIFIED','COMPLETED','ANSWERED'].includes(key)) {
-    cls='good';
-  } else if (['REJECTED','FAILED','CANCELED','CANCELLED'].includes(key)) {
-    cls='bad';
-  } else if (['PENDING','UNKNOWN','SUBMITTING','OPEN'].includes(key)) {
-    cls='wait';
+  if (
+    ['CREDITED','VERIFIED','COMPLETED','ANSWERED']
+      .includes(key)
+  ) {
+    cls = 'good';
+
+  } else if (
+    ['REJECTED','FAILED','CANCELED','CANCELLED']
+      .includes(key)
+  ) {
+    cls = 'bad';
+
+  } else if (
+    ['PENDING','UNKNOWN','SUBMITTING','OPEN']
+      .includes(key)
+  ) {
+    cls = 'wait';
   }
 
-  return `<span class="status ${cls}">${esc(names[key] || key || '—')}</span>`;
+  return `
+    <span class="status ${cls}">
+      ${esc(names[key] || key || '—')}
+    </span>
+  `;
 }
 
 function toast(message,error=false) {
@@ -1337,14 +1531,16 @@ function toast(message,error=false) {
     <div>
       <strong>${error ? 'แจ้งเตือน' : 'PonyoShop'}</strong>
       <p class="small"></p>
-    </div>`;
+    </div>
+  `;
 
-  el.querySelector('p').textContent=String(message);
+  el.querySelector('p').textContent = String(message);
 
   $('toastArea').appendChild(el);
+
   icons();
 
-  setTimeout(()=>el.remove(),5500);
+  setTimeout(() => el.remove(),5500);
 }
 
 function modal(title,html) {
@@ -1353,87 +1549,120 @@ function modal(title,html) {
       <h2>${esc(title)}</h2>
       ${iconBtn('close','x','ปิด')}
     </div>
-    ${html}`;
+    ${html}
+  `;
 
-  if (!$('modal').open) $('modal').showModal();
+  if (!$('modal').open) {
+    $('modal').showModal();
+  }
 
-  $('modal').scrollTop=0;
+  $('modal').scrollTop = 0;
+
   icons();
 }
 
 function closeModal() {
-  if ($('modal').open) $('modal').close();
+  if ($('modal').open) {
+    $('modal').close();
+  }
 }
 
 function successModal(title,message,amount=null) {
   modal(title,`
     <div class="center stack">
-      <div class="icon-box green" style="margin:auto;width:75px;height:75px">
+      <div class="icon-box green"
+        style="margin:auto;width:75px;height:75px">
         ${icon('check-circle-2')}
       </div>
+
       <h2>${esc(title)}</h2>
+
       <p class="muted">${esc(message)}</p>
+
       ${amount !== null ? `
         <div class="price-box">
           <p class="small muted">จำนวนเงินที่ได้รับ</p>
           <div class="price">+${money(amount)}</div>
         </div>
+
         <div class="soft between">
           <span>เครดิตคงเหลือ</span>
           <strong>${money(state.me?.balance)}</strong>
-        </div>` : ''}
+        </div>
+      ` : ''}
+
       ${btn('ตกลง','close','check','primary block')}
     </div>
   `);
 }
 
 function applySettings() {
-  document.title = state.settings.siteName + ' | Social Media Panel';
+  document.title =
+    state.settings.siteName + ' | Social Media Panel';
 
   const bg = imageURL(state.settings.background);
 
   document.documentElement.style.setProperty(
-    '--wallpaper',bg ? `url("${bg}")` : 'none'
+    '--wallpaper',
+    bg ? `url("${bg}")` : 'none'
   );
 }
 
 function applyTheme() {
   document.documentElement.dataset.theme =
-    localStorage.getItem('ponyo_theme') === 'dark' ? 'dark' : 'light';
+    localStorage.getItem('ponyo_theme') === 'dark'
+      ? 'dark'
+      : 'light';
 }
 
 function toggleTheme() {
-  const dark=document.documentElement.dataset.theme==='dark';
-  localStorage.setItem('ponyo_theme',dark ? 'light' : 'dark');
+  const dark =
+    document.documentElement.dataset.theme === 'dark';
+
+  localStorage.setItem(
+    'ponyo_theme',
+    dark ? 'light' : 'dark'
+  );
+
   applyTheme();
 
-  document.querySelectorAll('[data-act="theme"]').forEach(el=>{
-    el.innerHTML=icon(dark ? 'moon' : 'sun');
-  });
+  document.querySelectorAll('[data-act="theme"]')
+    .forEach(el => {
+      el.innerHTML = icon(dark ? 'moon' : 'sun');
+    });
 
   icons();
 }
 
 function brand() {
-  const logo=imageURL(state.settings.logo);
+  const logo = imageURL(state.settings.logo);
 
-  return `<button type="button" class="brand" data-act="home">
-    ${logo ? `<img src="${esc(logo)}" alt="PonyoShop">` :
-      icon('heart')}
-    <span class="gradient-text">${esc(state.settings.siteName)}</span>
-  </button>`;
+  return `
+    <button type="button" class="brand" data-act="home">
+      ${logo
+        ? `<img src="${esc(logo)}" alt="PonyoShop">`
+        : icon('heart')
+      }
+
+      <span class="gradient-text">
+        ${esc(state.settings.siteName)}
+      </span>
+    </button>
+  `;
 }
 
 /*********************************************************
- * 03 — API CLIENT & SESSION
+ * 03 — API CLIENT
  *********************************************************/
 
 async function api(action,payload={}) {
   if (GAS_URL.includes('YOUR_DEPLOYMENT_ID')) {
-    throw new Error('กรุณาตั้งค่า GAS_URL ใน index.html');
+    throw new Error(
+      'กรุณาตั้งค่า GAS_URL ใน index.html'
+    );
   }
 
-  const response=await fetch(GAS_URL,{
+  const response = await fetch(GAS_URL,{
     method:'POST',
     redirect:'follow',
     credentials:'omit',
@@ -1445,8 +1674,10 @@ async function api(action,payload={}) {
       action,
       token:state.token
     })
-  }).catch(()=>{
-    throw new Error('เชื่อมต่อเซิร์ฟเวอร์ไม่ได้ กรุณาตรวจสอบ Deployment');
+  }).catch(() => {
+    throw new Error(
+      'เชื่อมต่อเซิร์ฟเวอร์ไม่ได้ กรุณาตรวจสอบ Deployment'
+    );
   });
 
   if (!response.ok) {
@@ -1456,55 +1687,62 @@ async function api(action,payload={}) {
   let result;
 
   try {
-    result=await response.json();
+    result = await response.json();
   } catch {
-    throw new Error('กรุณาตรวจสอบ URL และสิทธิ์ Web App');
+    throw new Error(
+      'กรุณาตรวจสอบ URL และสิทธิ์ Web App'
+    );
   }
 
   if (!result.ok) {
-    throw new Error(result.error || 'เกิดข้อผิดพลาด');
+    throw new Error(
+      result.error || 'เกิดข้อผิดพลาด'
+    );
   }
 
   return result.data;
 }
 
 function clearSession() {
-  state.token='';
-  state.me=null;
-  state.data=null;
-  state.services=[];
-  state.noticeCount=0;
+  state.token = '';
+  state.me = null;
+  state.data = null;
+  state.services = [];
+  state.noticeCount = 0;
+
   sessionStorage.removeItem('ponyo_token');
 }
 
 function acceptSession(result) {
-  state.token=result.token;
-  state.me=result.user;
+  state.token = result.token;
+  state.me = result.user;
 
-  sessionStorage.setItem('ponyo_token',result.token);
+  sessionStorage.setItem(
+    'ponyo_token',result.token
+  );
 }
 
 function authError(error) {
-  return /เซสชันหมดอายุ|บัญชีไม่สามารถใช้งานได้|กรุณาเข้าสู่ระบบ/.test(
-    error.message
-  );
+  return /เซสชันหมดอายุ|บัญชีไม่สามารถใช้งานได้|กรุณาเข้าสู่ระบบ/
+    .test(error.message);
 }
 
 async function run(callback,button=null) {
   if (state.busy) return;
 
-  state.busy=true;
+  state.busy = true;
 
-  const original=button?.innerHTML;
+  const original = button?.innerHTML;
 
   if (button) {
-    button.disabled=true;
-    button.textContent='กำลังดำเนินการ...';
+    button.disabled = true;
+    button.textContent = 'กำลังดำเนินการ...';
   }
 
   try {
     await callback();
-  } catch(error) {
+
+  } catch (error) {
     toast(error.message,true);
 
     if (state.token && authError(error)) {
@@ -1512,15 +1750,16 @@ async function run(callback,button=null) {
       closeModal();
       await go('home');
     }
+
   } finally {
-    state.busy=false;
+    state.busy = false;
 
     if (button?.isConnected) {
-      button.disabled=false;
-      button.innerHTML=original;
+      button.disabled = false;
+      button.innerHTML = original;
     }
 
-    if (state.page==='order' && $('orderQuantity')) {
+    if (state.page === 'order' && $('orderQuantity')) {
       updatePrice();
     }
 
@@ -1533,10 +1772,10 @@ async function deriveVerifier(password,username) {
     throw new Error('กรุณาเปิดเว็บไซต์ผ่าน HTTPS');
   }
 
-  const auth=await api('authSalt',{username});
-  const encoder=new TextEncoder();
+  const auth = await api('authSalt',{username});
+  const encoder = new TextEncoder();
 
-  const key=await crypto.subtle.importKey(
+  const key = await crypto.subtle.importKey(
     'raw',
     encoder.encode(password),
     'PBKDF2',
@@ -1544,7 +1783,7 @@ async function deriveVerifier(password,username) {
     ['deriveBits']
   );
 
-  const bits=await crypto.subtle.deriveBits({
+  const bits = await crypto.subtle.deriveBits({
     name:'PBKDF2',
     salt:encoder.encode(auth.salt),
     iterations:Number(auth.iterations),
@@ -1552,38 +1791,45 @@ async function deriveVerifier(password,username) {
   },key,256);
 
   return Array.from(new Uint8Array(bits))
-    .map(b=>b.toString(16).padStart(2,'0')).join('');
+    .map(b => b.toString(16).padStart(2,'0'))
+    .join('');
 }
 
-// เก็บ Request ID สำหรับการส่งซ้ำเมื่อเครือข่ายขัดข้อง
 async function transaction(type,payload) {
-  const raw=JSON.stringify(payload);
+  const raw = JSON.stringify(payload);
 
-  const digest=await crypto.subtle.digest(
-    'SHA-256',new TextEncoder().encode(raw)
+  const digest = await crypto.subtle.digest(
+    'SHA-256',
+    new TextEncoder().encode(raw)
   );
 
-  const signature=Array.from(new Uint8Array(digest))
-    .map(b=>b.toString(16).padStart(2,'0')).join('');
+  const signature = Array.from(new Uint8Array(digest))
+    .map(b => b.toString(16).padStart(2,'0'))
+    .join('');
 
-  const storageKey='ponyo_request:' + state.me.id + ':' + type;
+  const storageKey =
+    'ponyo_request:' + state.me.id + ':' + type;
 
   let old;
 
   try {
-    old=JSON.parse(sessionStorage.getItem(storageKey) || 'null');
+    old = JSON.parse(
+      sessionStorage.getItem(storageKey) || 'null'
+    );
   } catch {
-    old=null;
+    old = null;
   }
 
-  const id=old?.signature===signature
-    ? old.id : crypto.randomUUID();
+  const id = old?.signature === signature
+    ? old.id
+    : crypto.randomUUID();
 
-  sessionStorage.setItem(storageKey,JSON.stringify({
-    signature,id
-  }));
+  sessionStorage.setItem(
+    storageKey,
+    JSON.stringify({signature,id})
+  );
 
-  const result=await api(type,{
+  const result = await api(type,{
     ...payload,
     requestId:id
   });
@@ -1596,26 +1842,29 @@ async function transaction(type,payload) {
 async function refreshMe() {
   if (!state.token) return;
 
-  state.me=await api('me');
+  state.me = await api('me');
+
   updateHeader();
 }
 
 function updateHeader() {
-  const el=$('headerBalance');
+  const el = $('headerBalance');
 
   if (el && state.me) {
-    el.textContent=state.balanceHidden
-      ? '••••••' : money(state.me.balance);
+    el.textContent = state.balanceHidden
+      ? '••••••'
+      : money(state.me.balance);
   }
 
-  const bell=$('notificationBell');
+  const bell = $('notificationBell');
 
   if (bell) {
-    bell.innerHTML=icon('bell') + (
+    bell.innerHTML = icon('bell') + (
       state.noticeCount ? `
         <span class="notification-count">
           ${Math.min(99,state.noticeCount)}
-        </span>` : ''
+        </span>
+      ` : ''
     );
   }
 
@@ -1623,7 +1872,8 @@ function updateHeader() {
 }
 
 /*********************************************************
- * 04 — AUTHENTICATION
+ * 04 — AUTHENTICATION (V2.1 FIX)
+ * นำช่องรหัสตั้งค่าผู้ดูแลออกจากหน้าสมัครสมาชิก
  *********************************************************/
 
 function authModal(register=false) {
@@ -1632,86 +1882,119 @@ function authModal(register=false) {
       <div class="icon-box" style="margin-bottom:12px">
         ${icon(register ? 'user-plus' : 'lock-keyhole')}
       </div>
+
       <p class="muted">
-        ${register ? 'สร้างบัญชีใหม่กับ PonyoShop' :
-          'ยินดีต้อนรับกลับสู่ PonyoShop'}
+        ${register
+          ? 'สร้างบัญชีใหม่กับ PonyoShop'
+          : 'ยินดีต้อนรับกลับสู่ PonyoShop'
+        }
       </p>
     </div>
 
     <form id="${register ? 'registerForm' : 'loginForm'}">
 
       ${register ? field(
-        'ชื่อที่แสดง','name','','text',
+        'ชื่อที่แสดง',
+        'name',
+        '',
+        'text',
         'required maxlength="80" autocomplete="name"'
       ) : ''}
 
-      ${field('ชื่อผู้ใช้','username','','text',
-        'required minlength="4" maxlength="32" autocomplete="username"')}
+      ${field(
+        'ชื่อผู้ใช้',
+        'username',
+        '',
+        'text',
+        'required minlength="4" maxlength="32" autocomplete="username"'
+      )}
 
       <div class="field">
         <label for="password">รหัสผ่าน</label>
+
         <div class="row">
-          <input id="password" name="password" type="password"
+          <input id="password"
+            name="password"
+            type="password"
             ${register ? 'minlength="12"' : ''}
-            maxlength="128" required
-            autocomplete="${register ? 'new-password' : 'current-password'}">
+            maxlength="128"
+            required
+            autocomplete="${register
+              ? 'new-password'
+              : 'current-password'}">
+
           ${iconBtn('showPassword','eye','แสดงรหัสผ่าน')}
         </div>
       </div>
 
-      ${register ? `
-        ${field('ยืนยันรหัสผ่าน','passwordConfirm','','password',
-          'required minlength="12" maxlength="128" autocomplete="new-password"')}
+      ${register ? field(
+        'ยืนยันรหัสผ่าน',
+        'passwordConfirm',
+        '',
+        'password',
+        'required minlength="12" maxlength="128" autocomplete="new-password"'
+      ) : ''}
 
-        <details class="small muted mb-4">
-          <summary>ตั้งค่าบัญชีผู้ดูแลครั้งแรก</summary>
-          ${field('รหัสตั้งค่าผู้ดูแล','adminCode','','password',
-            'autocomplete="off"')}
-        </details>
-      ` : ''}
-
-      ${submitBtn(register ? 'สมัครสมาชิก' : 'เข้าสู่ระบบ','log-in')}
+      ${submitBtn(
+        register ? 'สมัครสมาชิก' : 'เข้าสู่ระบบ',
+        'log-in'
+      )}
     </form>
 
     <div class="center mt-4">
       ${btn(
-        register ? 'มีบัญชีแล้ว เข้าสู่ระบบ' : 'สมัครสมาชิกใหม่',
+        register
+          ? 'มีบัญชีแล้ว เข้าสู่ระบบ'
+          : 'สมัครสมาชิกใหม่',
+
         register ? 'login' : 'register',
-        '','pink mini'
+        '',
+        'pink mini'
       )}
     </div>
   `);
 }
 
 /*********************************************************
- * 05 — PUBLIC LANDING PAGE
+ * 05 — PUBLIC LANDING
  *********************************************************/
 
 function publicHeader() {
-  return `<header class="public-header">
-    <div class="public-nav between">
-      ${brand()}
-      <div class="row" style="gap:7px">
-        ${iconBtn('theme',
-          document.documentElement.dataset.theme==='dark'?'sun':'moon',
-          'เปลี่ยนธีม')}
-        ${btn('เข้าสู่ระบบ','login','','outline')}
-        ${btn('สมัครสมาชิก','register','user-plus')}
+  return `
+    <header class="public-header">
+      <div class="public-nav between">
+        ${brand()}
+
+        <div class="row" style="gap:7px">
+          ${iconBtn(
+            'theme',
+            document.documentElement.dataset.theme === 'dark'
+              ? 'sun' : 'moon',
+            'เปลี่ยนธีม'
+          )}
+
+          ${btn('เข้าสู่ระบบ','login','','outline')}
+          ${btn('สมัครสมาชิก','register','user-plus')}
+        </div>
       </div>
-    </div>
-  </header>`;
+    </header>
+  `;
 }
 
 function feature(title,text,ico,color='') {
-  return `<article class="card feature">
-    <div class="icon-box ${color}">${icon(ico)}</div>
-    <h3>${esc(title)}</h3>
-    <p class="small muted mt-2">${esc(text)}</p>
-  </article>`;
+  return `
+    <article class="card feature">
+      <div class="icon-box ${color}">${icon(ico)}</div>
+      <h3>${esc(title)}</h3>
+      <p class="small muted mt-2">${esc(text)}</p>
+    </article>
+  `;
 }
 
 function landing() {
-  return `${publicHeader()}
+  return `
+    ${publicHeader()}
+
     <main class="landing">
 
       <section class="hero">
@@ -1721,12 +2004,17 @@ function landing() {
           </span>
 
           <h1>
-            <span class="gradient-text">PonyoShop</span><br>
-            บริการโซเชียลมีเดีย<br>ครบในที่เดียว
+            <span class="gradient-text">PonyoShop</span>
+            <br>
+            บริการโซเชียลมีเดีย
+            <br>
+            ครบในที่เดียว
           </h1>
 
-          <p>เลือกบริการไลค์ วิว และผู้ติดตาม
-          พร้อมตรวจสอบราคาและติดตามคำสั่งซื้อผ่านเว็บไซต์</p>
+          <p>
+            เลือกบริการไลค์ วิว และผู้ติดตาม
+            พร้อมตรวจสอบราคาและติดตามคำสั่งซื้อผ่านเว็บไซต์
+          </p>
 
           <div class="row wrap">
             ${btn('สมัครสมาชิกฟรี','register','user-plus')}
@@ -1747,15 +2035,21 @@ function landing() {
       </div>
 
       <div class="grid3">
-        ${platforms.filter(p=>
+        ${platforms.filter(p =>
           ['TikTok','Instagram','Facebook','YouTube','X','LINE']
             .includes(p[0])
-        ).map(([name,ico])=>`
+        ).map(([name,ico]) => `
           <button type="button" class="card feature"
-            data-act="landingPlatform" data-id="${esc(name)}">
+            data-act="landingPlatform"
+            data-id="${esc(name)}">
+
             <div class="icon-box">${icon(ico)}</div>
+
             <h3>${esc(name)}</h3>
-            <p class="muted small">ดูบริการทั้งหมด</p>
+
+            <p class="muted small">
+              ดูบริการทั้งหมด
+            </p>
           </button>
         `).join('')}
       </div>
@@ -1766,23 +2060,67 @@ function landing() {
       </div>
 
       <div class="grid3">
-        ${feature('สมัครสมาชิก','สร้างบัญชีส่วนตัว','user-plus')}
-        ${feature('เติมเครดิต','เติมเงินเข้าสู่กระเป๋าเครดิต','wallet','green')}
-        ${feature('สั่งซื้อบริการ','ตรวจสอบราคาและติดตามสถานะ','shopping-bag','purple')}
+        ${feature(
+          'สมัครสมาชิก',
+          'สร้างบัญชีส่วนตัว',
+          'user-plus'
+        )}
+
+        ${feature(
+          'เติมเครดิต',
+          'เติมเงินเข้าสู่กระเป๋าเครดิต',
+          'wallet',
+          'green'
+        )}
+
+        ${feature(
+          'สั่งซื้อบริการ',
+          'ตรวจสอบราคาและติดตามสถานะ',
+          'shopping-bag',
+          'purple'
+        )}
       </div>
 
-      <div class="section-title"><h2>จัดการได้สะดวก</h2></div>
+      <div class="section-title">
+        <h2>จัดการได้สะดวก</h2>
+      </div>
 
       <div class="grid2">
-        ${feature('ระบบออนไลน์','ติดตามคำสั่งซื้อผ่านบัญชีของคุณ','clock')}
-        ${feature('คำนวณราคา','แสดงค่าบริการก่อนชำระเงิน','calculator','green')}
-        ${feature('ไม่ขอรหัสผ่านโซเชียล','ใช้ข้อมูลตามประเภทบริการ','shield-check','purple')}
-        ${feature('ติดต่อแอดมิน','ส่งข้อความผ่านเว็บไซต์','headset','blue')}
+        ${feature(
+          'ระบบออนไลน์',
+          'ติดตามคำสั่งซื้อผ่านบัญชีของคุณ',
+          'clock'
+        )}
+
+        ${feature(
+          'คำนวณราคา',
+          'แสดงค่าบริการก่อนชำระเงิน',
+          'calculator',
+          'green'
+        )}
+
+        ${feature(
+          'ไม่ขอรหัสผ่านโซเชียล',
+          'ใช้ข้อมูลตามประเภทบริการ',
+          'shield-check',
+          'purple'
+        )}
+
+        ${feature(
+          'ติดต่อแอดมิน',
+          'ส่งข้อความผ่านเว็บไซต์',
+          'headset',
+          'blue'
+        )}
       </div>
 
       <section class="card center mt-8">
         <h2>พร้อมเริ่มต้นใช้งาน</h2>
-        <p class="muted my-4">สมัครสมาชิกกับ PonyoShop</p>
+
+        <p class="muted my-4">
+          สมัครสมาชิกกับ PonyoShop
+        </p>
+
         ${btn('สร้างบัญชีใหม่','register','arrow-right')}
       </section>
     </main>
@@ -1795,28 +2133,38 @@ function landing() {
 }
 
 /*********************************************************
- * 06 — APP LAYOUT & ROUTER
+ * 06 — APP SHELL & ROUTER
  *********************************************************/
 
 function nav(items) {
-  return items.map(([page,ico,label])=>`
+  return items.map(([page,ico,label]) => `
     <button type="button"
-      class="nav-item ${state.page===page?'active':''}"
-      data-act="nav" data-id="${page}">
-      ${icon(ico)}${esc(label)}
+      class="nav-item ${state.page === page ? 'active' : ''}"
+      data-act="nav"
+      data-id="${page}">
+      ${icon(ico)}
+      ${esc(label)}
     </button>
   `).join('');
 }
 
 function initial() {
-  return esc(String(state.me?.name || 'P').charAt(0).toUpperCase());
+  return esc(
+    String(state.me?.name || 'P')
+      .charAt(0)
+      .toUpperCase()
+  );
 }
 
 function shell() {
-  const admin=state.me.role==='admin';
+  const admin = state.me.role === 'admin';
 
   return `
-    <div id="overlay" class="overlay" data-act="sidebar" hidden></div>
+    <div id="overlay"
+      class="overlay"
+      data-act="sidebar"
+      hidden>
+    </div>
 
     <aside id="sidebar" class="sidebar">
       ${brand()}
@@ -1832,45 +2180,73 @@ function shell() {
       <div class="sidebar-bottom stack">
         <div class="soft row">
           <div class="avatar">${initial()}</div>
+
           <div class="grow">
             <strong>${esc(state.me.name)}</strong>
-            <p class="small muted">${admin?'ผู้ดูแลระบบ':'สมาชิก'}</p>
+
+            <p class="small muted">
+              ${admin ? 'ผู้ดูแลระบบ' : 'สมาชิก'}
+            </p>
           </div>
         </div>
-        ${btn('ออกจากระบบ','logout','log-out','outline block')}
+
+        ${btn(
+          'ออกจากระบบ',
+          'logout',
+          'log-out',
+          'outline block'
+        )}
       </div>
     </aside>
 
     <div class="workspace">
       <header class="topbar between">
         <div class="row">
-          <button class="icon-btn mobile" type="button"
-            data-act="sidebar" aria-label="เปิดเมนู">
+
+          <button class="icon-btn mobile"
+            type="button"
+            data-act="sidebar"
+            aria-label="เปิดเมนู">
             ${icon('menu')}
           </button>
-          <strong class="hide-mobile">${esc(state.settings.siteName)}</strong>
+
+          <strong class="hide-mobile">
+            ${esc(state.settings.siteName)}
+          </strong>
         </div>
 
         <div class="top-actions">
-          ${iconBtn('theme',
-            document.documentElement.dataset.theme==='dark'?'sun':'moon',
-            'เปลี่ยนธีม')}
+          ${iconBtn(
+            'theme',
+            document.documentElement.dataset.theme === 'dark'
+              ? 'sun' : 'moon',
+            'เปลี่ยนธีม'
+          )}
 
-          <button type="button" class="wallet-pill"
-            data-act="balance" aria-label="แสดงหรือซ่อนเครดิต">
+          <button type="button"
+            class="wallet-pill"
+            data-act="balance"
+            aria-label="แสดงหรือซ่อนเครดิต">
+
             ${icon('wallet')}
+
             <strong id="headerBalance"></strong>
+
             ${icon('eye')}
           </button>
 
-          <button type="button" id="notificationBell"
-            class="icon-btn" data-act="notifications"
+          <button type="button"
+            id="notificationBell"
+            class="icon-btn"
+            data-act="notifications"
             aria-label="การแจ้งเตือน">
             ${icon('bell')}
           </button>
 
-          <button type="button" class="avatar"
-            data-act="account" aria-label="บัญชีของฉัน">
+          <button type="button"
+            class="avatar"
+            data-act="account"
+            aria-label="บัญชีของฉัน">
             ${initial()}
           </button>
         </div>
@@ -1879,87 +2255,118 @@ function shell() {
       <main class="content" id="mainContent"></main>
     </div>
 
-    <button type="button" class="floating"
-      data-act="nav" data-id="support" aria-label="ติดต่อแอดมิน">
+    <button type="button"
+      class="floating"
+      data-act="nav"
+      data-id="support"
+      aria-label="ติดต่อแอดมิน">
       ${icon('message-circle')}
-    </button>`;
+    </button>
+  `;
 }
 
 function toggleSidebar(force) {
   if (!$('sidebar')) return;
 
-  state.sidebar=force===undefined ? !state.sidebar : force;
-  $('sidebar').classList.toggle('open',state.sidebar);
-  $('overlay').hidden=!state.sidebar;
+  state.sidebar = force === undefined
+    ? !state.sidebar
+    : force;
+
+  $('sidebar').classList.toggle(
+    'open',state.sidebar
+  );
+
+  $('overlay').hidden = !state.sidebar;
 }
 
 async function go(page,preserve=false) {
-  if (state.me && page==='home') page='dashboard';
-  if (state.me && page==='publicServices') page='services';
+  if (state.me && page === 'home') {
+    page = 'dashboard';
+  }
 
-  if (!state.me && !['home','publicServices'].includes(page)) {
+  if (state.me && page === 'publicServices') {
+    page = 'services';
+  }
+
+  if (
+    !state.me &&
+    !['home','publicServices'].includes(page)
+  ) {
     authModal(false);
     return;
   }
 
-  if (page.startsWith('admin') && state.me?.role!=='admin') {
+  if (
+    page.startsWith('admin') &&
+    state.me?.role !== 'admin'
+  ) {
     toast('คุณไม่มีสิทธิ์เข้าถึงส่วนนี้',true);
     return;
   }
 
-  const seq=++state.sequence;
+  const seq = ++state.sequence;
 
   toggleSidebar(false);
-  state.page=page;
-  state.data=null;
-  state.listPage=0;
+
+  state.page = page;
+  state.data = null;
+  state.listPage = 0;
 
   if (!preserve) {
-    state.platform='All';
-    state.category='';
-    state.service='';
-    state.search='';
-    state.listSearch='';
+    state.platform = 'All';
+    state.category = '';
+    state.service = '';
+    state.search = '';
+    state.listSearch = '';
   }
 
   window.scrollTo(0,0);
 
-  if (page==='home') {
-    $('app').innerHTML=landing();
+  if (page === 'home') {
+    $('app').innerHTML = landing();
     icons();
     return;
   }
 
-  if (page==='publicServices') {
-    $('app').innerHTML=`${publicHeader()}
+  if (page === 'publicServices') {
+    $('app').innerHTML = `
+      ${publicHeader()}
+
       <main class="landing">
         ${heading('รายการบริการ','บริการที่เปิดจำหน่าย')}
         <div id="mainContent">${loading()}</div>
-      </main>`;
+      </main>
+    `;
+
   } else {
-    $('app').innerHTML=shell();
-    $('mainContent').innerHTML=loading();
+    $('app').innerHTML = shell();
+
+    $('mainContent').innerHTML = loading();
   }
 
   updateHeader();
 
   try {
-    const result=await api(pageAPI[page]);
+    const result = await api(pageAPI[page]);
 
-    if (seq!==state.sequence) return;
+    if (seq !== state.sequence) return;
 
-    state.data=result;
+    state.data = result;
 
-    if (page==='dashboard') state.me=result;
+    if (page === 'dashboard') {
+      state.me = result;
+    }
 
-    if (['order','services','publicServices'].includes(page)) {
-      state.services=result;
+    if (
+      ['order','services','publicServices'].includes(page)
+    ) {
+      state.services = result;
     }
 
     renderPage();
 
-  } catch(error) {
-    if (seq!==state.sequence) return;
+  } catch (error) {
+    if (seq !== state.sequence) return;
 
     if (state.token && authError(error)) {
       clearSession();
@@ -1968,48 +2375,58 @@ async function go(page,preserve=false) {
       return;
     }
 
-    $('mainContent').innerHTML=`
+    $('mainContent').innerHTML = `
       <div class="card center stack">
         <div class="icon-box" style="margin:auto">
           ${icon('alert-circle')}
         </div>
+
         <h3>ไม่สามารถโหลดข้อมูลได้</h3>
+
         <p class="muted">${esc(error.message)}</p>
+
         ${btn('ลองใหม่','reload','refresh-cw')}
-      </div>`;
+      </div>
+    `;
 
     icons();
   }
 }
 
 function renderPage() {
-  const main=$('mainContent');
+  const main = $('mainContent');
 
   if (!main) return;
 
-  const pages={
+  const pages = {
     dashboard:dashboardPage,
     order:orderPage,
-    services:()=>catalogPage(false),
-    publicServices:()=>catalogPage(false),
-    orders:()=>ordersPage(false),
+    services:() => catalogPage(false),
+    publicServices:() => catalogPage(false),
+    orders:() => ordersPage(false),
     topup:topupPage,
-    support:()=>supportPage(false),
+    support:() => supportPage(false),
     admin:adminPage,
-    adminServices:()=>catalogPage(true),
-    adminOrders:()=>ordersPage(true),
+    adminServices:() => catalogPage(true),
+    adminOrders:() => ordersPage(true),
     adminTopups:adminTopupsPage,
     adminUsers:adminUsersPage,
-    adminTickets:()=>supportPage(true),
+    adminTickets:() => supportPage(true),
     adminSettings:settingsPage
   };
 
-  main.innerHTML=pages[state.page]
-    ? pages[state.page]() : empty();
+  main.innerHTML = pages[state.page]
+    ? pages[state.page]()
+    : empty();
 
-  if (state.page==='order') updateOrderFilters();
+  if (state.page === 'order') {
+    updateOrderFilters();
+  }
 
-  if (['services','publicServices','adminServices'].includes(state.page)) {
+  if (
+    ['services','publicServices','adminServices']
+      .includes(state.page)
+  ) {
     renderCatalog();
   }
 
@@ -2022,66 +2439,149 @@ function renderPage() {
  *********************************************************/
 
 function dashboardPage() {
-  const me=state.me;
+  const me = state.me;
 
-  return `<div class="stack">
-    ${heading('สวัสดี, '+me.name,'ภาพรวมบัญชีของคุณ',
-      btn('รีเฟรช','reload','refresh-cw','outline'))}
+  return `
+    <div class="stack">
+      ${heading(
+        'สวัสดี, ' + me.name,
+        'ภาพรวมบัญชีของคุณ',
+        btn('รีเฟรช','reload','refresh-cw','outline')
+      )}
 
-    ${notice(state.settings.announcement,'megaphone')}
+      ${notice(state.settings.announcement,'megaphone')}
 
-    <div class="row wrap">
-      ${btn('ภาพรวม','tab','layout-dashboard',
-        state.tab==='overview'?'primary':'outline','overview')}
-      ${btn('สถิติบัญชี','tab','chart-column',
-        state.tab==='advanced'?'primary':'outline','advanced')}
-    </div>
+      <div class="row wrap">
+        ${btn(
+          'ภาพรวม',
+          'tab',
+          'layout-dashboard',
+          state.tab === 'overview' ? 'primary' : 'outline',
+          'overview'
+        )}
 
-    <div class="grid4">
-      ${stat('เครดิตคงเหลือ',
-        state.balanceHidden?'••••••':money(me.balance),'wallet','green')}
-      ${stat('ยอดเติมเงินสะสม',money(me.totalTopup),'coins','purple')}
-      ${stat('ยอดใช้จ่าย',money(me.spent),'chart-column','blue')}
-      ${stat('คำสั่งซื้อทั้งหมด',count(me.orderCount),'shopping-bag')}
-    </div>
-
-    ${state.tab==='advanced' ? `
-      <div class="grid2">
-        ${stat('ค่าใช้จ่ายเฉลี่ยต่อออเดอร์',
-          money(me.orderCount?me.spent/me.orderCount:0),'calculator')}
-        ${stat('ระดับสมาชิก',
-          me.role==='admin'?'ผู้ดูแลระบบ':'สมาชิกทั่วไป','crown','purple')}
+        ${btn(
+          'สถิติบัญชี',
+          'tab',
+          'chart-column',
+          state.tab === 'advanced' ? 'primary' : 'outline',
+          'advanced'
+        )}
       </div>
-    ` : ''}
 
-    <section class="card stack">
-      <h2>เริ่มต้นใช้งาน</h2>
-      <div class="grid2 form-grid">
-        ${btn('สั่งซื้อบริการ','nav','shopping-bag','primary','order')}
-        ${btn('เติมเงิน','nav','wallet','pink','topup')}
-        ${btn('ประวัติคำสั่งซื้อ','nav','clipboard-list','outline','orders')}
-        ${btn('ติดต่อแอดมิน','nav','headset','outline','support')}
+      <div class="grid4">
+        ${stat(
+          'เครดิตคงเหลือ',
+          state.balanceHidden
+            ? '••••••'
+            : money(me.balance),
+          'wallet',
+          'green'
+        )}
+
+        ${stat(
+          'ยอดเติมเงินสะสม',
+          money(me.totalTopup),
+          'coins',
+          'purple'
+        )}
+
+        ${stat(
+          'ยอดใช้จ่าย',
+          money(me.spent),
+          'chart-column',
+          'blue'
+        )}
+
+        ${stat(
+          'คำสั่งซื้อทั้งหมด',
+          count(me.orderCount),
+          'shopping-bag'
+        )}
       </div>
-    </section>
 
-    ${importantNotice()}
-  </div>`;
+      ${state.tab === 'advanced' ? `
+        <div class="grid2">
+          ${stat(
+            'ค่าใช้จ่ายเฉลี่ยต่อออเดอร์',
+            money(me.orderCount
+              ? me.spent / me.orderCount
+              : 0
+            ),
+            'calculator'
+          )}
+
+          ${stat(
+            'ระดับสมาชิก',
+            me.role === 'admin'
+              ? 'ผู้ดูแลระบบ'
+              : 'สมาชิกทั่วไป',
+            'crown',
+            'purple'
+          )}
+        </div>
+      ` : ''}
+
+      <section class="card stack">
+        <h2>เริ่มต้นใช้งาน</h2>
+
+        <div class="grid2 form-grid">
+          ${btn(
+            'สั่งซื้อบริการ',
+            'nav',
+            'shopping-bag',
+            'primary',
+            'order'
+          )}
+
+          ${btn(
+            'เติมเงิน',
+            'nav',
+            'wallet',
+            'pink',
+            'topup'
+          )}
+
+          ${btn(
+            'ประวัติคำสั่งซื้อ',
+            'nav',
+            'clipboard-list',
+            'outline',
+            'orders'
+          )}
+
+          ${btn(
+            'ติดต่อแอดมิน',
+            'nav',
+            'headset',
+            'outline',
+            'support'
+          )}
+        </div>
+      </section>
+
+      ${importantNotice()}
+    </div>
+  `;
 }
 
 function importantNotice() {
-  return `<section class="card stack">
-    <div class="row">
-      <div class="icon-box">${icon('shield-alert')}</div>
-      <h2>ข้อควรทราบ</h2>
-    </div>
-    ${[
-      'ตรวจสอบลิงก์ จำนวน และราคาก่อนส่งคำสั่งซื้อ',
-      'ไม่ส่งคำสั่งซื้อซ้ำขณะที่ออเดอร์เดิมยังดำเนินการอยู่',
-      'ระยะเวลาและยอดที่ได้รับขึ้นอยู่กับเงื่อนไขบริการ',
-      'การซื้อยอดอาจขัดต่อข้อกำหนดของแพลตฟอร์มโซเชียลมีเดีย',
-      'หากพบปัญหา กรุณาติดต่อแอดมินพร้อมหมายเลขออเดอร์'
-    ].map(t=>notice(t,'info')).join('')}
-  </section>`;
+  return `
+    <section class="card stack">
+      <div class="row">
+        <div class="icon-box">${icon('shield-alert')}</div>
+        <h2>ข้อควรทราบ</h2>
+      </div>
+
+      ${[
+        'ตรวจสอบลิงก์ จำนวน และราคาก่อนส่งคำสั่งซื้อ',
+        'ไม่ส่งคำสั่งซื้อซ้ำขณะที่ออเดอร์เดิมยังดำเนินการอยู่',
+        'ระยะเวลาและยอดที่ได้รับขึ้นอยู่กับเงื่อนไขบริการ',
+        'การซื้อยอดอาจขัดต่อข้อกำหนดของแพลตฟอร์มโซเชียลมีเดีย',
+        'หากพบปัญหา กรุณาติดต่อแอดมินพร้อมหมายเลขออเดอร์'
+      ].map(t => notice(t,'info')).join('')}
+    </section>
+  `;
 }
 
 /*********************************************************
@@ -2089,118 +2589,166 @@ function importantNotice() {
  *********************************************************/
 
 function platformButtons() {
-  return platforms.map(([name,ico])=>`
+  return platforms.map(([name,ico]) => `
     <button type="button"
-      class="platform ${state.platform===name?'active':''}"
-      data-act="platform" data-id="${esc(name)}">
-      ${icon(ico)}${esc(name==='All'?'ทั้งหมด':name)}
+      class="platform ${state.platform === name ? 'active' : ''}"
+      data-act="platform"
+      data-id="${esc(name)}">
+
+      ${icon(ico)}
+      ${esc(name === 'All' ? 'ทั้งหมด' : name)}
     </button>
   `).join('');
 }
 
 function orderPage() {
-  return `<div class="stack">
-    ${heading('สั่งซื้อบริการ','เลือกบริการและตรวจสอบค่าบริการ',
-      btn('อัปเดตบริการ','reload','refresh-cw','outline'))}
+  return `
+    <div class="stack">
+      ${heading(
+        'สั่งซื้อบริการ',
+        'เลือกบริการและตรวจสอบค่าบริการ',
+        btn('อัปเดตบริการ','reload','refresh-cw','outline')
+      )}
 
-    <form id="orderForm" class="card">
-      <h2 class="mb-4">สร้างคำสั่งซื้อใหม่</h2>
+      <form id="orderForm" class="card">
+        <h2 class="mb-4">สร้างคำสั่งซื้อใหม่</h2>
 
-      <div id="platformButtons" class="platforms">
-        ${platformButtons()}
-      </div>
+        <div id="platformButtons" class="platforms">
+          ${platformButtons()}
+        </div>
 
-      <div class="field">
-        <label for="orderSearch">ค้นหาบริการ</label>
-        <input id="orderSearch" value="${esc(state.search)}"
-          placeholder="ค้นหาชื่อหรือรหัสบริการ">
-      </div>
+        <div class="field">
+          <label for="orderSearch">ค้นหาบริการ</label>
 
-      <div class="field">
-        <label for="categorySelect">หมวดหมู่</label>
-        <select id="categorySelect"></select>
-      </div>
+          <input id="orderSearch"
+            value="${esc(state.search)}"
+            placeholder="ค้นหาชื่อหรือรหัสบริการ">
+        </div>
 
-      <div class="field">
-        <label for="serviceSelect">บริการ</label>
-        <select id="serviceSelect" name="service" required></select>
-      </div>
+        <div class="field">
+          <label for="categorySelect">หมวดหมู่</label>
+          <select id="categorySelect"></select>
+        </div>
 
-      <div id="serviceInfo" class="mb-4"></div>
+        <div class="field">
+          <label for="serviceSelect">บริการ</label>
 
-      ${field('ลิงก์ / Username','link','','text',
-        'required maxlength="1000" placeholder="https://... หรือ @username"')}
+          <select id="serviceSelect"
+            name="service"
+            required>
+          </select>
+        </div>
 
-      <div class="field">
-        <label for="orderQuantity">จำนวน</label>
-        <input id="orderQuantity" name="quantity"
-          type="number" min="1" step="1" required>
-        <p id="quantityHint" class="muted small"></p>
-      </div>
+        <div id="serviceInfo" class="mb-4"></div>
 
-      <div class="price-box">
-        <p class="small muted">ยอดที่ต้องชำระ</p>
-        <div id="orderTotal" class="price">฿0.00</div>
-        <p id="balanceHint" class="small muted"></p>
-      </div>
+        ${field(
+          'ลิงก์ / Username',
+          'link',
+          '',
+          'text',
+          'required maxlength="1000" placeholder="https://... หรือ @username"'
+        )}
 
-      ${check('ยืนยันรายละเอียด ลิงก์ จำนวน และค่าบริการ')}
+        <div class="field">
+          <label for="orderQuantity">จำนวน</label>
 
-      <button id="orderSubmit" type="submit"
-        class="btn primary block" disabled>
-        ${icon('shopping-bag')} ยืนยันคำสั่งซื้อ
-      </button>
-    </form>
+          <input id="orderQuantity"
+            name="quantity"
+            type="number"
+            min="1"
+            step="1"
+            required>
 
-    ${importantNotice()}
-  </div>`;
+          <p id="quantityHint" class="muted small"></p>
+        </div>
+
+        <div class="price-box">
+          <p class="small muted">ยอดที่ต้องชำระ</p>
+
+          <div id="orderTotal" class="price">฿0.00</div>
+
+          <p id="balanceHint" class="small muted"></p>
+        </div>
+
+        ${check('ยืนยันรายละเอียด ลิงก์ จำนวน และค่าบริการ')}
+
+        <button id="orderSubmit"
+          type="submit"
+          class="btn primary block"
+          disabled>
+
+          ${icon('shopping-bag')} ยืนยันคำสั่งซื้อ
+        </button>
+      </form>
+
+      ${importantNotice()}
+    </div>
+  `;
 }
 
 function candidates() {
-  const query=state.search.toLowerCase();
+  const query = state.search.toLowerCase();
 
-  return state.services.filter(s=>
-    (state.platform==='All' || s.platform===state.platform) &&
-    `${s.id} ${s.name} ${s.category}`.toLowerCase().includes(query)
+  return state.services.filter(s =>
+    (state.platform === 'All' ||
+      s.platform === state.platform) &&
+
+    `${s.id} ${s.name} ${s.category}`
+      .toLowerCase()
+      .includes(query)
   );
 }
 
 function currentService() {
-  return state.services.find(s=>s.id===state.service);
+  return state.services.find(
+    s => s.id === state.service
+  );
 }
 
 function updateOrderFilters() {
-  const categories=[...new Set(candidates().map(s=>s.category))];
+  const categories = [
+    ...new Set(candidates().map(s => s.category))
+  ];
 
   if (!categories.includes(state.category)) {
-    state.category=categories[0] || '';
+    state.category = categories[0] || '';
   }
 
-  $('categorySelect').innerHTML=categories.length
-    ? categories.map(c=>`
-      <option value="${esc(c)}" ${c===state.category?'selected':''}>
+  $('categorySelect').innerHTML = categories.length
+    ? categories.map(c => `
+      <option value="${esc(c)}"
+        ${c === state.category ? 'selected' : ''}>
         ${esc(c)}
       </option>
-    `).join('') : '<option value="">ไม่พบหมวดหมู่</option>';
+    `).join('')
+    : '<option value="">ไม่พบหมวดหมู่</option>';
 
-  $('platformButtons').innerHTML=platformButtons();
+  $('platformButtons').innerHTML = platformButtons();
 
   updateOrderServices();
 }
 
 function updateOrderServices() {
-  const list=candidates().filter(s=>s.category===state.category);
+  const list = candidates().filter(
+    s => s.category === state.category
+  );
 
-  if (!list.some(s=>s.id===state.service && s.canOrder)) {
-    state.service=list.find(s=>s.canOrder)?.id || '';
+  if (
+    !list.some(s => s.id === state.service && s.canOrder)
+  ) {
+    state.service = list.find(
+      s => s.canOrder
+    )?.id || '';
   }
 
-  $('serviceSelect').innerHTML=`
+  $('serviceSelect').innerHTML = `
     <option value="">เลือกบริการ</option>
-    ${list.map(s=>`
+
+    ${list.map(s => `
       <option value="${esc(s.id)}"
-        ${s.id===state.service?'selected':''}
-        ${s.canOrder?'':'disabled'}>
+        ${s.id === state.service ? 'selected' : ''}
+        ${s.canOrder ? '' : 'disabled'}>
+
         ${esc(s.id)} · ${esc(s.name)} · ${rate(s.rate)}/1K
       </option>
     `).join('')}
@@ -2210,32 +2758,40 @@ function updateOrderServices() {
 }
 
 function updateServiceInfo() {
-  const s=currentService();
-  const input=$('orderQuantity');
+  const s = currentService();
+  const input = $('orderQuantity');
 
   if (!s?.canOrder) {
-    $('serviceInfo').innerHTML=empty('ยังไม่มีบริการที่พร้อมสั่งซื้อ');
-    $('quantityHint').textContent='กรุณาเลือกบริการ';
-    input.value='';
-    input.disabled=true;
+    $('serviceInfo').innerHTML =
+      empty('ยังไม่มีบริการที่พร้อมสั่งซื้อ');
+
+    $('quantityHint').textContent =
+      'กรุณาเลือกบริการ';
+
+    input.value = '';
+    input.disabled = true;
+
     updatePrice();
     return;
   }
 
-  input.disabled=false;
-  input.min=s.min;
-  input.max=s.max;
+  input.disabled = false;
+  input.min = s.min;
+  input.max = s.max;
 
   if (
     !Number.isInteger(Number(input.value)) ||
-    Number(input.value)<s.min ||
-    Number(input.value)>s.max
-  ) input.value=s.min;
+    Number(input.value) < s.min ||
+    Number(input.value) > s.max
+  ) {
+    input.value = s.min;
+  }
 
-  $('serviceInfo').innerHTML=`
+  $('serviceInfo').innerHTML = `
     <div class="soft stack">
       <div class="row">
         <div class="icon-box">${icon('sparkles')}</div>
+
         <div class="grow">
           <strong>รายละเอียดบริการ</strong>
           <p class="small muted">${esc(s.name)}</p>
@@ -2264,12 +2820,13 @@ function updateServiceInfo() {
         </div>
       </div>
 
-      <p class="message small">${esc(
-        s.description || 'ไม่มีรายละเอียดเพิ่มเติม'
-      )}</p>
-    </div>`;
+      <p class="message small">
+        ${esc(s.description || 'ไม่มีรายละเอียดเพิ่มเติม')}
+      </p>
+    </div>
+  `;
 
-  $('quantityHint').textContent=
+  $('quantityHint').textContent =
     `จำนวน ${count(s.min)} – ${count(s.max)} หน่วย`;
 
   updatePrice();
@@ -2280,179 +2837,447 @@ function quote(service,quantity) {
   if (
     !service?.canOrder ||
     !Number.isSafeInteger(quantity) ||
-    quantity<service.min ||
-    quantity>service.max
+    quantity < service.min ||
+    quantity > service.max
   ) return 0;
 
-  const charge=Math.ceil(
-    service.rate*quantity/1000*100-0.00000001
+  const charge = Math.ceil(
+    service.rate * quantity / 1000 * 100 - 0.00000001
   );
 
-  return Number.isSafeInteger(charge) && charge>0 ? charge : 0;
+  return Number.isSafeInteger(charge) && charge > 0
+    ? charge : 0;
 }
 
 function updatePrice() {
   if (!$('orderQuantity')) return;
 
-  const charge=quote(
-    currentService(),Number($('orderQuantity').value)
+  const charge = quote(
+    currentService(),
+    Number($('orderQuantity').value)
   );
 
-  $('orderTotal').textContent=money(charge);
+  $('orderTotal').textContent = money(charge);
 
-  $('balanceHint').textContent=charge>state.me.balance
-    ? 'เครดิตไม่เพียงพอ กรุณาเติมเงิน'
-    : 'เครดิตคงเหลือ '+money(state.me.balance);
+  $('balanceHint').textContent =
+    charge > state.me.balance
 
-  $('orderSubmit').disabled=
-    state.busy || !charge || charge>state.me.balance;
+      ? 'เครดิตไม่เพียงพอ กรุณาเติมเงิน'
+      : 'เครดิตคงเหลือ ' + money(state.me.balance);
+
+  $('orderSubmit').disabled =
+    state.busy ||
+    !charge ||
+    charge > state.me.balance;
 }
 
 /*********************************************************
- * 09 — CATALOG & ADMIN SERVICE EDITOR
+ * 09 — SERVICE CATALOG
  *********************************************************/
+
+function serviceEnabled(value) {
+  return value === true ||
+    ['true','1','yes','on'].includes(
+      String(value ?? '').trim().toLowerCase()
+    );
+}
 
 function catalogPage(admin) {
   return `
     ${heading(
-      admin?'จัดการบริการ':'รายการบริการ',
-      admin?'เลือกบริการที่ต้องการเปิดขาย':'ตรวจสอบราคาและเงื่อนไข',
+      admin ? 'จัดการบริการ' : 'รายการบริการ',
+
+      admin
+        ? 'เลือกบริการที่ต้องการเปิดขาย'
+        : 'ตรวจสอบราคาและเงื่อนไข',
+
       btn('อัปเดต','reload','refresh-cw','outline')
     )}
 
     <section class="card stack">
 
       ${admin ? notice(
-        'บริการใหม่จะถูกซ่อนไว้จนกว่าผู้ดูแลจะเปิดขาย','info'
+        'บริการใหม่จะถูกซ่อนไว้จนกว่าผู้ดูแลจะเปิดขาย',
+        'info'
       ) : ''}
 
       <div class="field">
         <label for="catalogSearch">ค้นหาบริการ</label>
-        <input id="catalogSearch" value="${esc(state.listSearch)}"
+
+        <input id="catalogSearch"
+          value="${esc(state.listSearch)}"
           placeholder="รหัส / ชื่อ / หมวดหมู่">
       </div>
 
       <div class="field">
         <label for="catalogPlatform">แพลตฟอร์ม</label>
+
         <select id="catalogPlatform">
-          ${platforms.map(([p])=>`
+          ${platforms.map(([p]) => `
             <option value="${esc(p)}"
-              ${state.platform===p?'selected':''}>
-              ${esc(p==='All'?'ทั้งหมด':p)}
-            </option>`).join('')}
+              ${state.platform === p ? 'selected' : ''}>
+
+              ${esc(p === 'All' ? 'ทั้งหมด' : p)}
+            </option>
+          `).join('')}
         </select>
       </div>
 
       <strong id="catalogCount"></strong>
+
       <div id="catalogList"></div>
+
       <div id="catalogPages" class="between wrap"></div>
-    </section>`;
+    </section>
+  `;
 }
 
 function renderCatalog() {
-  const admin=state.page==='adminServices';
-  const list=admin?state.data:state.services;
-  const q=state.listSearch.toLowerCase();
+  const admin = state.page === 'adminServices';
 
-  const filtered=list.filter(s=>
-    (state.platform==='All'||state.platform===s.platform) &&
-    `${s.id} ${s.name} ${s.category}`.toLowerCase().includes(q)
+  const list = admin ? state.data : state.services;
+
+  const q = state.listSearch.toLowerCase();
+
+  const filtered = list.filter(s =>
+    (state.platform === 'All' ||
+      state.platform === s.platform) &&
+
+    `${s.id} ${s.name} ${s.category}`
+      .toLowerCase()
+      .includes(q)
   );
 
-  const size=30;
-  const pages=Math.max(1,Math.ceil(filtered.length/size));
+  const size = 30;
 
-  state.listPage=Math.max(0,Math.min(state.listPage,pages-1));
+  const pages = Math.max(
+    1,Math.ceil(filtered.length / size)
+  );
 
-  $('catalogCount').textContent=count(filtered.length)+' รายการ';
+  state.listPage = Math.max(
+    0,Math.min(state.listPage,pages - 1)
+  );
 
-  $('catalogList').innerHTML=table(
+  $('catalogCount').textContent =
+    count(filtered.length) + ' รายการ';
+
+  $('catalogList').innerHTML = table(
     admin
       ? ['บริการ','ต้นทุน / 1K','ราคาขาย / 1K','สถานะ','จัดการ']
       : ['บริการ','ราคา / 1K','ขั้นต่ำ','สูงสุด','เลือก'],
-    filtered.slice(state.listPage*size,(state.listPage+1)*size)
-      .map(s=>{
-        const name=`<strong>${esc(s.id)} · ${esc(s.name)}</strong>
-          <p class="small muted">${esc(s.category)}</p>
-          ${!s.canOrder?'<p class="small bad-text">ประเภทนี้ยังไม่รองรับการสั่งซื้อ</p>':''}`;
 
-        return admin ? [
-          name,
-          esc(s.cost ?? '—'),
-          rate(s.rate),
-          s.enabled
-            ? '<span class="status good">เปิดขาย</span>'
-            : '<span class="status">ซ่อนอยู่</span>',
-          btn('แก้ไข','editService','pencil','pink mini',s.id)
-        ] : [
-          name,
-          rate(s.rate),
-          count(s.min),
-          count(s.max),
-          s.canOrder
-            ? btn('เลือก','chooseService','arrow-right','pink mini',s.id)
-            : 'ไม่พร้อม'
-        ];
-      })
+    filtered.slice(
+      state.listPage * size,
+      (state.listPage + 1) * size
+    ).map(s => {
+      const name = `
+        <strong>${esc(s.id)} · ${esc(s.name)}</strong>
+
+        <p class="small muted">${esc(s.category)}</p>
+
+        ${!s.canOrder
+          ? '<p class="small bad-text">ประเภทนี้ยังไม่รองรับการสั่งซื้อ</p>'
+          : ''}
+      `;
+
+      return admin ? [
+        name,
+
+        esc(s.cost ?? '—'),
+
+        rate(s.rate),
+
+        serviceEnabled(s.enabled)
+          ? '<span class="status good">เปิดขาย</span>'
+          : '<span class="status">ซ่อนอยู่</span>',
+
+        btn(
+          'แก้ไข','editService','pencil','pink mini',s.id
+        )
+
+      ] : [
+        name,
+        rate(s.rate),
+        count(s.min),
+        count(s.max),
+
+        s.canOrder
+          ? btn(
+              'เลือก',
+              'chooseService',
+              'arrow-right',
+              'pink mini',
+              s.id
+            )
+          : 'ไม่พร้อม'
+      ];
+    })
   );
 
-  $('catalogPages').innerHTML=`
-    ${btn('ก่อนหน้า','previous','chevron-left','outline mini')}
-    <span class="small muted">หน้า ${state.listPage+1} / ${pages}</span>
-    ${btn('ถัดไป','next','chevron-right','outline mini')}`;
+  $('catalogPages').innerHTML = `
+    ${btn(
+      'ก่อนหน้า','previous','chevron-left','outline mini'
+    )}
 
-  $('catalogPages').querySelector('[data-act="previous"]').disabled=
-    state.listPage===0;
+    <span class="small muted">
+      หน้า ${state.listPage + 1} / ${pages}
+    </span>
 
-  $('catalogPages').querySelector('[data-act="next"]').disabled=
-    state.listPage>=pages-1;
+    ${btn(
+      'ถัดไป','next','chevron-right','outline mini'
+    )}
+  `;
+
+  $('catalogPages')
+    .querySelector('[data-act="previous"]')
+    .disabled = state.listPage === 0;
+
+  $('catalogPages')
+    .querySelector('[data-act="next"]')
+    .disabled = state.listPage >= pages - 1;
 
   icons();
 }
 
 function findData(id) {
   return Array.isArray(state.data)
-    ? state.data.find(r=>String(r.id)===String(id)) : null;
-}
-
-function editService(id) {
-  const s=findData(id);
-
-  if (!s) return;
-
-  modal('แก้ไขบริการ #'+id,`
-    <div class="soft mb-4">
-      <p class="small muted">ชื่อบริการต้นฉบับ</p>
-      <strong>${esc(s.originalName)}</strong>
-      <p>ต้นทุน: ${esc(s.cost ?? '—')}</p>
-      <p>ราคาขาย: ${rate(s.rate)} / 1,000</p>
-    </div>
-
-    <form id="serviceForm">
-      <input type="hidden" name="id" value="${esc(id)}">
-
-      ${check('เปิดขายบนเว็บไซต์','enabled',s.enabled,false)}
-
-      ${field('ชื่อบริการ','name',s.name,'text','required maxlength="300"')}
-      ${field('แพลตฟอร์ม','platform',s.platform)}
-      ${field('หมวดหมู่','category',s.category)}
-      ${area('รายละเอียด','description',s.description)}
-      ${field('เปอร์เซ็นต์บวกราคาเฉพาะบริการ','markup',
-        s.customMarkup,'number',
-        'min="0" max="10000" step="0.01" placeholder="ใช้ค่าหลักของเว็บไซต์"')}
-
-      ${submitBtn('บันทึกบริการ','save')}
-    </form>`);
+    ? state.data.find(
+        r => String(r.id) === String(id)
+      )
+    : null;
 }
 
 /*********************************************************
- * 10 — ORDER HISTORY & REFILL
+ * 10 — ADMIN SERVICE EDITOR (V2.1 FIX)
+ *********************************************************/
+
+function editService(id) {
+  const s = findData(id);
+
+  if (!s) return;
+
+  const enabled = serviceEnabled(s.enabled);
+
+  modal('แก้ไขบริการ #' + id,`
+    <div class="soft mb-4">
+      <p class="small muted">ชื่อบริการต้นฉบับ</p>
+
+      <strong>${esc(s.originalName)}</strong>
+
+      <p>ต้นทุน: ${esc(s.cost ?? '—')}</p>
+
+      <p>
+        ราคาขาย: ${rate(s.rate)} / 1,000
+      </p>
+    </div>
+
+    <form id="serviceForm">
+
+      <input type="hidden"
+        name="id"
+        value="${esc(id)}">
+
+      <label class="check">
+        <input id="serviceEnabled"
+          type="checkbox"
+          name="enabled"
+          ${enabled ? 'checked' : ''}>
+
+        <span>เปิดขายบนเว็บไซต์</span>
+      </label>
+
+      ${field(
+        'ชื่อบริการ',
+        'name',
+        s.name,
+        'text',
+        'required maxlength="300"'
+      )}
+
+      ${field('แพลตฟอร์ม','platform',s.platform)}
+
+      ${field('หมวดหมู่','category',s.category)}
+
+      ${area(
+        'รายละเอียด',
+        'description',
+        s.description
+      )}
+
+      ${field(
+        'เปอร์เซ็นต์บวกราคาเฉพาะบริการ',
+        'markup',
+        s.customMarkup ?? '',
+        'number',
+        'min="0" max="10000" step="any" placeholder="ใช้ค่าหลักของเว็บไซต์"'
+      )}
+
+      <div id="serviceSaveError"
+        class="notice warning small mb-4"
+        role="alert"
+        hidden>
+      </div>
+
+      ${submitBtn('บันทึกบริการ','save')}
+    </form>
+  `);
+}
+
+// อ่านค่าจากฟอร์มโดยตรงและรอการยืนยันจาก Backend
+async function saveServiceChanges(form) {
+  const id = String(
+    form.elements.namedItem('id').value
+  ).trim();
+
+  const existing = findData(id);
+
+  if (!existing) {
+    throw new Error('ไม่พบข้อมูลบริการ');
+  }
+
+  const errorBox = $('serviceSaveError');
+
+  if (errorBox) {
+    errorBox.hidden = true;
+    errorBox.textContent = '';
+  }
+
+  const payload = {
+    id,
+
+    enabled:form.elements
+      .namedItem('enabled')
+      .checked === true,
+
+    name:form.elements
+      .namedItem('name').value.trim(),
+
+    platform:form.elements
+      .namedItem('platform').value.trim(),
+
+    category:form.elements
+      .namedItem('category').value.trim(),
+
+    description:form.elements
+      .namedItem('description').value.trim(),
+
+    markup:form.elements
+      .namedItem('markup').value.trim()
+  };
+
+  if (!payload.name) {
+    throw new Error('กรุณากรอกชื่อบริการ');
+  }
+
+  if (
+    payload.markup !== '' &&
+    (
+      !Number.isFinite(Number(payload.markup)) ||
+      Number(payload.markup) < 0 ||
+      Number(payload.markup) > 10000
+    )
+  ) {
+    throw new Error('เปอร์เซ็นต์บวกราคาไม่ถูกต้อง');
+  }
+
+  try {
+    const saved = await api(
+      'adminSaveService',payload
+    );
+
+    if (
+      !saved ||
+      saved.saved !== true ||
+      String(saved.id) !== id ||
+      serviceEnabled(saved.enabled) !== payload.enabled
+    ) {
+      throw new Error(
+        'ไม่พบผลยืนยันการบันทึก กรุณาตรวจสอบว่า Backend เป็น V2.1'
+      );
+    }
+
+    const markup = saved.markup === ''
+      ? Number(existing.defaultMarkup)
+      : Number(saved.markup);
+
+    const newRate = existing.baseRate === null
+      ? null
+      : Number(existing.baseRate) * (1 + markup / 100);
+
+    const updated = {
+      ...existing,
+
+      enabled:serviceEnabled(saved.enabled),
+
+      name:saved.name || existing.originalName,
+
+      description:saved.description ||
+        existing.originalDescription || '',
+
+      platform:saved.platform ||
+        existing.originalPlatform || 'Other',
+
+      category:saved.category ||
+        existing.originalCategory || 'ทั่วไป',
+
+      customMarkup:saved.markup,
+
+      markup,
+
+      rate:Number.isFinite(newRate)
+        ? newRate
+        : null,
+
+      updated:saved.updated
+    };
+
+    updated.canOrder =
+      /^default$/i.test(updated.type) &&
+      Number.isFinite(updated.rate) &&
+      updated.rate > 0 &&
+      Number.isSafeInteger(updated.min) &&
+      Number.isSafeInteger(updated.max) &&
+      updated.min > 0 &&
+      updated.max >= updated.min;
+
+    // อัปเดตรายการบนหน้าหลังบ้านทันที
+    // ไม่ต้องรอการโหลด Provider API ซ้ำ
+    const index = state.data.findIndex(
+      s => String(s.id) === id
+    );
+
+    if (index !== -1) {
+      state.data[index] = updated;
+    }
+
+    closeModal();
+
+    renderCatalog();
+
+    toast(
+      updated.enabled
+        ? 'บันทึกบริการสำเร็จ เปิดขายบนเว็บไซต์แล้ว'
+        : 'บันทึกบริการสำเร็จ ซ่อนบริการแล้ว'
+    );
+
+  } catch (error) {
+    if (errorBox && errorBox.isConnected) {
+      errorBox.textContent = error.message;
+      errorBox.hidden = false;
+    }
+
+    throw error;
+  }
+}
+
+/*********************************************************
+ * 11 — ORDER HISTORY
  *********************************************************/
 
 function ordersPage(admin) {
   return `
     ${heading(
-      admin?'จัดการคำสั่งซื้อ':'ประวัติคำสั่งซื้อ',
+      admin ? 'จัดการคำสั่งซื้อ' : 'ประวัติคำสั่งซื้อ',
       'ติดตามสถานะและรายละเอียดรายการ',
       btn('รีเฟรช','reload','refresh-cw','outline')
     )}
@@ -2460,45 +3285,101 @@ function ordersPage(admin) {
     <section class="card">
       ${table(
         ['ออเดอร์','บริการ','จำนวนเงิน','สถานะ','จัดการ'],
-        state.data.map(r=>[
-          `<strong>#${shortId(r.id)}</strong>
-           <p class="small muted">${date(r.created)}</p>
-           ${admin?`<p class="small">UID: ${shortId(r.uid)}</p>`:''}`,
 
-          `<strong>${esc(r.name)}</strong>
-           <p class="small muted">${count(r.quantity)} หน่วย</p>
-           ${r.parent?'<p class="small muted">รายการซื้อเติมยอด</p>':''}`,
+        state.data.map(r => [
+          `
+            <strong>#${shortId(r.id)}</strong>
 
-          `${money(r.charge)}
-           ${Number(r.refund)?`<p class="good-text small">คืน ${money(r.refund)}</p>`:''}`,
+            <p class="small muted">${date(r.created)}</p>
+
+            ${admin
+              ? `<p class="small">UID: ${shortId(r.uid)}</p>`
+              : ''}
+          `,
+
+          `
+            <strong>${esc(r.name)}</strong>
+
+            <p class="small muted">
+              ${count(r.quantity)} หน่วย
+            </p>
+
+            ${r.parent
+              ? '<p class="small muted">รายการซื้อเติมยอด</p>'
+              : ''}
+          `,
+
+          `
+            ${money(r.charge)}
+
+            ${Number(r.refund) ? `
+              <p class="good-text small">
+                คืน ${money(r.refund)}
+              </p>
+            ` : ''}
+          `,
 
           status(r.status),
 
-          `<div class="row wrap">
-            ${btn('รายละเอียด','orderDetails','eye','outline mini',r.id)}
-            ${btn('สถานะ',admin?'adminRefresh':'refreshOrder',
-              'refresh-cw','outline mini',r.id)}
-            ${admin
-              ? btn('จัดการ','resolveOrder','settings','pink mini',r.id)
-              : r.status==='COMPLETED'
-                ? btn('เติมยอด','refill','rotate-ccw','pink mini',r.id)
-                : ''}
-          </div>`
+          `
+            <div class="row wrap">
+              ${btn(
+                'รายละเอียด',
+                'orderDetails',
+                'eye',
+                'outline mini',
+                r.id
+              )}
+
+              ${btn(
+                'สถานะ',
+                admin ? 'adminRefresh' : 'refreshOrder',
+                'refresh-cw',
+                'outline mini',
+                r.id
+              )}
+
+              ${admin
+                ? btn(
+                    'จัดการ',
+                    'resolveOrder',
+                    'settings',
+                    'pink mini',
+                    r.id
+                  )
+
+                : r.status === 'COMPLETED'
+                  ? btn(
+                      'เติมยอด',
+                      'refill',
+                      'rotate-ccw',
+                      'pink mini',
+                      r.id
+                    )
+                  : ''
+              }
+            </div>
+          `
         ])
       )}
-    </section>`;
+    </section>
+  `;
 }
 
 function orderDetails(id) {
-  const r=findData(id);
+  const r = findData(id);
 
   if (!r) return;
 
   modal('รายละเอียดคำสั่งซื้อ',`
     <div class="stack">
+
       <div class="soft">
         <p class="small muted">หมายเลขออเดอร์</p>
-        <strong style="overflow-wrap:anywhere">${esc(r.id)}</strong>
+
+        <strong style="overflow-wrap:anywhere">
+          ${esc(r.id)}
+        </strong>
       </div>
 
       <div class="soft">
@@ -2508,263 +3389,442 @@ function orderDetails(id) {
 
       <div class="soft">
         <p class="small muted">ลิงก์</p>
-        <p style="overflow-wrap:anywhere">${esc(r.link)}</p>
+
+        <p style="overflow-wrap:anywhere">
+          ${esc(r.link)}
+        </p>
       </div>
 
-      ${r.upstream?`<div class="soft">
-        <p class="small muted">รหัสผู้ให้บริการ</p>${esc(r.upstream)}
-      </div>`:''}
+      ${r.upstream ? `
+        <div class="soft">
+          <p class="small muted">รหัสผู้ให้บริการ</p>
+          ${esc(r.upstream)}
+        </div>
+      ` : ''}
 
-      <div class="between"><span>สถานะ</span>${status(r.status)}</div>
-      <div class="between"><span>จำนวน</span><strong>${count(r.quantity)}</strong></div>
-      <div class="between"><span>ค่าบริการ</span><strong>${money(r.charge)}</strong></div>
-      <div class="between"><span>เครดิตคืน</span><strong>${money(r.refund)}</strong></div>
+      <div class="between">
+        <span>สถานะ</span>
+        ${status(r.status)}
+      </div>
+
+      <div class="between">
+        <span>จำนวน</span>
+        <strong>${count(r.quantity)}</strong>
+      </div>
+
+      <div class="between">
+        <span>ค่าบริการ</span>
+        <strong>${money(r.charge)}</strong>
+      </div>
+
+      <div class="between">
+        <span>เครดิตคืน</span>
+        <strong>${money(r.refund)}</strong>
+      </div>
+
       <p class="small muted">${esc(r.note)}</p>
-    </div>`);
+    </div>
+  `);
 }
 
 async function refillModal(id) {
-  const order=findData(id);
+  const order = findData(id);
 
-  if (!order || order.status!=='COMPLETED') {
+  if (!order || order.status !== 'COMPLETED') {
     throw new Error('ออเดอร์นี้ไม่สามารถเติมยอดได้');
   }
 
-  const services=await api('catalog');
-  const s=services.find(s=>s.id===String(order.service));
+  const services = await api('catalog');
+
+  const s = services.find(
+    s => s.id === String(order.service)
+  );
 
   if (!s?.canOrder) {
     throw new Error('บริการเดิมไม่พร้อมรับคำสั่งซื้อ');
   }
 
-  const max=Math.min(s.max,Number(order.quantity));
+  const max = Math.min(
+    s.max,Number(order.quantity)
+  );
 
-  if (max<s.min) throw new Error('จำนวนต่ำกว่าขั้นต่ำของบริการ');
+  if (max < s.min) {
+    throw new Error('จำนวนต่ำกว่าขั้นต่ำของบริการ');
+  }
 
-  state.refillService={...s,max};
-  state.refillOrder=order;
+  state.refillService = {...s,max};
+  state.refillOrder = order;
 
   modal('ซื้อเติมยอด',`
     <div class="stack">
       <strong>${esc(order.name)}</strong>
-      ${notice('ระบบจะสร้างคำสั่งซื้อใหม่และหักเครดิตตามจำนวนที่ระบุ ไม่ใช่การเติมฟรีภายใต้ประกัน')}
+
+      ${notice(
+        'ระบบจะสร้างคำสั่งซื้อใหม่และหักเครดิตตามจำนวนที่ระบุ ไม่ใช่การเติมฟรีภายใต้ประกัน'
+      )}
 
       <form id="refillForm">
-        ${field('จำนวนเติมยอด','quantity',s.min,'number',
-          `required min="${s.min}" max="${max}" step="1"`)}
+        ${field(
+          'จำนวนเติมยอด',
+          'quantity',
+          s.min,
+          'number',
+          `required min="${s.min}" max="${max}" step="1"`
+        )}
 
         <div class="price-box">
           <p class="small muted">ค่าบริการ</p>
-          <div class="price" id="refillTotal">${money(quote(s,s.min))}</div>
+
+          <div class="price" id="refillTotal">
+            ${money(quote(s,s.min))}
+          </div>
         </div>
 
         ${check('ยืนยันการซื้อเติมยอดและหักเครดิต')}
+
         ${submitBtn('ยืนยันเติมยอด','rotate-ccw')}
       </form>
-    </div>`);
+    </div>
+  `);
 }
 
 function resolveOrder(id) {
-  const r=findData(id);
+  const r = findData(id);
 
   if (!r) return;
 
-  modal('จัดการออเดอร์ #'+shortId(id),`
+  modal('จัดการออเดอร์ #' + shortId(id),`
     <div class="stack">
-      ${notice('ตรวจสอบผลจริงจากผู้ให้บริการก่อนเชื่อมรหัสหรือคืนเครดิต',
-        'alert-triangle','warning')}
+
+      ${notice(
+        'ตรวจสอบผลจริงจากผู้ให้บริการก่อนเชื่อมรหัสหรือคืนเครดิต',
+        'alert-triangle',
+        'warning'
+      )}
 
       <form id="resolveForm">
-        <input type="hidden" name="id" value="${esc(id)}">
+        <input type="hidden"
+          name="id"
+          value="${esc(id)}">
 
         <div class="field">
           <label>การดำเนินการ</label>
+
           <select name="operation">
-            <option value="attach">เชื่อมรหัสออเดอร์ผู้ให้บริการ</option>
-            <option value="refund">คืนเครดิต</option>
+            <option value="attach">
+              เชื่อมรหัสออเดอร์ผู้ให้บริการ
+            </option>
+
+            <option value="refund">
+              คืนเครดิต
+            </option>
           </select>
         </div>
 
-        ${field('รหัสออเดอร์ผู้ให้บริการ','upstream',r.upstream)}
-        ${field('จำนวนคืน (บาท)','amount',
-          (Number(r.charge)-Number(r.refund))/100,
-          'number','min="0" step="0.01"')}
+        ${field(
+          'รหัสออเดอร์ผู้ให้บริการ',
+          'upstream',
+          r.upstream
+        )}
+
+        ${field(
+          'จำนวนคืน (บาท)',
+          'amount',
+          (Number(r.charge) - Number(r.refund)) / 100,
+          'number',
+          'min="0" step="0.01"'
+        )}
 
         ${area('หมายเหตุ','note')}
+
         ${check('ยืนยันว่าได้ตรวจสอบผลจากผู้ให้บริการแล้ว')}
+
         ${submitBtn('บันทึก','save')}
       </form>
-    </div>`);
+    </div>
+  `);
 }
 
 /*********************************************************
- * 11 — TOPUP PAGE
+ * 12 — TOPUP
  *********************************************************/
 
 function topupPage() {
-  const s=state.settings;
+  const s = state.settings;
 
-  return `<div class="stack">
-    ${heading('เติมเงิน','เติมเครดิตสำหรับสั่งซื้อบริการ')}
+  return `
+    <div class="stack">
+      ${heading(
+        'เติมเงิน',
+        'เติมเครดิตสำหรับสั่งซื้อบริการ'
+      )}
 
-    <div class="grid2 form-grid">
+      <div class="grid2 form-grid">
 
-      <section class="card stack">
-        <div class="row">
-          <div class="icon-box green">${icon('landmark')}</div>
-          <h2>บัญชีสำหรับโอนเงิน</h2>
-        </div>
+        <section class="card stack">
+          <div class="row">
+            <div class="icon-box green">
+              ${icon('landmark')}
+            </div>
 
-        <div class="bank stack">
-          <strong>${esc(s.bankName)}</strong>
-          <p class="small">เลขบัญชีธนาคาร</p>
-
-          <div class="bank-number">${esc(s.bankAccount)}</div>
-
-          ${s.accountName
-            ? `<p>ชื่อบัญชี: ${esc(s.accountName)}</p>`
-            : '<p class="small">โปรดตรวจสอบชื่อผู้รับกับแอดมินก่อนโอน</p>'}
-
-          ${btn('คัดลอกเลขบัญชี','copyBank','copy','outline block')}
-        </div>
-
-        ${notice('ตรวจสอบเลขบัญชีและจำนวนเงินให้ถูกต้องก่อนโอน และห้ามใช้หลักฐานซ้ำ')}
-
-        <div class="soft between">
-          <span>เครดิตปัจจุบัน</span>
-          <strong class="good-text">${money(state.me.balance)}</strong>
-        </div>
-      </section>
-
-      <form id="topupForm" class="card">
-        <div class="row mb-5">
-          <div class="icon-box">${icon('wallet')}</div>
-          <h2>เติมเงินเข้าบัญชี</h2>
-        </div>
-
-        ${field('จำนวนเงิน (บาท)','amount','','number',
-          `required min="${Number(s.minimumTopup)}"
-          max="${Number(s.maximumTopup)}" step="0.01"
-          placeholder="ระบุจำนวนเงิน"`)}
-
-        <div class="amount-options">
-          ${[50,100,300,500].filter(a=>
-            a>=Number(s.minimumTopup)&&a<=Number(s.maximumTopup)
-          ).map(a=>btn('฿'+a,'amount','','pink mini',a)).join('')}
-        </div>
-
-        <p class="small muted mb-4">
-          ขั้นต่ำ ${esc(s.minimumTopup)} บาท
-          · สูงสุด ${esc(s.maximumTopup)} บาท/รายการ
-        </p>
-
-        <label for="slipFile" class="upload">
-          <div class="icon-box" style="margin-bottom:10px">
-            ${icon('upload-cloud')}
+            <h2>บัญชีสำหรับโอนเงิน</h2>
           </div>
-          <h3>แนบหลักฐานการโอนเงิน</h3>
-          <p class="muted small mb-3">JPG, PNG, WebP ไม่เกิน 3 MB</p>
 
-          <input id="slipFile" name="slip" type="file"
-            accept="image/jpeg,image/png,image/webp" required>
+          <div class="bank stack">
+            <strong>${esc(s.bankName)}</strong>
 
-          <img id="slipPreview" class="slip-preview"
-            alt="ภาพหลักฐานการโอน" hidden>
-        </label>
+            <p class="small">เลขบัญชีธนาคาร</p>
 
-        ${check('ยืนยันว่าจำนวนเงินตรงกับหลักฐานการโอน')}
+            <div class="bank-number">
+              ${esc(s.bankAccount)}
+            </div>
 
-        ${submitBtn('ยืนยันการเติมเงิน','check-circle-2')}
-      </form>
-    </div>
+            ${s.accountName
+              ? `<p>ชื่อบัญชี: ${esc(s.accountName)}</p>`
+              : '<p class="small">โปรดตรวจสอบชื่อผู้รับกับแอดมินก่อนโอน</p>'
+            }
 
-    <section class="card stack">
-      <div class="between wrap">
-        <h2>ประวัติการเติมเงิน</h2>
-        ${btn('รีเฟรช','reload','refresh-cw','outline mini')}
+            ${btn(
+              'คัดลอกเลขบัญชี',
+              'copyBank',
+              'copy',
+              'outline block'
+            )}
+          </div>
+
+          ${notice(
+            'ตรวจสอบเลขบัญชีและจำนวนเงินให้ถูกต้องก่อนโอน และห้ามใช้หลักฐานซ้ำ'
+          )}
+
+          <div class="soft between">
+            <span>เครดิตปัจจุบัน</span>
+
+            <strong class="good-text">
+              ${money(state.me.balance)}
+            </strong>
+          </div>
+        </section>
+
+        <form id="topupForm" class="card">
+          <div class="row mb-5">
+            <div class="icon-box">${icon('wallet')}</div>
+            <h2>เติมเงินเข้าบัญชี</h2>
+          </div>
+
+          ${field(
+            'จำนวนเงิน (บาท)',
+            'amount',
+            '',
+            'number',
+
+            `required
+              min="${Number(s.minimumTopup)}"
+              max="${Number(s.maximumTopup)}"
+              step="0.01"
+              placeholder="ระบุจำนวนเงิน"`
+          )}
+
+          <div class="amount-options">
+            ${[50,100,300,500].filter(a =>
+              a >= Number(s.minimumTopup) &&
+              a <= Number(s.maximumTopup)
+            ).map(a =>
+              btn('฿' + a,'amount','','pink mini',a)
+            ).join('')}
+          </div>
+
+          <p class="small muted mb-4">
+            ขั้นต่ำ ${esc(s.minimumTopup)} บาท
+            · สูงสุด ${esc(s.maximumTopup)} บาท/รายการ
+          </p>
+
+          <label for="slipFile" class="upload">
+            <div class="icon-box" style="margin-bottom:10px">
+              ${icon('upload-cloud')}
+            </div>
+
+            <h3>แนบหลักฐานการโอนเงิน</h3>
+
+            <p class="muted small mb-3">
+              JPG, PNG, WebP ไม่เกิน 3 MB
+            </p>
+
+            <input id="slipFile"
+              name="slip"
+              type="file"
+              accept="image/jpeg,image/png,image/webp"
+              required>
+
+            <img id="slipPreview"
+              class="slip-preview"
+              alt="ภาพหลักฐานการโอน"
+              hidden>
+          </label>
+
+          ${check('ยืนยันว่าจำนวนเงินตรงกับหลักฐานการโอน')}
+
+          ${submitBtn(
+            'ยืนยันการเติมเงิน',
+            'check-circle-2'
+          )}
+        </form>
       </div>
 
-      ${table(
-        ['รายการ','จำนวนเงิน','วันที่','สถานะ'],
-        state.data.map(r=>[
-          '#'+shortId(r.id),
-          `<strong>${money(r.amount)}</strong>`,
-          date(r.created),
-          status(r.status)
-        ])
-      )}
-    </section>
-  </div>`;
+      <section class="card stack">
+        <div class="between wrap">
+          <h2>ประวัติการเติมเงิน</h2>
+
+          ${btn(
+            'รีเฟรช',
+            'reload',
+            'refresh-cw',
+            'outline mini'
+          )}
+        </div>
+
+        ${table(
+          ['รายการ','จำนวนเงิน','วันที่','สถานะ'],
+
+          state.data.map(r => [
+            '#' + shortId(r.id),
+            `<strong>${money(r.amount)}</strong>`,
+            date(r.created),
+            status(r.status)
+          ])
+        )}
+      </section>
+    </div>
+  `;
 }
 
 function readFile(file) {
-  return new Promise((resolve,reject)=>{
-    if (!file) return reject(new Error('กรุณาแนบหลักฐาน'));
-
-    if (
-      !['image/jpeg','image/png','image/webp'].includes(file.type) ||
-      file.size>3145728
-    ) {
-      return reject(new Error('รองรับ JPG, PNG, WebP ขนาดไม่เกิน 3 MB'));
+  return new Promise((resolve,reject) => {
+    if (!file) {
+      return reject(
+        new Error('กรุณาแนบหลักฐาน')
+      );
     }
 
-    const reader=new FileReader();
+    if (
+      !['image/jpeg','image/png','image/webp']
+        .includes(file.type) ||
+      file.size > 3145728
+    ) {
+      return reject(
+        new Error('รองรับ JPG, PNG, WebP ขนาดไม่เกิน 3 MB')
+      );
+    }
 
-    reader.onload=()=>resolve(reader.result);
-    reader.onerror=()=>reject(new Error('ไม่สามารถอ่านไฟล์ได้'));
+    const reader = new FileReader();
+
+    reader.onload = () => resolve(reader.result);
+
+    reader.onerror = () => reject(
+      new Error('ไม่สามารถอ่านไฟล์ได้')
+    );
+
     reader.readAsDataURL(file);
   });
 }
 
 /*********************************************************
- * 12 — ADMIN TOPUP HISTORY
+ * 13 — ADMIN TOPUP HISTORY
  *********************************************************/
 
 function adminTopupsPage() {
-  const total=state.data.filter(r=>
+  const total = state.data.filter(r =>
     ['CREDITED','VERIFIED'].includes(r.status)
-  ).reduce((sum,r)=>sum+Number(r.amount),0);
+  ).reduce(
+    (sum,r) => sum + Number(r.amount),0
+  );
 
-  return `<div class="stack">
-    ${heading('ประวัติการเติมเงิน','รายการเติมเงินของสมาชิกทั้งหมด',
-      btn('รีเฟรช','reload','refresh-cw','outline'))}
+  return `
+    <div class="stack">
 
-    <div class="grid2">
-      ${stat('จำนวนรายการ',count(state.data.length),'receipt-text')}
-      ${stat('ยอดเติมเงินรวม',money(total),'wallet','green')}
-    </div>
-
-    <section class="card stack">
-      <h2>รายการทั้งหมด</h2>
-
-      ${table(
-        ['รายการ / สมาชิก','จำนวนเงิน','วันที่','สถานะ','หลักฐาน','จัดการ'],
-        state.data.map(r=>[
-          `<strong>#${shortId(r.id)}</strong>
-           <p>${esc(r.customerName || '—')}</p>
-           <p class="small muted">@${esc(r.username)}</p>`,
-
-          money(r.amount),
-          date(r.created),
-          status(r.status),
-
-          r.hasSlip
-            ? btn('ดูหลักฐาน','viewSlip','image','outline mini',r.id)
-            : '—',
-
-          r.status!=='REJECTED'
-            ? btn('จัดการ','manageTopup','settings','pink mini',r.id)
-            : '—'
-        ])
+      ${heading(
+        'ประวัติการเติมเงิน',
+        'รายการเติมเงินของสมาชิกทั้งหมด',
+        btn('รีเฟรช','reload','refresh-cw','outline')
       )}
-    </section>
-  </div>`;
+
+      <div class="grid2">
+        ${stat(
+          'จำนวนรายการ',
+          count(state.data.length),
+          'receipt-text'
+        )}
+
+        ${stat(
+          'ยอดเติมเงินรวม',
+          money(total),
+          'wallet',
+          'green'
+        )}
+      </div>
+
+      <section class="card stack">
+        <h2>รายการทั้งหมด</h2>
+
+        ${table(
+          [
+            'รายการ / สมาชิก',
+            'จำนวนเงิน',
+            'วันที่',
+            'สถานะ',
+            'หลักฐาน',
+            'จัดการ'
+          ],
+
+          state.data.map(r => [
+            `
+              <strong>#${shortId(r.id)}</strong>
+
+              <p>${esc(r.customerName || '—')}</p>
+
+              <p class="small muted">
+                @${esc(r.username)}
+              </p>
+            `,
+
+            money(r.amount),
+
+            date(r.created),
+
+            status(r.status),
+
+            r.hasSlip
+              ? btn(
+                  'ดูหลักฐาน',
+                  'viewSlip',
+                  'image',
+                  'outline mini',
+                  r.id
+                )
+              : '—',
+
+            r.status !== 'REJECTED'
+              ? btn(
+                  'จัดการ',
+                  'manageTopup',
+                  'settings',
+                  'pink mini',
+                  r.id
+                )
+              : '—'
+          ])
+        )}
+      </section>
+    </div>
+  `;
 }
 
 async function viewSlip(id) {
-  const result=await api('adminSlip',{id});
+  const result = await api('adminSlip',{id});
 
-  if (!/^data:image\/(?:jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(result.file)) {
+  if (
+    !/^data:image\/(?:jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/
+      .test(result.file)
+  ) {
     throw new Error('ไม่สามารถแสดงหลักฐานได้');
   }
 
@@ -2776,305 +3836,555 @@ async function viewSlip(id) {
 }
 
 function manageTopup(id) {
-  const r=findData(id);
+  const r = findData(id);
 
   if (!r) return;
 
   modal('จัดการรายการเติมเงิน',`
     <div class="stack">
+
       <div class="price-box">
         <p class="small muted">ยอดเติมเงิน</p>
+
         <div class="price">${money(r.amount)}</div>
       </div>
 
-      ${notice('ใช้เฉพาะกรณีแก้ไขรายการเก่าหรือรายการผิดปกติ การยกเลิกรายการจะหักเครดิตที่เคยได้รับ หากเครดิตไม่พอ บัญชีสมาชิกจะถูกระงับ',
-        'alert-triangle','warning')}
+      ${notice(
+        'ใช้เฉพาะกรณีแก้ไขรายการเก่าหรือรายการผิดปกติ การยกเลิกรายการจะหักเครดิตที่เคยได้รับ หากเครดิตไม่พอ บัญชีสมาชิกจะถูกระงับ',
+        'alert-triangle',
+        'warning'
+      )}
 
       <form id="manageTopupForm">
-        <input type="hidden" name="id" value="${esc(id)}">
+        <input type="hidden"
+          name="id"
+          value="${esc(id)}">
 
         <div class="field">
           <label>การดำเนินการ</label>
+
           <select name="operation">
             ${['PENDING','CREDITED'].includes(r.status)
               ? '<option value="approve">ยืนยันรายการย้อนหลัง</option>'
               : ''}
-            <option value="reject">ยกเลิกรายการและเครดิต</option>
+
+            <option value="reject">
+              ยกเลิกรายการและเครดิต
+            </option>
           </select>
         </div>
 
         ${area('เหตุผล / หมายเหตุ','note')}
+
         ${check('ยืนยันการดำเนินการกับรายการนี้')}
+
         ${submitBtn('บันทึก','save')}
       </form>
-    </div>`);
+    </div>
+  `);
 }
 
 /*********************************************************
- * 13 — SUPPORT
+ * 14 — SUPPORT
  *********************************************************/
 
 function supportPage(admin) {
-  return `<div class="stack">
-    ${heading(admin?'ข้อความลูกค้า':'ติดต่อแอดมิน',
-      admin?'ตอบกลับและดูข้อความจากสมาชิก':'สอบถามข้อมูลและแจ้งปัญหา',
-      btn('รีเฟรช','reload','refresh-cw','outline'))}
+  return `
+    <div class="stack">
+      ${heading(
+        admin ? 'ข้อความลูกค้า' : 'ติดต่อแอดมิน',
 
-    ${!admin?`
-      <form id="ticketForm" class="card">
-        <h2 class="mb-5">ส่งข้อความใหม่</h2>
-        ${field('หัวข้อ','subject','','text','required maxlength="150"')}
-        ${area('รายละเอียด','message','','required maxlength="4000"')}
-        ${submitBtn('ส่งข้อความ','send')}
-      </form>
-    `:''}
+        admin
+          ? 'ตอบกลับและดูข้อความจากสมาชิก'
+          : 'สอบถามข้อมูลและแจ้งปัญหา',
 
-    <section class="card stack">
-      <h2>${admin?'ข้อความทั้งหมด':'ข้อความของคุณ'}</h2>
+        btn('รีเฟรช','reload','refresh-cw','outline')
+      )}
 
-      ${state.data.length?state.data.map(r=>`
-        <article class="soft stack">
-          <div class="between wrap">
-            <strong>${esc(r.subject)}</strong>
-            ${status(r.status)}
-          </div>
+      ${!admin ? `
+        <form id="ticketForm" class="card">
+          <h2 class="mb-5">ส่งข้อความใหม่</h2>
 
-          <p class="small muted">${date(r.created)}
-            ${admin?' · UID: '+shortId(r.uid):''}
-          </p>
+          ${field(
+            'หัวข้อ',
+            'subject',
+            '',
+            'text',
+            'required maxlength="150"'
+          )}
 
-          <p class="message">${esc(r.message)}</p>
+          ${area(
+            'รายละเอียด',
+            'message',
+            '',
+            'required maxlength="4000"'
+          )}
 
-          ${r.reply?`
-            <div class="card">
-              <strong class="good-text">${icon('headset')} แอดมิน</strong>
-              <p class="message mt-2">${esc(r.reply)}</p>
-            </div>
-          `:'<p class="muted small">ยังไม่มีข้อความตอบกลับ</p>'}
+          ${submitBtn('ส่งข้อความ','send')}
+        </form>
+      ` : ''}
 
-          ${admin?btn('ตอบกลับ','replyTicket','reply','pink',r.id):''}
-        </article>
-      `).join(''):empty()}
-    </section>
-  </div>`;
+      <section class="card stack">
+
+        <h2>
+          ${admin ? 'ข้อความทั้งหมด' : 'ข้อความของคุณ'}
+        </h2>
+
+        ${state.data.length
+          ? state.data.map(r => `
+            <article class="soft stack">
+
+              <div class="between wrap">
+                <strong>${esc(r.subject)}</strong>
+                ${status(r.status)}
+              </div>
+
+              <p class="small muted">
+                ${date(r.created)}
+                ${admin ? ' · UID: ' + shortId(r.uid) : ''}
+              </p>
+
+              <p class="message">${esc(r.message)}</p>
+
+              ${r.reply ? `
+                <div class="card">
+                  <strong class="good-text">
+                    ${icon('headset')} แอดมิน
+                  </strong>
+
+                  <p class="message mt-2">
+                    ${esc(r.reply)}
+                  </p>
+                </div>
+              ` : `
+                <p class="muted small">
+                  ยังไม่มีข้อความตอบกลับ
+                </p>
+              `}
+
+              ${admin ? btn(
+                'ตอบกลับ',
+                'replyTicket',
+                'reply',
+                'pink',
+                r.id
+              ) : ''}
+            </article>
+          `).join('')
+          : empty()
+        }
+      </section>
+    </div>
+  `;
 }
 
 function replyTicket(id) {
-  const r=findData(id);
+  const r = findData(id);
+
   if (!r) return;
 
   modal('ตอบกลับลูกค้า',`
     <div class="soft mb-4">
       <strong>${esc(r.subject)}</strong>
+
       <p class="message">${esc(r.message)}</p>
     </div>
 
     <form id="replyForm">
-      <input type="hidden" name="id" value="${esc(id)}">
-      ${area('ข้อความตอบกลับ','reply',r.reply,
-        'required maxlength="4000"')}
+      <input type="hidden"
+        name="id"
+        value="${esc(id)}">
+
+      ${area(
+        'ข้อความตอบกลับ',
+        'reply',
+        r.reply,
+        'required maxlength="4000"'
+      )}
+
       ${submitBtn('ส่งคำตอบ','send')}
-    </form>`);
+    </form>
+  `);
 }
 
 /*********************************************************
- * 14 — ADMIN OVERVIEW & MEMBERS
+ * 15 — ADMIN OVERVIEW & MEMBERS
  *********************************************************/
 
 function adminPage() {
-  const d=state.data;
+  const d = state.data;
 
-  return `<div class="stack">
-    ${heading('ภาพรวมหลังบ้าน','ข้อมูลเว็บไซต์และรายการทั้งหมด',
-      btn('รีเฟรช','reload','refresh-cw','outline'))}
+  return `
+    <div class="stack">
+      ${heading(
+        'ภาพรวมหลังบ้าน',
+        'ข้อมูลเว็บไซต์และรายการทั้งหมด',
+        btn('รีเฟรช','reload','refresh-cw','outline')
+      )}
 
-    <div class="grid4">
-      ${stat('สมาชิกทั้งหมด',count(d.users),'users')}
-      ${stat('คำสั่งซื้อ',count(d.orders),'shopping-bag','purple')}
-      ${stat('ยอดเติมเงินรวม',money(d.totalTopup),'wallet','green')}
-      ${stat('ยอดใช้บริการสุทธิ',money(d.revenue),'coins','blue')}
+      <div class="grid4">
+        ${stat(
+          'สมาชิกทั้งหมด',
+          count(d.users),
+          'users'
+        )}
+
+        ${stat(
+          'คำสั่งซื้อ',
+          count(d.orders),
+          'shopping-bag',
+          'purple'
+        )}
+
+        ${stat(
+          'ยอดเติมเงินรวม',
+          money(d.totalTopup),
+          'wallet',
+          'green'
+        )}
+
+        ${stat(
+          'ยอดใช้บริการสุทธิ',
+          money(d.revenue),
+          'coins',
+          'blue'
+        )}
+      </div>
+
+      <section class="card stack">
+        <h2>จัดการระบบ</h2>
+
+        <div class="soft between wrap">
+          <div>
+            <strong>ประวัติการเติมเงิน</strong>
+
+            <p class="small muted">
+              ${count(d.topupCount)} รายการ
+            </p>
+          </div>
+
+          ${btn(
+            'เปิด',
+            'nav',
+            'arrow-right',
+            'pink mini',
+            'adminTopups'
+          )}
+        </div>
+
+        <div class="soft between wrap">
+          <div>
+            <strong>ออเดอร์ที่ยังไม่ทราบผล</strong>
+
+            <p class="small muted">
+              ${count(d.unknownOrders)} รายการ
+            </p>
+          </div>
+
+          ${btn(
+            'เปิด',
+            'nav',
+            'arrow-right',
+            'pink mini',
+            'adminOrders'
+          )}
+        </div>
+
+        <div class="soft between wrap">
+          <div>
+            <strong>ข้อความที่ยังไม่ตอบ</strong>
+
+            <p class="small muted">
+              ${count(d.openTickets)} รายการ
+            </p>
+          </div>
+
+          ${btn(
+            'เปิด',
+            'nav',
+            'arrow-right',
+            'pink mini',
+            'adminTickets'
+          )}
+        </div>
+
+        ${d.pendingTopups ? notice(
+          'มีรายการเติมเงินจากระบบเดิมที่ยังค้าง ' +
+          count(d.pendingTopups) + ' รายการ'
+        ) : ''}
+      </section>
     </div>
-
-    <section class="card stack">
-      <h2>จัดการระบบ</h2>
-
-      <div class="soft between wrap">
-        <div>
-          <strong>ประวัติการเติมเงิน</strong>
-          <p class="small muted">${count(d.topupCount)} รายการ</p>
-        </div>
-        ${btn('เปิด','nav','arrow-right','pink mini','adminTopups')}
-      </div>
-
-      <div class="soft between wrap">
-        <div>
-          <strong>ออเดอร์ที่ยังไม่ทราบผล</strong>
-          <p class="small muted">${count(d.unknownOrders)} รายการ</p>
-        </div>
-        ${btn('เปิด','nav','arrow-right','pink mini','adminOrders')}
-      </div>
-
-      <div class="soft between wrap">
-        <div>
-          <strong>ข้อความที่ยังไม่ตอบ</strong>
-          <p class="small muted">${count(d.openTickets)} รายการ</p>
-        </div>
-        ${btn('เปิด','nav','arrow-right','pink mini','adminTickets')}
-      </div>
-
-      ${d.pendingTopups?notice(
-        'มีรายการเติมเงินจากระบบเดิมที่ยังค้าง '+count(d.pendingTopups)+' รายการ'
-      ):''}
-    </section>
-  </div>`;
+  `;
 }
 
 function adminUsersPage() {
   return `
-    ${heading('จัดการสมาชิก','ข้อมูลสมาชิกและเครดิต',
-      btn('รีเฟรช','reload','refresh-cw','outline'))}
+    ${heading(
+      'จัดการสมาชิก',
+      'ข้อมูลสมาชิกและเครดิต',
+      btn('รีเฟรช','reload','refresh-cw','outline')
+    )}
 
     <section class="card">
       ${table(
-        ['สมาชิก','สิทธิ์','เครดิต','ยอดใช้จ่าย','สถานะ','จัดการ'],
-        state.data.map(r=>[
-          `<strong>${esc(r.name)}</strong>
-           <p class="small muted">@${esc(r.username)}</p>`,
+        [
+          'สมาชิก',
+          'สิทธิ์',
+          'เครดิต',
+          'ยอดใช้จ่าย',
+          'สถานะ',
+          'จัดการ'
+        ],
 
-          r.role==='admin'?'แอดมิน':'สมาชิก',
+        state.data.map(r => [
+          `
+            <strong>${esc(r.name)}</strong>
+            <p class="small muted">@${esc(r.username)}</p>
+          `,
+
+          r.role === 'admin' ? 'แอดมิน' : 'สมาชิก',
+
           money(r.balance),
+
           money(r.spent),
 
           r.active
             ? '<span class="status good">ใช้งานปกติ</span>'
             : '<span class="status bad">ระงับบัญชี</span>',
 
-          r.role==='admin'?'—':
-            btn(r.active?'ระงับ':'เปิดใช้งาน','userState',
-              'user-round',r.active?'danger mini':'pink mini',r.id)
+          r.role === 'admin'
+            ? '—'
+            : btn(
+                r.active ? 'ระงับ' : 'เปิดใช้งาน',
+                'userState',
+                'user-round',
+                r.active ? 'danger mini' : 'pink mini',
+                r.id
+              )
         ])
       )}
-    </section>`;
+    </section>
+  `;
 }
 
 function userState(id) {
-  const r=findData(id);
+  const r = findData(id);
+
   if (!r) return;
 
-  modal(r.active?'ระงับบัญชี':'เปิดใช้งานบัญชี',`
-    <p class="mb-5">ยืนยันการเปลี่ยนสถานะบัญชี
+  modal(r.active ? 'ระงับบัญชี' : 'เปิดใช้งานบัญชี',`
+    <p class="mb-5">
+      ยืนยันการเปลี่ยนสถานะบัญชี
       <strong>${esc(r.username)}</strong>
     </p>
 
     <form id="userStateForm">
-      <input type="hidden" name="id" value="${esc(id)}">
-      <input type="hidden" name="active" value="${!r.active}">
+      <input type="hidden"
+        name="id"
+        value="${esc(id)}">
+
+      <input type="hidden"
+        name="active"
+        value="${!r.active}">
+
       ${submitBtn('ยืนยัน')}
-    </form>`);
+    </form>
+  `);
 }
 
 /*********************************************************
- * 15 — WEBSITE & API SETTINGS
+ * 16 — WEBSITE SETTINGS
  *********************************************************/
 
 function settingsPage() {
-  const s=state.data;
+  const s = state.data;
 
-  return `<div class="stack">
-    ${heading('ตั้งค่าเว็บไซต์','จัดการข้อมูลและการเชื่อมต่อระบบ')}
+  return `
+    <div class="stack">
 
-    <form id="settingsForm" class="stack">
+      ${heading(
+        'ตั้งค่าเว็บไซต์',
+        'จัดการข้อมูลและการเชื่อมต่อระบบ'
+      )}
 
-      <section class="card">
-        <div class="row mb-5">
-          <div class="icon-box">${icon('palette')}</div>
-          <h2>ข้อมูลเว็บไซต์</h2>
+      <form id="settingsForm" class="stack">
+
+        <section class="card">
+          <div class="row mb-5">
+            <div class="icon-box">${icon('palette')}</div>
+            <h2>ข้อมูลเว็บไซต์</h2>
+          </div>
+
+          ${field(
+            'ชื่อเว็บไซต์',
+            'siteName',
+            s.siteName,
+            'text',
+            'required'
+          )}
+
+          ${field('URL โลโก้','logo',s.logo,'url')}
+
+          ${field(
+            'URL พื้นหลัง',
+            'background',
+            s.background,
+            'url'
+          )}
+
+          ${area(
+            'ประกาศเว็บไซต์',
+            'announcement',
+            s.announcement
+          )}
+        </section>
+
+        <section class="card">
+          <div class="row mb-5">
+            <div class="icon-box purple">
+              ${icon('calculator')}
+            </div>
+
+            <h2>ตั้งค่าราคาขาย</h2>
+          </div>
+
+          ${field(
+            'เปอร์เซ็นต์บวกราคาหลัก (%)',
+            'markup',
+            s.markup,
+            'number',
+            'required min="0" max="10000" step="0.01"'
+          )}
+
+          ${field(
+            'อัตราแปลงต้นทุนเป็นบาท',
+            'exchangeRate',
+            s.exchangeRate,
+            'number',
+            'required min="0.0001" max="10000" step="0.0001"'
+          )}
+
+          ${notice(
+            'ราคาขาย = ต้นทุน × อัตราแปลงเงิน × (1 + เปอร์เซ็นต์บวกราคา / 100)'
+          )}
+        </section>
+
+        <section class="card">
+          <div class="row mb-5">
+            <div class="icon-box green">
+              ${icon('landmark')}
+            </div>
+
+            <h2>ตั้งค่าการเติมเงิน</h2>
+          </div>
+
+          ${field('ธนาคาร','bankName',s.bankName)}
+
+          ${field(
+            'เลขบัญชี',
+            'bankAccount',
+            s.bankAccount,
+            'text',
+            'required'
+          )}
+
+          ${field('ชื่อบัญชี','accountName',s.accountName)}
+
+          ${field(
+            'ยอดขั้นต่ำ (บาท)',
+            'minimumTopup',
+            s.minimumTopup,
+            'number',
+            'required min="1" step="0.01"'
+          )}
+
+          ${field(
+            'สูงสุดต่อรายการ (บาท)',
+            'maximumTopup',
+            s.maximumTopup,
+            'number',
+            'required min="1" step="0.01"'
+          )}
+
+          ${field(
+            'วงเงินต่อวัน/สมาชิก (บาท)',
+            'dailyTopup',
+            s.dailyTopup,
+            'number',
+            'required min="1" step="0.01"'
+          )}
+
+          <div class="soft between">
+            <strong>เพิ่มเครดิตอัตโนมัติ</strong>
+
+            <span class="status good">
+              เปิดใช้งาน
+            </span>
+          </div>
+
+          <div class="mt-4">
+            ${notice(
+              'การตรวจไฟล์ซ้ำไม่สามารถยืนยันยอดโอนจริงจากธนาคารได้',
+              'alert-triangle',
+              'warning'
+            )}
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>บำรุงรักษาระบบ</h2>
+
+          ${check(
+            'หยุดรับรายการจากสมาชิกชั่วคราว',
+            'maintenance',
+            String(s.maintenance) === 'true',
+            false
+          )}
+        </section>
+
+        ${submitBtn('บันทึกการตั้งค่า','save')}
+      </form>
+
+      <form id="apiKeyForm" class="card stack">
+        <div class="row">
+          <div class="icon-box purple">
+            ${icon('key-round')}
+          </div>
+
+          <h2>จัดการ API Key</h2>
         </div>
 
-        ${field('ชื่อเว็บไซต์','siteName',s.siteName,'text','required')}
-        ${field('URL โลโก้','logo',s.logo,'url')}
-        ${field('URL พื้นหลัง','background',s.background,'url')}
-        ${area('ประกาศเว็บไซต์','announcement',s.announcement)}
-      </section>
+        ${field(
+          'API Key ใหม่',
+          'key',
+          '',
+          'password',
+          'required minlength="10" autocomplete="off"'
+        )}
 
-      <section class="card">
-        <div class="row mb-5">
-          <div class="icon-box purple">${icon('calculator')}</div>
-          <h2>ตั้งค่าราคาขาย</h2>
-        </div>
+        <p class="muted small">
+          ระบบจะทดสอบการเชื่อมต่อก่อนบันทึก Key ใหม่
+        </p>
 
-        ${field('เปอร์เซ็นต์บวกราคาหลัก (%)','markup',s.markup,
-          'number','required min="0" max="10000" step="0.01"')}
+        ${submitBtn('เปลี่ยน API Key','key-round')}
 
-        ${field('อัตราแปลงต้นทุนเป็นบาท','exchangeRate',s.exchangeRate,
-          'number','required min="0.0001" max="10000" step="0.0001"')}
+        ${btn(
+          'ทดสอบการเชื่อมต่อ',
+          'testApi',
+          'refresh-cw',
+          'outline block'
+        )}
+      </form>
 
-        ${notice('ราคาขาย = ต้นทุน × อัตราแปลงเงิน × (1 + เปอร์เซ็นต์บวกราคา / 100)')}
-      </section>
-
-      <section class="card">
-        <div class="row mb-5">
-          <div class="icon-box green">${icon('landmark')}</div>
-          <h2>ตั้งค่าการเติมเงิน</h2>
-        </div>
-
-        ${field('ธนาคาร','bankName',s.bankName)}
-        ${field('เลขบัญชี','bankAccount',s.bankAccount,'text','required')}
-        ${field('ชื่อบัญชี','accountName',s.accountName)}
-
-        ${field('ยอดขั้นต่ำ (บาท)','minimumTopup',s.minimumTopup,
-          'number','required min="1" step="0.01"')}
-
-        ${field('สูงสุดต่อรายการ (บาท)','maximumTopup',s.maximumTopup,
-          'number','required min="1" step="0.01"')}
-
-        ${field('วงเงินต่อวัน/สมาชิก (บาท)','dailyTopup',s.dailyTopup,
-          'number','required min="1" step="0.01"')}
-
-        <div class="soft between">
-          <strong>เพิ่มเครดิตอัตโนมัติ</strong>
-          <span class="status good">เปิดใช้งาน</span>
-        </div>
-
-        <div class="mt-4">
-          ${notice('การตรวจไฟล์ซ้ำไม่สามารถยืนยันยอดโอนจริงจากธนาคารได้',
-            'alert-triangle','warning')}
-        </div>
-      </section>
-
-      <section class="card">
-        <h2>บำรุงรักษาระบบ</h2>
-        ${check('หยุดรับรายการจากสมาชิกชั่วคราว',
-          'maintenance',String(s.maintenance)==='true',false)}
-      </section>
-
-      ${submitBtn('บันทึกการตั้งค่า','save')}
-    </form>
-
-    <form id="apiKeyForm" class="card stack">
-      <div class="row">
-        <div class="icon-box purple">${icon('key-round')}</div>
-        <h2>จัดการ API Key</h2>
-      </div>
-
-      ${field('API Key ใหม่','key','','password',
-        'required minlength="10" autocomplete="off"')}
-
-      <p class="muted small">
-        ระบบจะทดสอบการเชื่อมต่อก่อนบันทึก Key ใหม่
+      <p class="center muted small">
+        PonyoShop · Version 2.1.0
       </p>
-
-      ${submitBtn('เปลี่ยน API Key','key-round')}
-
-      ${btn('ทดสอบการเชื่อมต่อ','testApi','refresh-cw','outline block')}
-    </form>
-
-    <p class="center muted small">PonyoShop · Version 2.0.0</p>
-  </div>`;
+    </div>
+  `;
 }
 
 /*********************************************************
- * 16 — NOTIFICATIONS & ACCOUNT
+ * 17 — NOTIFICATIONS
  *********************************************************/
 
 function seenKey() {
@@ -3083,280 +4393,422 @@ function seenKey() {
 
 function getSeen() {
   try {
-    return new Set(JSON.parse(localStorage.getItem(seenKey()) || '[]'));
+    return new Set(
+      JSON.parse(localStorage.getItem(seenKey()) || '[]')
+    );
   } catch {
     return new Set();
   }
 }
 
 function markSeen(rows) {
-  const seen=getSeen();
+  const seen = getSeen();
 
-  rows.forEach(r=>seen.add(String(r.id)));
+  rows.forEach(r => seen.add(String(r.id)));
 
-  localStorage.setItem(seenKey(),
-    JSON.stringify([...seen].slice(-500)));
+  localStorage.setItem(
+    seenKey(),
+    JSON.stringify([...seen].slice(-500))
+  );
 }
 
 async function pollAdminNotices() {
   if (
     !state.me ||
-    state.me.role!=='admin' ||
+    state.me.role !== 'admin' ||
     document.hidden ||
     state.busy ||
     state.noticeRunning
   ) return;
 
-  state.noticeRunning=true;
+  state.noticeRunning = true;
 
-  const userId=state.me.id;
+  const userId = state.me.id;
 
   try {
-    const d=await api('adminNotices');
+    const d = await api('adminNotices');
 
-    if (state.me?.id!==userId) return;
+    if (state.me?.id !== userId) return;
 
-    const seen=getSeen();
+    const seen = getSeen();
 
-    const incoming=d.recentTopups.filter(
-      r=>!seen.has(String(r.id))
+    const incoming = d.recentTopups.filter(
+      r => !seen.has(String(r.id))
     );
 
     if (incoming.length) {
-      state.noticeCount+=incoming.length;
+      state.noticeCount += incoming.length;
 
-      if (incoming.length<=3) {
-        incoming.forEach(r=>{
-          toast('มีรายการเติมเงินใหม่ '+money(r.amount));
+      if (incoming.length <= 3) {
+        incoming.forEach(r => {
+          toast(
+            'มีรายการเติมเงินใหม่ ' + money(r.amount)
+          );
         });
+
       } else {
-        toast('มีรายการเติมเงินใหม่ '+incoming.length+' รายการ');
+        toast(
+          'มีรายการเติมเงินใหม่ ' +
+          incoming.length + ' รายการ'
+        );
       }
 
       markSeen(incoming);
     }
 
     updateHeader();
-  } catch(error) {
+
+  } catch (error) {
     console.warn('Notification check failed');
+
   } finally {
-    state.noticeRunning=false;
+    state.noticeRunning = false;
   }
 }
 
 async function notifications() {
-  if (state.me.role==='admin') {
-    const d=await api('adminNotices');
+  if (state.me.role === 'admin') {
+    const d = await api('adminNotices');
 
-    state.noticeCount=0;
+    state.noticeCount = 0;
+
     markSeen(d.recentTopups);
+
     updateHeader();
 
     modal('การแจ้งเตือน',`
       <div class="stack">
         <div class="soft">
+
           <strong>ประวัติการเติมเงินล่าสุด</strong>
 
-          ${d.recentTopups.slice(0,5).map(r=>`
+          ${d.recentTopups.slice(0,5).map(r => `
             <div class="between wrap mt-3">
+
               <div>
                 <strong>${money(r.amount)}</strong>
-                <p class="small muted">${date(r.created)}</p>
+
+                <p class="small muted">
+                  ${date(r.created)}
+                </p>
               </div>
+
               ${status(r.status)}
             </div>
           `).join('') || empty()}
 
           <div class="mt-4">
-            ${btn('ประวัติการเติมเงิน','modalNav','wallet',
-              'pink block','adminTopups')}
+            ${btn(
+              'ประวัติการเติมเงิน',
+              'modalNav',
+              'wallet',
+              'pink block',
+              'adminTopups'
+            )}
           </div>
         </div>
 
         <div class="soft between wrap">
           <div>
             <strong>ออเดอร์ที่ยังไม่ทราบผล</strong>
-            <p class="muted small">${count(d.unknownOrders)} รายการ</p>
+
+            <p class="muted small">
+              ${count(d.unknownOrders)} รายการ
+            </p>
           </div>
-          ${btn('เปิด','modalNav','arrow-right','pink mini','adminOrders')}
+
+          ${btn(
+            'เปิด',
+            'modalNav',
+            'arrow-right',
+            'pink mini',
+            'adminOrders'
+          )}
         </div>
 
         <div class="soft between wrap">
           <div>
             <strong>ข้อความลูกค้า</strong>
-            <p class="muted small">${count(d.openTickets)} รายการยังไม่ตอบ</p>
+
+            <p class="muted small">
+              ${count(d.openTickets)} รายการยังไม่ตอบ
+            </p>
           </div>
-          ${btn('เปิด','modalNav','arrow-right','pink mini','adminTickets')}
+
+          ${btn(
+            'เปิด',
+            'modalNav',
+            'arrow-right',
+            'pink mini',
+            'adminTickets'
+          )}
         </div>
-      </div>`);
+      </div>
+    `);
 
   } else {
-    const [orders,topups,tickets]=await Promise.all([
-      api('orders'),api('topups'),api('tickets')
+    const [orders,topups,tickets] = await Promise.all([
+      api('orders'),
+      api('topups'),
+      api('tickets')
     ]);
 
     modal('การแจ้งเตือนของคุณ',`
       <div class="stack">
-        ${topups.slice(0,3).map(r=>`
+
+        ${topups.slice(0,3).map(r => `
           <div class="soft between wrap">
             <div>
               <strong>เติมเงิน ${money(r.amount)}</strong>
-              <p class="small muted">${date(r.created)}</p>
-            </div>
-            ${status(r.status)}
-          </div>`).join('')}
 
-        ${orders.slice(0,3).map(r=>`
+              <p class="small muted">
+                ${date(r.created)}
+              </p>
+            </div>
+
+            ${status(r.status)}
+          </div>
+        `).join('')}
+
+        ${orders.slice(0,3).map(r => `
           <div class="soft between wrap">
             <div>
               <strong>ออเดอร์ #${shortId(r.id)}</strong>
-              <p class="small muted">${esc(r.name)}</p>
+
+              <p class="small muted">
+                ${esc(r.name)}
+              </p>
             </div>
+
             ${status(r.status)}
-          </div>`).join('')}
+          </div>
+        `).join('')}
 
-        ${tickets.filter(r=>r.reply).slice(0,3).map(r=>`
-          <div class="soft">
-            <strong>แอดมินตอบข้อความแล้ว</strong>
-            <p class="small muted">${esc(r.subject)}</p>
-          </div>`).join('')}
+        ${tickets.filter(r => r.reply)
+          .slice(0,3)
+          .map(r => `
+            <div class="soft">
+              <strong>แอดมินตอบข้อความแล้ว</strong>
 
-        ${!orders.length&&!topups.length&&!tickets.some(r=>r.reply)
-          ?empty('ยังไม่มีการแจ้งเตือน'):''}
-      </div>`);
+              <p class="small muted">
+                ${esc(r.subject)}
+              </p>
+            </div>
+          `).join('')}
+
+        ${
+          !orders.length &&
+          !topups.length &&
+          !tickets.some(r => r.reply)
+
+            ? empty('ยังไม่มีการแจ้งเตือน')
+            : ''
+        }
+      </div>
+    `);
   }
 }
 
 function accountModal() {
   modal('บัญชีของฉัน',`
     <div class="stack center">
-      <div class="avatar" style="margin:auto;width:65px;height:65px">
+
+      <div class="avatar"
+        style="margin:auto;width:65px;height:65px">
         ${initial()}
       </div>
 
       <h2>${esc(state.me.name)}</h2>
-      <p class="muted">@${esc(state.me.username)}</p>
+
+      <p class="muted">
+        @${esc(state.me.username)}
+      </p>
 
       <div class="price-box">
         <p class="small muted">เครดิตคงเหลือ</p>
-        <div class="price">${state.balanceHidden?'••••••':money(state.me.balance)}</div>
+
+        <div class="price">
+          ${state.balanceHidden
+            ? '••••••'
+            : money(state.me.balance)}
+        </div>
       </div>
 
-      ${btn('เติมเงิน','modalNav','wallet','primary block','topup')}
-      ${btn('ออกจากระบบ','logout','log-out','outline block')}
-    </div>`);
+      ${btn(
+        'เติมเงิน',
+        'modalNav',
+        'wallet',
+        'primary block',
+        'topup'
+      )}
+
+      ${btn(
+        'ออกจากระบบ',
+        'logout',
+        'log-out',
+        'outline block'
+      )}
+    </div>
+  `);
 }
 
 /*********************************************************
- * 17 — FORM SUBMISSION
+ * 18 — FORM SUBMISSIONS
  *********************************************************/
 
-document.addEventListener('submit',async event=>{
-  const form=event.target;
+document.addEventListener('submit',async event => {
+  const form = event.target;
 
   if (!(form instanceof HTMLFormElement)) return;
 
   event.preventDefault();
 
-  const data=Object.fromEntries(new FormData(form).entries());
-  const button=event.submitter || form.querySelector('[type="submit"]');
+  const data = Object.fromEntries(
+    new FormData(form).entries()
+  );
 
-  await run(async()=>{
-    switch(form.id) {
+  const button = event.submitter ||
+    form.querySelector('[type="submit"]');
+
+  await run(async () => {
+    switch (form.id) {
 
       case 'loginForm':
       case 'registerForm': {
-        const register=form.id==='registerForm';
+        const register =
+          form.id === 'registerForm';
 
-        if (register && data.password!==data.passwordConfirm) {
-          throw new Error('รหัสผ่านทั้งสองช่องไม่ตรงกัน');
+        if (
+          register &&
+          data.password !== data.passwordConfirm
+        ) {
+          throw new Error(
+            'รหัสผ่านทั้งสองช่องไม่ตรงกัน'
+          );
         }
 
-        const verifier=await deriveVerifier(data.password,data.username);
+        const verifier = await deriveVerifier(
+          data.password,
+          data.username
+        );
 
-        const result=await api(register?'register':'login',{
-          username:data.username,
-          name:data.name,
-          verifier,
-          adminCode:data.adminCode || ''
-        });
+        // V2.1: ไม่มีการส่งรหัสตั้งค่าผู้ดูแล
+        const result = await api(
+          register ? 'register' : 'login',
+          {
+            username:data.username,
+            name:data.name,
+            verifier
+          }
+        );
 
         acceptSession(result);
+
         closeModal();
 
         await go('dashboard');
 
-        toast(register?'สมัครสมาชิกสำเร็จ':'เข้าสู่ระบบสำเร็จ');
+        toast(
+          register
+            ? 'สมัครสมาชิกสำเร็จ'
+            : 'เข้าสู่ระบบสำเร็จ'
+        );
+
         break;
       }
 
       case 'orderForm': {
-        const service=currentService();
-        const quantity=Number(data.quantity);
-        const charge=quote(service,quantity);
+        const service = currentService();
 
-        if (!charge) throw new Error('จำนวนไม่ถูกต้อง');
+        const quantity = Number(data.quantity);
 
-        const result=await transaction('createOrder',{
-          service:service.id,
-          quantity,
-          link:String(data.link).trim(),
-          expectedCharge:charge,
-          confirmed:data.confirmed==='on'
-        });
+        const charge = quote(service,quantity);
+
+        if (!charge) {
+          throw new Error('จำนวนไม่ถูกต้อง');
+        }
+
+        const result = await transaction(
+          'createOrder',
+          {
+            service:service.id,
+            quantity,
+            link:String(data.link).trim(),
+            expectedCharge:charge,
+            confirmed:data.confirmed === 'on'
+          }
+        );
 
         await refreshMe();
+
         await go('orders');
 
-        toast(['UNKNOWN','SUBMITTING'].includes(result.status)
-          ?'บันทึกออเดอร์แล้ว ยังไม่ทราบผลจากผู้ให้บริการ'
-          :'บันทึกคำสั่งซื้อสำเร็จ');
+        toast(
+          ['UNKNOWN','SUBMITTING'].includes(result.status)
+            ? 'บันทึกออเดอร์แล้ว ยังไม่ทราบผลจากผู้ให้บริการ'
+            : 'บันทึกคำสั่งซื้อสำเร็จ'
+        );
 
         break;
       }
 
       case 'refillForm': {
-        const quantity=Number(data.quantity);
-        const charge=quote(state.refillService,quantity);
+        const quantity = Number(data.quantity);
 
-        if (!charge) throw new Error('จำนวนเติมยอดไม่ถูกต้อง');
+        const charge = quote(
+          state.refillService,quantity
+        );
 
-        const result=await transaction('refill',{
+        if (!charge) {
+          throw new Error('จำนวนเติมยอดไม่ถูกต้อง');
+        }
+
+        const result = await transaction('refill',{
           parent:state.refillOrder.id,
           quantity,
           expectedCharge:charge,
-          confirmed:data.confirmed==='on'
+          confirmed:data.confirmed === 'on'
         });
 
         closeModal();
+
         await refreshMe();
+
         await go('orders');
 
-        toast(result.status==='UNKNOWN'
-          ?'บันทึกรายการแล้ว ยังไม่ทราบผลจากผู้ให้บริการ'
-          :'บันทึกรายการเติมยอดสำเร็จ');
+        toast(
+          result.status === 'UNKNOWN'
+            ? 'บันทึกรายการแล้ว ยังไม่ทราบผลจากผู้ให้บริการ'
+            : 'บันทึกรายการเติมยอดสำเร็จ'
+        );
 
         break;
       }
 
       case 'topupForm': {
-        const file=await readFile($('slipFile').files[0]);
+        const file = await readFile(
+          $('slipFile').files[0]
+        );
 
-        const result=await transaction('topup',{
+        const result = await transaction('topup',{
           amount:Number(data.amount),
           file,
-          confirmed:data.confirmed==='on'
+          confirmed:data.confirmed === 'on'
         });
 
         await refreshMe();
+
         await go('topup');
 
-        if (['CREDITED','VERIFIED'].includes(result.status)) {
+        if (
+          ['CREDITED','VERIFIED'].includes(result.status)
+        ) {
           successModal(
             'เติมเงินสำเร็จ',
             'เครดิตถูกเพิ่มเข้าบัญชีเรียบร้อยแล้ว',
             result.amount
           );
+
         } else {
           toast('พบรายการเดิมในประวัติการเติมเงิน');
         }
@@ -3366,59 +4818,65 @@ document.addEventListener('submit',async event=>{
 
       case 'ticketForm':
         await api('ticket',data);
+
         await go('support');
+
         toast('ส่งข้อความสำเร็จ');
         break;
 
+      // V2.1: ใช้ฟังก์ชันบันทึกบริการที่แก้ไขใหม่
       case 'serviceForm':
-        await api('adminSaveService',{
-          ...data,
-          enabled:data.enabled==='on'
-        });
-
-        closeModal();
-        await go('adminServices',true);
-        toast('บันทึกบริการสำเร็จ');
+        await saveServiceChanges(form);
         break;
 
       case 'resolveForm':
         await api('adminResolveOrder',{
           ...data,
-          confirmed:data.confirmed==='on'
+          confirmed:data.confirmed === 'on'
         });
 
         closeModal();
+
         await go('adminOrders');
+
         toast('บันทึกรายการเรียบร้อย');
         break;
 
       case 'manageTopupForm':
         await api('adminReviewTopup',{
           ...data,
-          confirmed:data.confirmed==='on'
+          confirmed:data.confirmed === 'on'
         });
 
         closeModal();
+
         await refreshMe();
+
         await go('adminTopups');
+
         toast('บันทึกรายการเรียบร้อย');
         break;
 
       case 'replyForm':
         await api('adminReplyTicket',data);
+
         closeModal();
+
         await go('adminTickets');
+
         toast('ตอบกลับลูกค้าแล้ว');
         break;
 
       case 'userStateForm':
         await api('adminUserState',{
           id:data.id,
-          active:data.active==='true'
+          active:data.active === 'true'
         });
 
         closeModal();
+
         await go('adminUsers');
+
         toast('เปลี่ยนสถานะบัญชีแล้ว');
         break;
 
@@ -3426,42 +4884,56 @@ document.addEventListener('submit',async event=>{
         await api('adminSaveSettings',{
           settings:{
             ...data,
-            maintenance:data.maintenance==='on'
+            maintenance:data.maintenance === 'on'
           }
         });
 
-        state.settings={...DEFAULTS,...await api('public')};
+        state.settings = {
+          ...DEFAULTS,
+          ...await api('public')
+        };
 
         applySettings();
+
         await go('adminSettings');
+
         toast('บันทึกการตั้งค่าสำเร็จ');
         break;
 
       case 'apiKeyForm': {
-        const result=await api('adminApiKey',{key:data.key});
+        const result = await api(
+          'adminApiKey',
+          {key:data.key}
+        );
 
         form.reset();
 
-        toast('บันทึก API Key สำเร็จ พบ '+count(result.services)+' บริการ');
+        toast(
+          'บันทึก API Key สำเร็จ พบ ' +
+          count(result.services) + ' บริการ'
+        );
+
         break;
       }
     }
+
   },button);
 });
 
 /*********************************************************
- * 18 — CLICK EVENTS
+ * 19 — CLICK EVENTS
  *********************************************************/
 
-document.addEventListener('click',async event=>{
-  const target=event.target.closest('[data-act]');
+document.addEventListener('click',async event => {
+  const target = event.target.closest('[data-act]');
 
   if (!target || target.disabled) return;
 
-  const action=target.dataset.act;
-  const id=target.dataset.id || '';
+  const action = target.dataset.act;
 
-  switch(action) {
+  const id = target.dataset.id || '';
+
+  switch (action) {
     case 'close':
       closeModal();
       return;
@@ -3477,7 +4949,8 @@ document.addEventListener('click',async event=>{
 
   if (state.busy) return;
 
-  switch(action) {
+  switch (action) {
+
     case 'login':
       authModal(false);
       return;
@@ -3487,17 +4960,22 @@ document.addEventListener('click',async event=>{
       return;
 
     case 'showPassword': {
-      const input=$('password');
+      const input = $('password');
 
       if (input) {
-        input.type=input.type==='password'?'text':'password';
+        input.type = input.type === 'password'
+          ? 'text'
+          : 'password';
 
-        target.innerHTML=icon(
-          input.type==='password'?'eye':'eye-off'
+        target.innerHTML = icon(
+          input.type === 'password'
+            ? 'eye'
+            : 'eye-off'
         );
 
         icons();
       }
+
       return;
     }
 
@@ -3506,35 +4984,43 @@ document.addEventListener('click',async event=>{
       return;
 
     case 'balance':
-      state.balanceHidden=!state.balanceHidden;
+      state.balanceHidden = !state.balanceHidden;
+
       updateHeader();
-      if (state.page==='dashboard') renderPage();
+
+      if (state.page === 'dashboard') {
+        renderPage();
+      }
+
       return;
 
     case 'tab':
-      state.tab=id;
+      state.tab = id;
       renderPage();
       return;
 
     case 'platform':
-      state.platform=id;
-      state.category='';
-      state.service='';
+      state.platform = id;
+      state.category = '';
+      state.service = '';
+
       updateOrderFilters();
       return;
 
     case 'previous':
       state.listPage--;
+
       renderCatalog();
       return;
 
     case 'next':
       state.listPage++;
+
       renderCatalog();
       return;
 
     case 'amount':
-      $('f-amount').value=id;
+      $('f-amount').value = id;
       return;
 
     case 'editService':
@@ -3562,8 +5048,8 @@ document.addEventListener('click',async event=>{
       return;
   }
 
-  await run(async()=>{
-    switch(action) {
+  await run(async () => {
+    switch (action) {
 
       case 'home':
         await go('home');
@@ -3575,6 +5061,7 @@ document.addEventListener('click',async event=>{
 
       case 'modalNav':
         closeModal();
+
         await go(id);
         break;
 
@@ -3587,7 +5074,8 @@ document.addEventListener('click',async event=>{
         break;
 
       case 'landingPlatform':
-        state.platform=id;
+        state.platform = id;
+
         await go('publicServices',true);
         break;
 
@@ -3597,14 +5085,16 @@ document.addEventListener('click',async event=>{
           break;
         }
 
-        const s=state.services.find(s=>s.id===id);
+        const s = state.services.find(
+          s => s.id === id
+        );
 
         if (!s) break;
 
-        state.platform=s.platform;
-        state.category=s.category;
-        state.service=s.id;
-        state.search='';
+        state.platform = s.platform;
+        state.category = s.category;
+        state.service = s.id;
+        state.search = '';
 
         await go('order',true);
         break;
@@ -3614,19 +5104,25 @@ document.addEventListener('click',async event=>{
         await navigator.clipboard.writeText(
           String(state.settings.bankAccount)
         );
+
         toast('คัดลอกเลขบัญชีแล้ว');
         break;
 
       case 'refreshOrder':
         await api('refreshOrder',{id});
+
         await refreshMe();
+
         await go('orders');
+
         toast('อัปเดตสถานะแล้ว');
         break;
 
       case 'adminRefresh':
         await api('adminRefreshOrder',{id});
+
         await go('adminOrders');
+
         toast('อัปเดตสถานะแล้ว');
         break;
 
@@ -3643,11 +5139,12 @@ document.addEventListener('click',async event=>{
         break;
 
       case 'testApi': {
-        const d=await api('adminTestApi');
+        const d = await api('adminTestApi');
 
         successModal(
           'เชื่อมต่อสำเร็จ',
-          'พบรายการบริการ '+count(d.services)+' รายการ'
+          'พบรายการบริการ ' +
+          count(d.services) + ' รายการ'
         );
 
         break;
@@ -3656,9 +5153,12 @@ document.addEventListener('click',async event=>{
       case 'logout':
         try {
           await api('logout');
+
         } finally {
           clearSession();
+
           closeModal();
+
           await go('home');
         }
 
@@ -3668,77 +5168,95 @@ document.addEventListener('click',async event=>{
 });
 
 /*********************************************************
- * 19 — INPUT EVENTS
+ * 20 — INPUT EVENTS
  *********************************************************/
 
-document.addEventListener('input',event=>{
-  const el=event.target;
+document.addEventListener('input',event => {
+  const el = event.target;
 
-  if (el.id==='orderSearch') {
-    state.search=el.value;
+  if (el.id === 'orderSearch') {
+    state.search = el.value;
+
     updateOrderFilters();
   }
 
-  if (el.id==='orderQuantity') {
+  if (el.id === 'orderQuantity') {
     updatePrice();
   }
 
-  if (el.id==='catalogSearch') {
-    state.listSearch=el.value;
-    state.listPage=0;
+  if (el.id === 'catalogSearch') {
+    state.listSearch = el.value;
+    state.listPage = 0;
+
     renderCatalog();
   }
 
   if (
-    el.name==='quantity' &&
+    el.name === 'quantity' &&
     el.closest('#refillForm') &&
     $('refillTotal')
   ) {
-    $('refillTotal').textContent=money(
-      quote(state.refillService,Number(el.value))
+    $('refillTotal').textContent = money(
+      quote(
+        state.refillService,
+        Number(el.value)
+      )
     );
   }
 });
 
-document.addEventListener('change',async event=>{
-  const el=event.target;
+document.addEventListener('change',async event => {
+  const el = event.target;
 
-  switch(el.id) {
+  switch (el.id) {
+
     case 'categorySelect':
-      state.category=el.value;
-      state.service='';
+      state.category = el.value;
+      state.service = '';
+
       updateOrderServices();
       break;
 
     case 'serviceSelect':
-      state.service=el.value;
+      state.service = el.value;
+
       updateServiceInfo();
       break;
 
     case 'catalogPlatform':
-      state.platform=el.value;
-      state.listPage=0;
+      state.platform = el.value;
+      state.listPage = 0;
+
       renderCatalog();
       break;
 
     case 'slipFile': {
-      const preview=$('slipPreview');
-      const file=el.files[0];
+      const preview = $('slipPreview');
 
-      preview.hidden=true;
+      const file = el.files[0];
+
+      preview.hidden = true;
 
       if (!file) break;
 
       try {
-        const result=await readFile(file);
+        const result = await readFile(file);
 
-        if (!el.isConnected || el.files[0]!==file) return;
+        if (
+          !el.isConnected ||
+          el.files[0] !== file
+        ) {
+          return;
+        }
 
-        preview.src=result;
-        preview.hidden=false;
+        preview.src = result;
+        preview.hidden = false;
 
-      } catch(error) {
-        if (el.files[0]===file) el.value='';
+      } catch (error) {
+        if (el.files[0] === file) {
+          el.value = '';
+        }
+
         toast(error.message,true);
       }
 
@@ -3748,7 +5266,7 @@ document.addEventListener('change',async event=>{
 });
 
 /*********************************************************
- * 20 — STARTUP
+ * 21 — APPLICATION STARTUP
  *********************************************************/
 
 async function start() {
@@ -3756,47 +5274,62 @@ async function start() {
   applySettings();
 
   try {
-    state.settings={
+    state.settings = {
       ...DEFAULTS,
       ...await api('public')
     };
 
     applySettings();
-  } catch(error) {
+
+  } catch (error) {
     toast(error.message,true);
   }
 
   if (state.token) {
     try {
-      state.me=await api('me');
-    } catch(error) {
-      if (authError(error)) clearSession();
-      else {
-        state.me=null;
+      state.me = await api('me');
+
+    } catch (error) {
+      if (authError(error)) {
+        clearSession();
+
+      } else {
+        state.me = null;
+
         toast(error.message,true);
       }
     }
   }
 
-  await go(state.me?'dashboard':'home');
+  await go(
+    state.me ? 'dashboard' : 'home'
+  );
 
   pollAdminNotices();
 }
 
 window.addEventListener('DOMContentLoaded',start);
 
-window.addEventListener('resize',()=>{
-  if (window.innerWidth>950) toggleSidebar(false);
+window.addEventListener('resize',() => {
+  if (window.innerWidth > 950) {
+    toggleSidebar(false);
+  }
 });
 
-window.addEventListener('focus',pollAdminNotices);
-
-document.addEventListener(
-  'visibilitychange',pollAdminNotices
+window.addEventListener(
+  'focus',
+  pollAdminNotices
 );
 
-// แจ้งรายการใหม่ขณะเปิดหน้าเว็บแอดมิน
-setInterval(pollAdminNotices,30000);
+document.addEventListener(
+  'visibilitychange',
+  pollAdminNotices
+);
+
+setInterval(
+  pollAdminNotices,
+  30000
+);
 
 </script>
 </body>
